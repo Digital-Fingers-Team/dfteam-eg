@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PNEUMA: Soft robotics | DF Team</title>
+<meta name="description" content="Soft robots meant for MRI suites and radiation environments cannot carry semiconductors. PNEUMA computes with air: each neuron is a rigid beam on a flexure hinge, bellows inputs apply moments about the pivot so the lever arm is the synaptic weight, and a flapper-nozzle with a snap valve…">
+<link rel="canonical" href="https://dfteam-eg.com/en/research/pneuma/">
+<link rel="alternate" hreflang="ar" href="https://dfteam-eg.com/research/pneuma/">
+<link rel="alternate" hreflang="en" href="https://dfteam-eg.com/en/research/pneuma/">
+<link rel="alternate" hreflang="x-default" href="https://dfteam-eg.com/research/pneuma/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DF Team — Digital Fingers Team">
+<meta property="og:title" content="PNEUMA: Soft robotics">
+<meta property="og:description" content="Soft robots meant for MRI suites and radiation environments cannot carry semiconductors. PNEUMA computes with air: each neuron is a rigid beam on a flexure hinge, bellows inputs apply moments about the pivot so the lever arm is the synaptic weight, and a flapper-nozzle with a snap valve…">
+<meta property="og:url" content="https://dfteam-eg.com/en/research/pneuma/">
+<meta property="og:image" content="https://dfteam-eg.com/assets/img/brand/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0F1A">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/img/brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/brand/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/plex-arabic-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=b3e92c472d">
+<script>(()=>{const d=document.documentElement;d.classList.add('js');try{const t=localStorage.getItem('theme');if(t==='dark'||t==='light')d.dataset.theme=t}catch(e){}})();</script>
+<script src="/assets/js/site.js?v=062552095b" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dfteam-eg.com/en/"},{"@type":"ListItem","position":2,"name":"Research","item":"https://dfteam-eg.com/en/research/"},{"@type":"ListItem","position":3,"name":"PNEUMA","item":"https://dfteam-eg.com/en/research/pneuma/"}]},{"@type":"ScholarlyArticle","headline":"PNEUMA: A Pneumatic Moment-Balance Neural Network for Electronics-Free Soft-Robot Reflexes","name":"Hardware-Aware Training and Digital-Twin Evaluation of PNEUMA: A Pneumatic Moment-Balance Neural Network for Electronics-Free Soft-Robot Reflexes","abstract":"Soft robots meant for MRI suites and radiation environments cannot carry semiconductors. PNEUMA computes with air: each neuron is a rigid beam on a flexure hinge, bellows inputs apply moments about the pivot so the lever arm is the synaptic weight, and a flapper-nozzle with a snap valve acts as a step activation. We built a digital twin of a 2-3-2 network and of the soft touch sensor with a hardware-noise model, trained it on 600 simulated touches, and tested it over 500 virtual builds per network.","datePublished":"2026-10-23","inLanguage":"en","keywords":"pneumatic computing, soft robotics, moment balance, hardware-aware training, MRI-compatible robots, digital twin, perceptron","url":"https://dfteam-eg.com/en/research/pneuma/","encoding":{"@type":"MediaObject","contentUrl":"https://dfteam-eg.com/papers/pneuma.pdf","encodingFormat":"application/pdf"},"author":[{"@type":"Person","name":"Abdullah Qadry"}],"publisher":{"@id":"https://dfteam-eg.com/#org"}}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/en/"><svg viewBox="0 0 124 72" aria-hidden="true" focusable="false"><defs><mask id="dfm71"><rect width="124" height="72" fill="#fff"/><g stroke="#000" stroke-width="2.4" fill="none"><path d="M1 1l14 14M1 71l14-14M71 36H52M76 1l15 14M76 71l15-15"/></g></mask></defs><g fill="currentColor" mask="url(#dfm71)"><path fill-rule="evenodd" d="M0 0h34a36 36 0 0 1 0 72H0zM17 15h16a21 21 0 0 1 0 42H17z"/><path d="M76 0h48l-11 15H93v12h22l-9 13H93v32H76z"/></g></svg><span class="brand-name"><strong>DF Team</strong><span>Benha Educational Administration</span></span></a>
+    <nav class="nav" id="site-nav" aria-label="Main navigation"><ul><li><a href="/en/projects/">Projects</a></li><li><a href="/en/research/" aria-current="page">Research</a></li><li><a href="/en/open-source/">Open source</a></li><li><a href="/en/activities/">Activities</a></li><li><a href="/en/team/">Team</a></li><li><a href="/en/about/">About</a></li><li><a href="/en/contact/">Contact</a></li></ul></nav>
+    <div class="header-tools">
+      <a class="tool" href="/research/pneuma/" hreflang="ar" lang="ar" title="اقرأ هذه الصفحة بالعربية"><span class="long">العربية</span><span class="short" aria-hidden="true">ع</span></a>
+      <button class="tool theme-toggle" type="button" data-theme-toggle aria-pressed="false" title="Switch light and dark theme"><span class="visually-hidden">Switch light and dark theme</span><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <button class="tool menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="menu-label">Menu</span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="page-head compact"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/en/">Home</a></li><li><a href="/en/research/">Research</a></li><li aria-current="page">PNEUMA</li></ol></nav>
+  <h1><span class="short" style="display:block;font-family:var(--mono);font-size:1rem;color:var(--brand-text);margin-block-end:var(--space-3)">PNEUMA</span><span class="en-block" lang="en" dir="ltr">Hardware-Aware Training and Digital-Twin Evaluation of PNEUMA: A Pneumatic Moment-Balance Neural Network for Electronics-Free Soft-Robot Reflexes</span></h1>
+  <p class="meta-line" style="margin-block-start: var(--space-4)"><span><strong style="color:var(--text)">Simulation results</strong></span><span>Soft robotics</span><time datetime="2026-10-23">October 2026</time></p>
+  <p style="margin-block-start: var(--space-2); color: var(--text-2)">Authors: <a href="/en/team/#abdullah-qadry">Abdullah Qadry</a> · Al-Shubban Al-Muslimeen Private School, Benha</p>
+</div></div>
+<div class="wrap"><div class="detail">
+  <article class="prose">
+    <p class="callout"><strong>Status: </strong>ISEF paper draft. All results come from a digital twin; no hardware measurements are reported. Hardware experiments E1 to E8 are the next step.</p>
+    <h2>Abstract</h2><p>Soft robots meant for MRI suites and radiation environments cannot carry semiconductors. PNEUMA computes with air: each neuron is a rigid beam on a flexure hinge, bellows inputs apply moments about the pivot so the lever arm is the synaptic weight, and a flapper-nozzle with a snap valve acts as a step activation. We built a digital twin of a 2-3-2 network and of the soft touch sensor with a hardware-noise model, trained it on 600 simulated touches, and tested it over 500 virtual builds per network.</p>
+    <h2>Research problem</h2><p>Can an electronics-free pneumatic neural network tell what it touches, and change a robot’s behaviour by moving its parts alone, despite hand-build tolerances?</p>
+    <h2>Hypotheses and objectives</h2><ul><li>H1: a single neuron separates soft (20 kPa) from rigid (80 kPa) touches with at least 95% accuracy at nominal noise, while a Boolean contact detector does not.</li><li>H2: hardware-aware training gives higher mean accuracy than naive training over 500 virtual builds.</li><li>H3: the network can switch from obstacle avoidance to wall following by moving bellows only, with less travel than retraining from scratch.</li></ul>
+    <h2>Methodology</h2><p>A numerical digital twin models sensor noise, bellows-position and area tolerances, threshold drift and 0.5 mm ruler quantisation. Training used an evolution strategy with a fixed budget; testing used fresh touches over 500 virtual builds per network and five training seeds.</p>
+    <h2>Findings</h2><ul><li>One neuron with a 30 mm arm separated a soft curtain from a rigid wall with 99.5% accuracy against 51.7% for a Boolean detector, falling to 83.6% at six times nominal noise.</li><li>Hardware-aware training was up to 3.2 points more accurate, but with five seeds the difference was not statistically established (H2 inconclusive).</li><li>Switching behaviour by fine-tuning moved bellows 81 mm in total against 430 mm for retraining (81% less), at 4.0 points lower accuracy (88.5% vs 92.5%).</li><li>A design review found the first beam cross-section (12 × 2 mm) would exceed the yield stress of PETG; it was corrected.</li></ul>
+    <h2>Limitations and next steps</h2><p>All results are simulated, and the operational criteria were written after exploratory runs, so they are descriptive, not pre-registered. Wall following plateaued near 93% for an undiagnosed reason. Next: hardware experiments E1 to E8.</p>
+    
+    <h2>How to cite</h2><p class="cite">Abdullah Qadry (2026). Hardware-Aware Training and Digital-Twin Evaluation of PNEUMA: A Pneumatic Moment-Balance Neural Network for Electronics-Free Soft-Robot Reflexes. DF Team, Benha Educational Administration, Egypt. https://dfteam-eg.com/papers/pneuma.pdf</p>
+  </article>
+  <aside aria-label="Paper facts">
+    <div class="panel-actions" style="margin-block: 0 var(--space-4)">
+      <a class="btn btn-primary" href="/papers/pneuma.pdf" type="application/pdf">Download the paper (PDF)</a>
+      
+    </div>
+    <div class="facts-panel"><dl>
+      <div><dt>Original document</dt><dd>PDF · 14 pages · 124 KB · in English</dd></div>
+      <div><dt>Competition category</dt><dd lang="en" dir="ltr" style="text-align:start">ISEF: Robotics and Intelligent Machines</dd></div>
+      <div><dt>Repository</dt><dd>Repository is private for now</dd></div>
+      <div><dt>Keywords</dt><dd><ul class="keywords" lang="en"><li>pneumatic computing</li><li>soft robotics</li><li>moment balance</li><li>hardware-aware training</li><li>MRI-compatible robots</li><li>digital twin</li><li>perceptron</li></ul></dd></div>
+    </dl></div>
+  </aside>
+</div></div>
+</main>
+<footer class="site-footer on-ink">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="about">
+        <a class="brand" href="/en/"><svg viewBox="0 0 124 72" aria-hidden="true" focusable="false"><defs><mask id="dfm72"><rect width="124" height="72" fill="#fff"/><g stroke="#000" stroke-width="2.4" fill="none"><path d="M1 1l14 14M1 71l14-14M71 36H52M76 1l15 14M76 71l15-15"/></g></mask></defs><g fill="currentColor" mask="url(#dfm72)"><path fill-rule="evenodd" d="M0 0h34a36 36 0 0 1 0 72H0zM17 15h16a21 21 0 0 1 0 42H17z"/><path d="M76 0h48l-11 15H93v12h22l-9 13H93v32H76z"/></g></svg><span class="brand-name"><strong>DF Team</strong><span>Benha Educational Administration</span></span></a>
+        <p>A student technology team under the Benha Educational Administration, Egypt, building open-source projects and research for education and the community.</p>
+      </div>
+      <div><h2>Work</h2><ul><li><a href="/en/projects/">Projects</a></li><li><a href="/en/research/">Research</a></li><li><a href="/en/open-source/">Open source</a></li></ul></div>
+      <div><h2>Team</h2><ul><li><a href="/en/about/">About</a></li><li><a href="/en/team/">Team</a></li><li><a href="/en/activities/">Activities</a></li><li><a href="/en/contact/">Contact</a></li></ul></div>
+      <div><h2>Elsewhere</h2><ul><li><a href="https://github.com/Digital-Fingers-Team" rel="me noopener">GitHub</a></li><li><a href="https://huggingface.co/DF-Team" rel="me noopener">Hugging Face</a></li><li><a href="https://www.facebook.com/share/1AZsPrUD2n/" rel="me noopener">Facebook</a></li><li><a href="https://www.instagram.com/dfteam_eg/" rel="me noopener">Instagram</a></li></ul></div>
+    </div>
+    <div class="footer-base">
+      <span>© 2025–2026 DF Team, Benha Educational Administration</span>
+      <span><a href="https://github.com/Digital-Fingers-Team/dfteam-eg">This website’s code is on GitHub</a> · <a href="/research/pneuma/" hreflang="ar" lang="ar">العربية</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

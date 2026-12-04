@@ -1,0 +1,237 @@
+// Research portfolio. Every entry summarises the PDF in /papers/ and nothing else.
+// Numbers are copied from the paper. If a paper does not name its authors, leave authors empty.
+// kind: exploratory | simulation | preregistered | protocol   (see ui.researchKind)
+
+export const research = [
+  {
+    slug: 'theta-aware',
+    short: 'θ-Aware',
+    title: 'θ-Aware: Measuring the Angle-Dependent Error of Fractional RZZ(θ) Gates on Superconducting Hardware, and What a Compiler Could Do with It',
+    field: { ar: 'الحوسبة الكمية', en: 'Quantum computing' },
+    category: 'ISEF: Software Design (SFTD), Algorithms',
+    kind: 'exploratory',
+    statusNote: {
+      ar: 'ورقة عمل (7 نوفمبر 2026): نتائج استكشافية من يوم واحد من التجارب على عتاد IBM، مع إسقاطات مبنية على نموذج. التجربة التأكيدية لم تُجرَ بعد، والمترجم لم يُشغَّل على العتاد.',
+      en: 'Working paper (7 November 2026): exploratory results from one day of runs on IBM hardware, plus model-based projections. The confirmatory experiment has not been run, and the compiler has not run on hardware.',
+    },
+    date: '2026-11-07',
+    authors: ['baraa-saad', 'eyad-abdelraouf'],
+    affiliation: { ar: 'مدرسة الشهيد مدحت طلعت الرسمية للغات', en: 'El-Shahid Medhat Talaat Official Language School' },
+    abstract: {
+      ar: 'تبلّغ IBM عن قيمة خطأ واحدة لبوابة RZZ(θ) الكسرية عند كل الزوايا، وتوضح وثائقها أنها نسخة من خطأ البوابة غير الكسرية. قسنا البوابة كدالة في θ على معالجَين من طراز Heron في عشر تجارب يوم 14 أكتوبر 2026 باستخدام 551 ثانية من وقت المعالج الكمي. رفضت دوائر المرآة نموذج الخطأ الثابت في وسيط 16 من 24 مسحًا للأزواج، وكشفت دوائر تضخيم الطور طورًا Z يعتمد على الزاوية لا يظهر في رقم IBM، يصل إلى نحو 0.3 راديان لكل بوابة في أسوأ زوج. رفع تصحيحه ببوابات RZ افتراضية نسبة النجاح بدلالة إحصائية عبر 196 حالة، لكن الوسيط صغير (+1.0% و+0.6%)، ومعظم المكسب في أزواج قليلة سيئة.',
+      en: 'IBM reports a single error value for its fractional RZZ(θ) gate at every angle, documented as a copy of the non-fractional gate’s error. We measured the gate as a function of θ on two Heron processors in ten experiments on 14 October 2026, using 551 QPU seconds. Mirror circuits rejected a constant incoherent error in a median of 16 of 24 pair-sweeps. Phase-amplification circuits revealed an angle-dependent single-qubit Z phase, invisible in IBM’s figure, reaching about 0.3 rad per gate on the worst pair. Removing it with virtual RZ gates raised success significantly across 196 test cases, but the median gain was small (+1.0% and +0.6% on the two devices); most of it sits on a few bad pairs.',
+    },
+    problem: {
+      ar: 'هل يعتمد خطأ بوابة RZZ(θ) فعلًا على الزاوية؟ مما يتكوّن هذا الخطأ؟ وكم يمكن أن يكسب مترجم (compiler) يعرفه؟',
+      en: 'Does the error of the RZZ(θ) gate really depend on θ, what does the error consist of, and how much could a compiler gain by knowing it?',
+    },
+    objectives: [
+      { ar: 'H1: رفض نموذج الخطأ الثابت لنصف أزواج الكيوبتات على الأقل (تصحيح Holm، α = 0.01).', en: 'H1: the constant-error model is rejected (Holm-corrected α = 0.01) for at least 50% of qubit pairs.' },
+      { ar: 'H2: يحسّن الترجمة الواعية بالزاوية وسيط نسبة النجاح 10% على الأقل مقارنةً بـ Qiskit المستوى 3.', en: 'H2: θ-aware compilation improves median success probability by at least 10% over Qiskit level 3 with fractional gates.' },
+      { ar: 'H3: يرتّب النموذج الواعي بالزاوية الدوائر أفضل من أرقام الخطأ التي تبلّغ عنها IBM.', en: 'H3: fidelity predicted by the θ-aware model ranks circuits better than IBM-reported errors.' },
+      { ar: 'H4: تصميم قياس محسّن يصل إلى دقة التصميم المنتظم نفسها بنصف وقت المعالج الكمي أو أقل.', en: 'H4: an optimised measurement design reaches the same confidence-interval width as uniform shot allocation with at most 50% of the QPU time.' },
+    ],
+    methodology: {
+      ar: 'دوائر مرآة لقياس الخطأ غير المترابط ε(θ)، ودوائر تضخيم طور لقياس الدوران الزائد المترابط δ(θ)، على المعالجات ibm_marrakesh وibm_kingston وibm_fez. كل إرسال إلى العتاد سبقه تشغيل تجريبي، وسُجّلت أرقام المهام والبيانات الخام. ثم بُني مترجم على شكل تمريرة Qiskit يختار لكل بوابة بين البوابة الكسرية، أو الكسرية مع تصحيح RZ افتراضي، أو بوابتَي CZ، واختُبر على المهام المسجّلة وفي المحاكاة.',
+      en: 'Mirror circuits measured the incoherent error ε(θ) and phase-amplification circuits the coherent over-rotation δ(θ), on ibm_marrakesh, ibm_kingston and ibm_fez. Every hardware submission was dry-run first, and job IDs and raw data were recorded. A compiler, written as a Qiskit pass, then chooses per gate between the fractional gate, the fractional gate with virtual-RZ correction, or two CZ gates; it was tested on recorded jobs and in simulation.',
+    },
+    findings: [
+      { ar: 'رُفض نموذج الخطأ الثابت في وسيط 16 من 24 مسحًا للأزواج (بين 14 و18 عبر بذور bootstrap).', en: 'The constant-error model was rejected in a median of 16 of 24 pair-sweeps (14–18 across bootstrap seeds).' },
+      { ar: 'طور Z يعتمد على الزاوية يصل إلى نحو 0.3 راديان لكل بوابة في أسوأ زوج.', en: 'An angle-dependent Z phase reaches about 0.3 rad per gate on the worst pair.' },
+      { ar: 'في أسوأ زوج عند الزوايا الصغيرة: نجاح 0.86 إلى 0.89 لتحليل CZ المزدوج مقابل 0.05 إلى 0.44 للبوابة الكسرية، مع أن الاثنين يُبلَّغ عنهما بالخطأ نفسه.', en: 'On the worst pair at small angles, the two-CZ decomposition reached 0.86–0.89 success against 0.05–0.44 for the fractional gate, although both are reported with the same error.' },
+      { ar: 'الإسقاط: H1 مرجّحة، وH4 ممكنة، وH3 غير مؤكدة. مكسب المترجم المحاكى بين 7% و24% مع تشكيلة الأزواج في العينة، وأقل من 1% عند تجنّب الأزواج السيئة.', en: 'Projection: H1 is likely, H4 plausible, H3 uncertain. A simulated θ-aware compiler gains 7–24% with this sample’s pair mix and under 1% when bad pairs are avoided.' },
+    ],
+    limitations: {
+      ar: 'لا شيء من هذه النتائج تأكيدي: البيانات من يوم واحد، وعينة الأزواج تُبالغ في تمثيل الأزواج السيئة، والتصحيح أضرّ بزوج واحد معايرته غير مستقرة. الخطوة التالية هي التجربة التأكيدية وفق الخطة المسجّلة.',
+      en: 'None of this is confirmatory: the data come from one day, the pair sample over-represents bad pairs, and the correction hurt one pair with an unstable calibration. The next step is the confirmatory experiment in the registered plan.',
+    },
+    keywords: ['quantum computing', 'fractional gates', 'RZZ', 'IBM Heron', 'Qiskit', 'compiler'],
+    pdf: '/papers/theta-aware.pdf',
+    pages: 10,
+    paperLanguage: 'en',
+    repo: 'https://github.com/Digital-Fingers-Team/theta-aware',
+  },
+  {
+    slug: 'failure-alert-guard',
+    short: 'Failure-alert guard',
+    title: 'Low Error Is Not a Safe Alarm: Certified Miss-Rate Guarantees for Machine-Failure Alerts, Tested on Simulated Jet Engines and 343,944 Real Hard Drives',
+    field: { ar: 'الصيانة التنبؤية', en: 'Predictive maintenance' },
+    category: 'ISEF: Systems Software (SOFT) / Engineering Technology: Statics & Dynamics (ETSD)',
+    kind: 'preregistered',
+    statusNote: {
+      ar: 'دراسة مسجّلة مسبقًا: ثُبّتت ثماني فرضيات بتجزئات SHA-256 قبل التحليل التأكيدي. دُعمت سبع منها.',
+      en: 'Pre-registered study: eight hypotheses were frozen with SHA-256 hashes before the confirmatory analysis. Seven were supported.',
+    },
+    date: '2026-10-20',
+    authors: [],
+    abstract: {
+      ar: 'تُقيَّم نماذج التنبؤ بالعمر المتبقي للآلات عادةً بمتوسط خطئها، بينما يعمل فريق الصيانة على الإنذارات. قدّمنا «الحارس»، وهو قاعدة إنذار مطابقة (conformal) تحدد عتبتها من مجموعة صغيرة من الأعطال المسجّلة بحيث لا تتجاوز نسبة الإخفاق بين الآلات المتعطلة قيمة α مختارة، مع ضمان لعينات محدودة. على بيانات C-MAPSS من ناسا أخفق الحارس (α = 10%) في 7.9% من المحركات المتعطلة. وعلى أسطول حقيقي من 343,944 قرصًا صلبًا أخفقت قاعدة SMART المستخدمة في الصناعة في 25.6% من الأعطال مقابل 7.4% للحارس.',
+      en: 'Models that predict a machine’s remaining useful life are usually judged by average error, but maintenance teams act on alarms. We introduce the guard, a conformal alert rule that sets its threshold from a small set of recorded failures so that the miss rate among failing machines is at most a chosen α, with a finite-sample guarantee. On NASA’s C-MAPSS data the guard (α = 10%) missed 7.9% of failing engines. On a real fleet of 343,944 hard drives, the industry SMART rule missed 25.6% of failures and the guard 7.4%.',
+    },
+    problem: {
+      ar: 'نموذج بمتوسط خطأ منخفض قد يظل يفوّت آلات ستتعطل قبل الفحص التالي. هل يمكن ضمان نسبة إخفاق محددة، وهل يصمد الضمان عند الانتقال إلى أسطول أو مُصنّع جديد؟',
+      en: 'A model with low average error can still miss machines that fail before the next inspection. Can a miss rate be guaranteed, and does the guarantee survive a move to a new fleet or manufacturer?',
+    },
+    objectives: [
+      { ar: 'H1 وH2: على الأسطول نفسه، يتجاوز إنذار التنبؤ النقطي α بينما يبقى الحارس ضمن α + 0.05.', en: 'H1–H2: on the same fleet, a point-prediction alarm misses more than α while the guard stays within α + 0.05.' },
+      { ar: 'H3: إنذارات كاذبة أقل من حدود conformal وCQR.', en: 'H3: fewer false alarms than conformal and CQR bounds.' },
+      { ar: 'H4 وH5: عند الانتقال إلى أسطول آخر ينكسر الضمان، ويعود بإعادة المعايرة على 20 عطلًا.', en: 'H4–H5: the guarantee breaks across fleets and is restored by recalibrating on 20 failures.' },
+      { ar: 'H6 إلى H8: على أقراص Backblaze بعد ثلاثة أشهر، ولدى مُصنّع لم يُرَ في التدريب.', en: 'H6–H8: on Backblaze drives three months later, and on a manufacturer never seen in training.' },
+    ],
+    methodology: {
+      ar: 'إعادة إنتاج معيار FD001 المنشور أولًا (متوسط خطأ Random Forest 13.39 دورة مقابل 13.38 منشورة)، ثم قياس الإنذارات بدل المتوسطات. ثُبّتت الفرضيات الثماني والتحليل قبل لمس بيانات الاختبار، واستُخدمت اختبارات bootstrap مصححة بطريقة Holm. البيانات: C-MAPSS من ناسا، وإحصاءات أقراص Backblaze (343,944 قرصًا و5,730 عطلًا).',
+      en: 'The published FD001 benchmark was reproduced first (Random Forest MAE 13.39 cycles vs 13.38 reported), then alarms were measured instead of averages. All eight hypotheses and the analysis were frozen before the test data were touched, and Holm-corrected bootstrap tests were used. Data: NASA C-MAPSS and Backblaze Drive Stats (343,944 drives, 5,730 failures).',
+    },
+    findings: [
+      { ar: 'الحارس على الأسطول نفسه: إخفاق 7.9% [4.9، 11.3]، مع إنذارات كاذبة أقل بـ 10.0 و5.6 نقطة مئوية من حدود conformal وCQR.', en: 'Guard on the same fleet: 7.9% missed [4.9, 11.3], with 10.0 and 5.6 points fewer false alarms than conformal and CQR bounds.' },
+      { ar: 'عبر الأساطيل: انكسر الضمان (27.1% إخفاق) وعاد بإعادة المعايرة على 20 عطلًا (10.0%).', en: 'Across fleets the guarantee broke (27.1% missed) and was restored by recalibrating on 20 failures (10.0%).' },
+      { ar: 'الأقراص الصلبة بعد ثلاثة أشهر: 25.6% إخفاق لقاعدة SMART مقابل 7.4% للحارس، و8.3% لدى مُصنّع جديد بعد إعادة المعايرة.', en: 'Hard drives three months later: SMART missed 25.6%, the guard 7.4%, and 8.3% on an unseen manufacturer after recalibration.' },
+      { ar: 'الاستثناء: إنذار التنبؤ النقطي على الأسطول نفسه أخفق في 12.9%، وهي ليست أعلى من 10% بدلالة إحصائية.', en: 'The exception: a point-prediction alarm on the same fleet missed 12.9%, not significantly more than 10%.' },
+    ],
+    limitations: {
+      ar: 'للضمان كلفة صريحة: لأن كثيرًا من الأقراص يتعطل دون أي تحذير SMART، تطلّب ضمان التقاط 90% من الأعطال إطلاق إنذار على 48% من الأقراص السليمة، بينما ضمنت ميزانية فحص 5% التقاط نحو 74%.',
+      en: 'The guarantee has an explicit cost: because many drives fail with no SMART warning, a 90% catch guarantee meant alerting 48% of healthy drives, while a 5% inspection budget certified a catch rate of about 74%.',
+    },
+    keywords: ['predictive maintenance', 'remaining useful life', 'conformal prediction', 'distribution shift', 'NASA C-MAPSS', 'Backblaze', 'pre-registration'],
+    pdf: '/papers/failure-alert-guard.pdf',
+    pages: 12,
+    paperLanguage: 'en',
+    repo: 'https://github.com/Digital-Fingers-Team/failure-alert-guard',
+    project: 'failure-guard',
+  },
+  {
+    slug: 'echosync',
+    short: 'EchoSync',
+    title: 'Protocol-Level Optimization and Evaluation of EchoSync: A Broadcast-Based Data Synchronization Framework for Resource-Constrained LoRa Networks',
+    field: { ar: 'شبكات إنترنت الأشياء', en: 'IoT networking' },
+    category: 'ISEF: Systems Software (SOFT)',
+    kind: 'simulation',
+    statusNote: {
+      ar: 'كل النتائج من محاكاة (2,782 تشغيلًا). التحقق على عتاد ESP32 وSX127x هو الخطوة التالية.',
+      en: 'All results are simulated (2,782 runs). Validation on ESP32 and SX127x hardware is the next step.',
+    },
+    date: '2026-10-16',
+    authors: [],
+    abstract: {
+      ar: 'تحتاج عُقد شبكات LoRa البعيدة عن الإنترنت إلى إبقاء بياناتها المشتركة متطابقة، لكن المزامنة الثنائية تكبر خطيًا مع عدد العُقد تحت حد زمن البث 1%. في EchoSync تبث عقدة منتخبة سلسلة واحدة من رموز RIBLT المشفّرة، يفك منها كل مستقبِل الفرق الخاص به. بنينا محاكيًا متحققًا منه مقابل معادلة Semtech لزمن البث، وكشفنا عيبين في التصميم الأصلي وصححناهما. عند 10 عُقد استخدم EchoSync زمن بث أقل بـ 88% واكتمل أسرع بـ 93% من المزامنة الثنائية المتتابعة، وعند 100 عقدة: 3.2 ساعة مقابل 45 يومًا.',
+      en: 'Nodes in off-grid LoRa networks must keep shared datasets consistent, but pairwise synchronisation scales linearly with node count under 1% duty-cycle limits. In EchoSync one elected node broadcasts a single stream of RIBLT coded symbols, from which every receiver decodes its own set difference. We built a simulator validated against the Semtech airtime formula, found two flaws in the original design and corrected them. At 10 nodes EchoSync used 88% less airtime and converged 93% faster than sequential pairwise RIBLT; at 100 nodes, 3.2 hours against 45 days.',
+    },
+    problem: {
+      ar: 'كيف تتفق عُقد كثيرة على مجموعة بيانات واحدة عبر LoRa، حيث كل إرسال مكلف ومحدود بـ 1% من الوقت، دون جلسة منفصلة لكل زوج من العُقد؟',
+      en: 'How can many nodes agree on one dataset over LoRa, where every transmission is costly and capped at 1% of airtime, without a separate session for each pair of nodes?',
+    },
+    objectives: [
+      { ar: 'H1: لا يتجاوز البث 1.1 ضعف أطول جلسة ثنائية، ويقل زمن المزامنة الكلي 50% على الأقل.', en: 'H1: a broadcast lasts at most 1.1× the largest pairwise session, and total sync time falls by at least 50%.' },
+      { ar: 'H2: يقترب عدد الرموز المرسلة من الحد الأدنى النظري بهامش 15%.', en: 'H2: the number of coded symbols comes within 15% of the theoretical minimum.' },
+      { ar: 'H3: تكتمل المزامنة تحت فقد 10% إلى 30% من الحزم باستخدام طلبات الرموز الإضافية.', en: 'H3: synchronisation converges under 10–30% loss when supplementary symbol requests are used.' },
+    ],
+    methodology: {
+      ar: 'محاكٍ بالأحداث المنفصلة يضم مُرمّز RIBLT كاملًا، ونموذج زمن البث وحد الإرسال في LoRa، وفقد حزم Gilbert–Elliott المتقطع، ونموذج طاقة للراديو. تحقق المحاكي من معادلة Semtech ومن التكلفة المنشورة لـ RIBLT، ثم نُفذت 2,782 تجربة ببذور ثابتة تعيد النتائج نفسها.',
+      en: 'A discrete-event simulator with a full RIBLT codec, the LoRa airtime and duty-cycle model, bursty Gilbert–Elliott packet loss and a radio energy model. It was validated against the Semtech airtime formula and published RIBLT overhead, then 2,782 seeded runs were executed, so the results regenerate exactly.',
+    },
+    findings: [
+      { ar: 'التصميم أحادي المرحلة لم يوصل أي عقدة إلى المزامنة الكاملة (0%)، والبروتوكول ثنائي المرحلة أوصل 100%.', en: 'The one-phase design left 0% of nodes fully synchronised; the two-phase protocol reached 100%.' },
+      { ar: 'ذيل ثقيل لـ RIBLT تحت الفقد لم يُبلَّغ عنه سابقًا: عند 30% فقد احتاج 20.7 رمزًا لكل سجل مختلف بدل 1.6. إصلاح البادئة بـ 64 إطارًا خفّض زمن البث 3.2 مرة وحالات انتهاء المهلة 115 مرة.', en: 'A previously unreported heavy tail of RIBLT under loss: at 30% loss the stream needed 20.7 symbols per differing record instead of 1.6. A 64-frame prefix repair cut airtime 3.2× and timeouts 115×.' },
+      { ar: 'تقارب 100% عند كل معدلات الفقد حتى 30%، ووصل CRDT إلى حالة متطابقة في 300 من 300 تشغيل.', en: '100% convergence at every loss rate up to 30%, and a last-writer-wins CRDT reached identical state in 300 of 300 runs.' },
+      { ar: 'H1 مدعومة دون فقد (1.01 ضعف)، وغير مدعومة عند فقد 10% (حتى 1.7 ضعف). H2 مرفوضة مقابل الحد المعلوماتي ومدعومة مقابل RIBLT الأحادي لـ d ≥ 100.', en: 'H1 supported without loss (1.01×), not at 10% loss (up to 1.7×). H2 rejected against the information bound, supported against unicast RIBLT for d ≥ 100.' },
+    ],
+    limitations: {
+      ar: 'كل النتائج محاكاة. الخطوة التالية تشغيل البروتوكول على عُقد ESP32 مع راديو SX1276/SX1278.',
+      en: 'Every result is simulated. The next step is running the protocol on ESP32 nodes with SX1276/SX1278 radios.',
+    },
+    keywords: ['LoRa', 'LPWAN', 'set reconciliation', 'RIBLT', 'CRDT', 'broadcast protocols', 'duty cycle', 'discrete-event simulation'],
+    pdf: '/papers/echosync.pdf',
+    pages: 12,
+    paperLanguage: 'en',
+    repo: 'https://github.com/Digital-Fingers-Team/echosync',
+  },
+  {
+    slug: 'pneuma',
+    short: 'PNEUMA',
+    title: 'Hardware-Aware Training and Digital-Twin Evaluation of PNEUMA: A Pneumatic Moment-Balance Neural Network for Electronics-Free Soft-Robot Reflexes',
+    field: { ar: 'الروبوتات اللينة', en: 'Soft robotics' },
+    category: 'ISEF: Robotics and Intelligent Machines',
+    kind: 'simulation',
+    statusNote: {
+      ar: 'مسودة ورقة لمعرض ISEF. كل النتائج من توأم رقمي ولا توجد قياسات على عتاد حقيقي. التجارب العملية E1 إلى E8 هي الخطوة التالية.',
+      en: 'ISEF paper draft. All results come from a digital twin; no hardware measurements are reported. Hardware experiments E1 to E8 are the next step.',
+    },
+    date: '2026-10-23',
+    authors: ['abdullah-qadry'],
+    affiliation: { ar: 'مدرسة الشبان المسلمين الخاصة، بنها', en: 'Al-Shubban Al-Muslimeen Private School, Benha' },
+    abstract: {
+      ar: 'لا تستطيع الروبوتات اللينة المخصصة لغرف الرنين المغناطيسي وبيئات الإشعاع حمل أشباه موصلات. PNEUMA يحسب بالهواء: كل خلية عصبية عارضة صلبة على مفصل مرن، وتؤثر منافيخ الإدخال بعزوم حول المحور، فيصبح ذراع العزم هو الوزن، ويعمل صمام قلّاب كدالة تنشيط. بنينا توأمًا رقميًا لشبكة 2-3-2 ولحساس اللمس مع نموذج لضوضاء العتاد، ودرّبناه على 600 لمسة محاكاة، واختبرناه على 500 بناء افتراضي لكل شبكة.',
+      en: 'Soft robots meant for MRI suites and radiation environments cannot carry semiconductors. PNEUMA computes with air: each neuron is a rigid beam on a flexure hinge, bellows inputs apply moments about the pivot so the lever arm is the synaptic weight, and a flapper-nozzle with a snap valve acts as a step activation. We built a digital twin of a 2-3-2 network and of the soft touch sensor with a hardware-noise model, trained it on 600 simulated touches, and tested it over 500 virtual builds per network.',
+    },
+    problem: {
+      ar: 'هل يمكن لشبكة عصبية هوائية بلا إلكترونيات أن تميّز ملمس ما تلمسه وتغيّر سلوك الروبوت بتحريك أجزائها فقط، رغم تفاوت التصنيع اليدوي؟',
+      en: 'Can an electronics-free pneumatic neural network tell what it touches, and change a robot’s behaviour by moving its parts alone, despite hand-build tolerances?',
+    },
+    objectives: [
+      { ar: 'H1: خلية واحدة تميّز اللمس اللين (20 كيلوباسكال) من الصلب (80 كيلوباسكال) بدقة 95% على الأقل عند الضوضاء الاسمية، بينما لا يستطيع ذلك كاشف تلامس بسيط.', en: 'H1: a single neuron separates soft (20 kPa) from rigid (80 kPa) touches with at least 95% accuracy at nominal noise, while a Boolean contact detector does not.' },
+      { ar: 'H2: التدريب الواعي بالعتاد يعطي دقة متوسطة أعلى من التدريب العادي عبر 500 بناء افتراضي.', en: 'H2: hardware-aware training gives higher mean accuracy than naive training over 500 virtual builds.' },
+      { ar: 'H3: يمكن تحويل السلوك من تجنّب العوائق إلى تتبّع الجدار بتحريك المنافيخ فقط، بمسافة أقل من إعادة التدريب من الصفر.', en: 'H3: the network can switch from obstacle avoidance to wall following by moving bellows only, with less travel than retraining from scratch.' },
+    ],
+    methodology: {
+      ar: 'توأم رقمي عددي يحاكي ضوضاء الحساس وتفاوت مواضع المنافيخ ومساحاتها وانجراف العتبة ودقة القياس بالمسطرة (0.5 ملم). التدريب باستراتيجية تطورية بميزانية ثابتة، والاختبار على لمسات جديدة عبر 500 بناء افتراضي لكل شبكة وخمس بذور تدريب.',
+      en: 'A numerical digital twin models sensor noise, bellows-position and area tolerances, threshold drift and 0.5 mm ruler quantisation. Training used an evolution strategy with a fixed budget; testing used fresh touches over 500 virtual builds per network and five training seeds.',
+    },
+    findings: [
+      { ar: 'خلية واحدة بذراع 30 ملم ميّزت الستارة اللينة من الجدار الصلب بدقة 99.5% مقابل 51.7% لكاشف التلامس، لكن الدقة هبطت إلى 83.6% عند ستة أضعاف الضوضاء.', en: 'One neuron with a 30 mm arm separated a soft curtain from a rigid wall with 99.5% accuracy against 51.7% for a Boolean detector, falling to 83.6% at six times nominal noise.' },
+      { ar: 'التدريب الواعي بالعتاد أعطى دقة أعلى بحتى 3.2 نقطة مئوية، لكن الفرق غير مثبت إحصائيًا مع خمس بذور (H2 غير حاسمة).', en: 'Hardware-aware training was up to 3.2 points more accurate, but with five seeds the difference was not statistically established (H2 inconclusive).' },
+      { ar: 'تحويل السلوك بالضبط الدقيق حرّك المنافيخ 81 ملم مقابل 430 ملم لإعادة التدريب (أقل بـ 81%)، بدقة أقل بـ 4 نقاط (88.5% مقابل 92.5%).', en: 'Switching behaviour by fine-tuning moved bellows 81 mm in total against 430 mm for retraining (81% less), at 4.0 points lower accuracy (88.5% vs 92.5%).' },
+      { ar: 'كشفت مراجعة التصميم أن مقطع العارضة الأول (12 × 2 ملم) يتجاوز حد خضوع PETG، وصُحّح.', en: 'A design review found the first beam cross-section (12 × 2 mm) would exceed the yield stress of PETG; it was corrected.' },
+    ],
+    limitations: {
+      ar: 'النتائج كلها محاكاة، ومعايير التشغيل كُتبت بعد التجارب الاستكشافية فهي وصفية وليست مسجّلة مسبقًا. توقّف تتبّع الجدار عند نحو 93% دون تشخيص السبب. الخطوة التالية: تجارب العتاد E1 إلى E8.',
+      en: 'All results are simulated, and the operational criteria were written after exploratory runs, so they are descriptive, not pre-registered. Wall following plateaued near 93% for an undiagnosed reason. Next: hardware experiments E1 to E8.',
+    },
+    keywords: ['pneumatic computing', 'soft robotics', 'moment balance', 'hardware-aware training', 'MRI-compatible robots', 'digital twin', 'perceptron'],
+    pdf: '/papers/pneuma.pdf',
+    pages: 14,
+    paperLanguage: 'en',
+    repoPrivate: true,
+  },
+  {
+    slug: 'aura',
+    short: 'AURA',
+    title: 'AURA: Risk- and Uncertainty-Aware Adaptive Perception for Mobile Robots',
+    field: { ar: 'الروبوتات المتنقلة', en: 'Mobile robotics' },
+    category: 'ISEF: Robotics and Intelligent Machines',
+    kind: 'protocol',
+    statusNote: {
+      ar: 'وثيقة مواصفات بحثية وهندسية وخطة بناء (الإصدار 1.0، 14 أكتوبر 2026). لا تحتوي على نتائج تجريبية، وكل التصميم المقترح لم يُتحقق منه تجريبيًا بعد.',
+      en: 'Research and engineering specification and build plan (version 1.0, 14 October 2026). It contains no experimental results, and the proposed design has not yet been tested.',
+    },
+    date: '2026-10-14',
+    authors: ['sandy-adham'],
+    abstract: {
+      ar: 'يدرس AURA جدولة معدل تشغيل الإدراك البصري في روبوت متنقل. بدل تشغيل نموذج الرؤية بمعدل مرتفع ثابت طوال الرحلة، يختار النظام مستوى معالجة منخفضًا أو متوسطًا أو مرتفعًا وفق مؤشرات لخطر الاصطدام وعدم موثوقية التقديرات، بينما يبقى مراقب أمان منخفض التكلفة نشطًا باستمرار ويمكنه طلب الإبطاء أو التوقف مستقلًا عن قرار الجدولة.',
+      en: 'AURA studies how often a mobile robot should run its visual perception. Instead of running the vision model at a fixed high rate for the whole trip, the system picks a low, medium or high processing level from indicators of collision risk and estimate uncertainty, while a low-cost safety monitor stays on and can slow or stop the robot independently of the scheduler.',
+    },
+    problem: {
+      ar: 'تشغيل نموذج الرؤية بمعدل مرتفع دائمًا يستهلك موارد في المشاهد البسيطة، وخفضه قد يجعل البيانات البصرية قديمة ويؤخر اكتشاف العوائق. المسألة اختيار المعدل المناسب ضمن قيود الاستجابة والسلامة.',
+      en: 'Running vision at a high rate all the time wastes resources in simple scenes, while lowering it can leave visual data stale and delay obstacle detection. The question is choosing the right rate within response and safety constraints.',
+    },
+    objectives: [
+      { ar: 'هل يحقق AURA خفضًا قابلًا للقياس في كلفة الحوسبة دون تجاوز هامش محدد مسبقًا لتدهور السلامة؟', en: 'Does AURA measurably reduce compute cost without exceeding a pre-set margin of safety degradation?' },
+      { ar: 'هل يضيف مؤشر عدم اليقين قيمة مقارنةً بسياسة أبسط تعتمد على خطر الاصطدام فقط؟', en: 'Does the uncertainty indicator add value over a simpler policy based on collision risk alone?' },
+    ],
+    methodology: {
+      ar: 'المتغير التكيّفي الوحيد في النسخة الأولى هو معدل استدعاء نموذج الرؤية (Inference FPS)، بينما تبقى سرعة حلقة التحكم ومعدل مراقب الأمان ونسخة النموذج ثابتة بين السياسات لتسهيل تفسير المقارنة. تحدد الوثيقة المتغيرات والنموذج الرياضي للخطر وعدم اليقين، وخوارزمية الجدولة، وخطوط المقارنة، وتسجيل البروتوكول قبل الاختبار، والتحليل الإحصائي ومنحنى Pareto.',
+      en: 'In the first version the only adaptive variable is the vision-model inference rate; control-loop rate, safety-monitor rate and model version stay identical across policies so comparisons are easy to interpret. The document defines the variables, the mathematical model of risk and uncertainty, the scheduling algorithm, baselines, pre-test protocol registration, and the statistical analysis with a Pareto curve.',
+    },
+    findings: [
+      { ar: 'لا توجد نتائج بعد: هذه وثيقة تصميم وبروتوكول، وتفصل صراحةً بين ما تنص عليه الأدبيات وما يقترحه AURA وما ستثبته التجارب.', en: 'No results yet: this is a design and protocol document, and it explicitly separates what published work says, what AURA proposes, and what experiments will show.' },
+    ],
+    limitations: {
+      ar: 'مرحلة البرمجيات تثبت فقط تغيّر عدد مرات الاستدلال وزمن المعالجة ومقاييس السلامة داخل المحاكاة، ولا تثبت وحدها انخفاض استهلاك الطاقة في روبوت حقيقي؛ ذلك يتطلب قياسًا على العتاد.',
+      en: 'The software phase can show changes in inference count, compute time and safety metrics in simulation only. It cannot by itself show lower energy use on a real robot; that needs hardware measurement.',
+    },
+    keywords: ['mobile robots', 'adaptive perception', 'uncertainty', 'collision risk', 'inference scheduling'],
+    pdf: '/papers/aura-specification.pdf',
+    pages: 38,
+    paperLanguage: 'ar',
+    repoPrivate: true,
+  },
+];

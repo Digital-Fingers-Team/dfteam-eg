@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Failure-alert guard: Predictive maintenance | DF Team</title>
+<meta name="description" content="Models that predict a machine’s remaining useful life are usually judged by average error, but maintenance teams act on alarms. We introduce the guard, a conformal alert rule that sets its threshold from a small set of recorded failures so that the miss rate among failing machines is at…">
+<link rel="canonical" href="https://dfteam-eg.com/en/research/failure-alert-guard/">
+<link rel="alternate" hreflang="ar" href="https://dfteam-eg.com/research/failure-alert-guard/">
+<link rel="alternate" hreflang="en" href="https://dfteam-eg.com/en/research/failure-alert-guard/">
+<link rel="alternate" hreflang="x-default" href="https://dfteam-eg.com/research/failure-alert-guard/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DF Team — Digital Fingers Team">
+<meta property="og:title" content="Failure-alert guard: Predictive maintenance">
+<meta property="og:description" content="Models that predict a machine’s remaining useful life are usually judged by average error, but maintenance teams act on alarms. We introduce the guard, a conformal alert rule that sets its threshold from a small set of recorded failures so that the miss rate among failing machines is at…">
+<meta property="og:url" content="https://dfteam-eg.com/en/research/failure-alert-guard/">
+<meta property="og:image" content="https://dfteam-eg.com/assets/img/brand/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0F1A">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/img/brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/brand/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/plex-arabic-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=b3e92c472d">
+<script>(()=>{const d=document.documentElement;d.classList.add('js');try{const t=localStorage.getItem('theme');if(t==='dark'||t==='light')d.dataset.theme=t}catch(e){}})();</script>
+<script src="/assets/js/site.js?v=062552095b" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dfteam-eg.com/en/"},{"@type":"ListItem","position":2,"name":"Research","item":"https://dfteam-eg.com/en/research/"},{"@type":"ListItem","position":3,"name":"Failure-alert guard","item":"https://dfteam-eg.com/en/research/failure-alert-guard/"}]},{"@type":"ScholarlyArticle","headline":"Failure-alert guard: Certified Miss-Rate Guarantees for Machine-Failure Alerts, Tested on Simulated Jet Engine","name":"Low Error Is Not a Safe Alarm: Certified Miss-Rate Guarantees for Machine-Failure Alerts, Tested on Simulated Jet Engines and 343,944 Real Hard Drives","abstract":"Models that predict a machine’s remaining useful life are usually judged by average error, but maintenance teams act on alarms. We introduce the guard, a conformal alert rule that sets its threshold from a small set of recorded failures so that the miss rate among failing machines is at most a chosen α, with a finite-sample guarantee. On NASA’s C-MAPSS data the guard (α = 10%) missed 7.9% of failing engines. On a real fleet of 343,944 hard drives, the industry SMART rule missed 25.6% of failures and the guard 7.4%.","datePublished":"2026-10-20","inLanguage":"en","keywords":"predictive maintenance, remaining useful life, conformal prediction, distribution shift, NASA C-MAPSS, Backblaze, pre-registration","url":"https://dfteam-eg.com/en/research/failure-alert-guard/","encoding":{"@type":"MediaObject","contentUrl":"https://dfteam-eg.com/papers/failure-alert-guard.pdf","encodingFormat":"application/pdf"},"author":{"@id":"https://dfteam-eg.com/#org"},"publisher":{"@id":"https://dfteam-eg.com/#org"},"isBasedOn":"https://github.com/Digital-Fingers-Team/failure-alert-guard"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/en/"><svg viewBox="0 0 124 72" aria-hidden="true" focusable="false"><defs><mask id="dfm73"><rect width="124" height="72" fill="#fff"/><g stroke="#000" stroke-width="2.4" fill="none"><path d="M1 1l14 14M1 71l14-14M71 36H52M76 1l15 14M76 71l15-15"/></g></mask></defs><g fill="currentColor" mask="url(#dfm73)"><path fill-rule="evenodd" d="M0 0h34a36 36 0 0 1 0 72H0zM17 15h16a21 21 0 0 1 0 42H17z"/><path d="M76 0h48l-11 15H93v12h22l-9 13H93v32H76z"/></g></svg><span class="brand-name"><strong>DF Team</strong><span>Benha Educational Administration</span></span></a>
+    <nav class="nav" id="site-nav" aria-label="Main navigation"><ul><li><a href="/en/projects/">Projects</a></li><li><a href="/en/research/" aria-current="page">Research</a></li><li><a href="/en/open-source/">Open source</a></li><li><a href="/en/activities/">Activities</a></li><li><a href="/en/team/">Team</a></li><li><a href="/en/about/">About</a></li><li><a href="/en/contact/">Contact</a></li></ul></nav>
+    <div class="header-tools">
+      <a class="tool" href="/research/failure-alert-guard/" hreflang="ar" lang="ar" title="اقرأ هذه الصفحة بالعربية"><span class="long">العربية</span><span class="short" aria-hidden="true">ع</span></a>
+      <button class="tool theme-toggle" type="button" data-theme-toggle aria-pressed="false" title="Switch light and dark theme"><span class="visually-hidden">Switch light and dark theme</span><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <button class="tool menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="menu-label">Menu</span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="page-head compact"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/en/">Home</a></li><li><a href="/en/research/">Research</a></li><li aria-current="page">Failure-alert guard</li></ol></nav>
+  <h1><span class="short" style="display:block;font-family:var(--mono);font-size:1rem;color:var(--brand-text);margin-block-end:var(--space-3)">Failure-alert guard</span><span class="en-block" lang="en" dir="ltr">Low Error Is Not a Safe Alarm: Certified Miss-Rate Guarantees for Machine-Failure Alerts, Tested on Simulated Jet Engines and 343,944 Real Hard Drives</span></h1>
+  <p class="meta-line" style="margin-block-start: var(--space-4)"><span><strong style="color:var(--text)">Pre-registered study</strong></span><span>Predictive maintenance</span><time datetime="2026-10-20">October 2026</time></p>
+  
+</div></div>
+<div class="wrap"><div class="detail">
+  <article class="prose">
+    <p class="callout"><strong>Status: </strong>Pre-registered study: eight hypotheses were frozen with SHA-256 hashes before the confirmatory analysis. Seven were supported.</p>
+    <h2>Abstract</h2><p>Models that predict a machine’s remaining useful life are usually judged by average error, but maintenance teams act on alarms. We introduce the guard, a conformal alert rule that sets its threshold from a small set of recorded failures so that the miss rate among failing machines is at most a chosen α, with a finite-sample guarantee. On NASA’s C-MAPSS data the guard (α = 10%) missed 7.9% of failing engines. On a real fleet of 343,944 hard drives, the industry SMART rule missed 25.6% of failures and the guard 7.4%.</p>
+    <h2>Research problem</h2><p>A model with low average error can still miss machines that fail before the next inspection. Can a miss rate be guaranteed, and does the guarantee survive a move to a new fleet or manufacturer?</p>
+    <h2>Hypotheses and objectives</h2><ul><li>H1–H2: on the same fleet, a point-prediction alarm misses more than α while the guard stays within α + 0.05.</li><li>H3: fewer false alarms than conformal and CQR bounds.</li><li>H4–H5: the guarantee breaks across fleets and is restored by recalibrating on 20 failures.</li><li>H6–H8: on Backblaze drives three months later, and on a manufacturer never seen in training.</li></ul>
+    <h2>Methodology</h2><p>The published FD001 benchmark was reproduced first (Random Forest MAE 13.39 cycles vs 13.38 reported), then alarms were measured instead of averages. All eight hypotheses and the analysis were frozen before the test data were touched, and Holm-corrected bootstrap tests were used. Data: NASA C-MAPSS and Backblaze Drive Stats (343,944 drives, 5,730 failures).</p>
+    <h2>Findings</h2><ul><li>Guard on the same fleet: 7.9% missed [4.9, 11.3], with 10.0 and 5.6 points fewer false alarms than conformal and CQR bounds.</li><li>Across fleets the guarantee broke (27.1% missed) and was restored by recalibrating on 20 failures (10.0%).</li><li>Hard drives three months later: SMART missed 25.6%, the guard 7.4%, and 8.3% on an unseen manufacturer after recalibration.</li><li>The exception: a point-prediction alarm on the same fleet missed 12.9%, not significantly more than 10%.</li></ul>
+    <h2>Limitations and next steps</h2><p>The guarantee has an explicit cost: because many drives fail with no SMART warning, a 90% catch guarantee meant alerting 48% of healthy drives, while a 5% inspection budget certified a catch rate of about 74%.</p>
+    <h2>Related project</h2><p><a href="/en/projects/failure-guard/">Guard</a>: Machine-failure alarms with a guaranteed miss rate</p>
+    <h2>How to cite</h2><p class="cite">DF Team (2026). Low Error Is Not a Safe Alarm: Certified Miss-Rate Guarantees for Machine-Failure Alerts, Tested on Simulated Jet Engines and 343,944 Real Hard Drives. DF Team, Benha Educational Administration, Egypt. https://dfteam-eg.com/papers/failure-alert-guard.pdf</p>
+  </article>
+  <aside aria-label="Paper facts">
+    <div class="panel-actions" style="margin-block: 0 var(--space-4)">
+      <a class="btn btn-primary" href="/papers/failure-alert-guard.pdf" type="application/pdf">Download the paper (PDF)</a>
+      <a class="btn btn-secondary ext" href="https://github.com/Digital-Fingers-Team/failure-alert-guard" rel="noopener">Code and data</a>
+    </div>
+    <div class="facts-panel"><dl>
+      <div><dt>Original document</dt><dd>PDF · 12 pages · 1.3 MB · in English</dd></div>
+      <div><dt>Competition category</dt><dd lang="en" dir="ltr" style="text-align:start">ISEF: Systems Software (SOFT) / Engineering Technology: Statics &amp; Dynamics (ETSD)</dd></div>
+      <div><dt>Repository</dt><dd><a class="ext" href="https://github.com/Digital-Fingers-Team/failure-alert-guard" rel="noopener" dir="ltr">Digital-Fingers-Team/failure-alert-guard</a></dd></div>
+      <div><dt>Keywords</dt><dd><ul class="keywords" lang="en"><li>predictive maintenance</li><li>remaining useful life</li><li>conformal prediction</li><li>distribution shift</li><li>NASA C-MAPSS</li><li>Backblaze</li><li>pre-registration</li></ul></dd></div>
+    </dl></div>
+  </aside>
+</div></div>
+</main>
+<footer class="site-footer on-ink">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="about">
+        <a class="brand" href="/en/"><svg viewBox="0 0 124 72" aria-hidden="true" focusable="false"><defs><mask id="dfm74"><rect width="124" height="72" fill="#fff"/><g stroke="#000" stroke-width="2.4" fill="none"><path d="M1 1l14 14M1 71l14-14M71 36H52M76 1l15 14M76 71l15-15"/></g></mask></defs><g fill="currentColor" mask="url(#dfm74)"><path fill-rule="evenodd" d="M0 0h34a36 36 0 0 1 0 72H0zM17 15h16a21 21 0 0 1 0 42H17z"/><path d="M76 0h48l-11 15H93v12h22l-9 13H93v32H76z"/></g></svg><span class="brand-name"><strong>DF Team</strong><span>Benha Educational Administration</span></span></a>
+        <p>A student technology team under the Benha Educational Administration, Egypt, building open-source projects and research for education and the community.</p>
+      </div>
+      <div><h2>Work</h2><ul><li><a href="/en/projects/">Projects</a></li><li><a href="/en/research/">Research</a></li><li><a href="/en/open-source/">Open source</a></li></ul></div>
+      <div><h2>Team</h2><ul><li><a href="/en/about/">About</a></li><li><a href="/en/team/">Team</a></li><li><a href="/en/activities/">Activities</a></li><li><a href="/en/contact/">Contact</a></li></ul></div>
+      <div><h2>Elsewhere</h2><ul><li><a href="https://github.com/Digital-Fingers-Team" rel="me noopener">GitHub</a></li><li><a href="https://huggingface.co/DF-Team" rel="me noopener">Hugging Face</a></li><li><a href="https://www.facebook.com/share/1AZsPrUD2n/" rel="me noopener">Facebook</a></li><li><a href="https://www.instagram.com/dfteam_eg/" rel="me noopener">Instagram</a></li></ul></div>
+    </div>
+    <div class="footer-base">
+      <span>© 2025–2026 DF Team, Benha Educational Administration</span>
+      <span><a href="https://github.com/Digital-Fingers-Team/dfteam-eg">This website’s code is on GitHub</a> · <a href="/research/failure-alert-guard/" hreflang="ar" lang="ar">العربية</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
