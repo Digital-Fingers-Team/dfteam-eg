@@ -98,8 +98,8 @@ export const activities = [
     date: '2025-12-10', kind: 'competition', photo: true,
     title: { ar: 'معرض ISEF، المستوى المحلي', en: 'ISEF fair, local level' },
     summary: {
-      ar: 'حصل مشروع البراء سعد السيد وأحمد عبد الرؤوف سمير على المركز الأول على مستوى إدارة بنها في فئة تحت السن.',
-      en: 'The project by Albaraa Saad Elsayed and Ahmed Abdelraouf Samir took first place in the Benha administration, junior category.',
+      ar: 'حصل مشروع البراء سعد السيد وأحمد العجيلي على المركز الأول على مستوى إدارة بنها في فئة تحت السن.',
+      en: 'The project by Albaraa Saad Elsayed and Ahmed Elegaly took first place in the Benha administration, junior category.',
     },
   },
   {
@@ -142,8 +142,8 @@ export const activities = [
     date: '2025-09-13', kind: 'media', photo: true,
     title: { ar: 'أول ظهور تلفزيوني للفريق', en: 'The team’s first television appearance' },
     summary: {
-      ar: 'تكريم قائد الفريق، المدرب الدولي المعتمد أحمد عبد الرؤوف سمير، على شاشة التلفاز.',
-      en: 'The team leader, certified international trainer Ahmed Abdelraouf Samir, was honoured on television.',
+      ar: 'تكريم قائد الفريق، المدرب الدولي المعتمد أحمد العجيلي، على شاشة التلفاز.',
+      en: 'The team leader, certified international trainer Ahmed Elegaly, was honoured on television.',
     },
   },
   {
@@ -173,7 +173,7 @@ export const activities = [
       ar: 'تدريب للأعضاء على مهارات القيادة وتدريب الآخرين.',
       en: 'Training for members in leadership and in teaching others.',
     },
-    lead: { ar: 'أحمد عبد الرؤوف', en: 'Ahmed Abdelraouf' },
+    lead: { ar: 'أحمد العجيلي', en: 'Ahmed Elegaly' },
   },
   {
     id: 'communication-iti-2025',
@@ -193,14 +193,14 @@ export const activities = [
       ar: 'أول أيام الأعضاء في الفريق: كيف تصبح مدربًا ناجحًا.',
       en: 'The members’ first day with the team: how to become an effective trainer.',
     },
-    lead: { ar: 'أحمد عبد الرؤوف', en: 'Ahmed Abdelraouf' },
+    lead: { ar: 'أحمد العجيلي', en: 'Ahmed Elegaly' },
   },
   {
     id: 'python-2025',
     date: '2025-08-01', kind: 'training',
     title: { ar: 'مقدمة في أساسيات Python', en: 'Introduction to Python' },
     summary: { ar: 'المفاهيم الأساسية للغة Python.', en: 'Core concepts of the Python language.' },
-    lead: { ar: 'أحمد عبد الرؤوف', en: 'Ahmed Abdelraouf' },
+    lead: { ar: 'أحمد العجيلي', en: 'Ahmed Elegaly' },
   },
 ];
 

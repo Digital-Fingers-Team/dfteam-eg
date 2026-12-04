@@ -613,9 +613,9 @@ function openSource(lang) {
   const trail = [[t(ui.home, lang), '/'], [t(O.title, lang), '/open-source/']];
   const rows = [
     ...sortedProjects.map((p) => ({ name: p.name, page: `/projects/${p.slug}/`, repo: p.repo, type: O.typeProject, license: p.license, docs: p.docs })),
-    ...sortedResearch.filter((r) => r.repo && !r.project).map((r) => ({ name: r.short, page: `/research/${r.slug}/`, repo: r.repo, type: O.typeResearch, license: null, docs: 'readme' })),
-    ...sortedResearch.filter((r) => r.repo && r.project).map((r) => ({ name: r.short, page: `/research/${r.slug}/`, repo: r.repo, type: O.typeResearch, license: null, docs: 'readme' })),
-    { name: 'dfteam-eg.com', page: '/', repo: site.siteRepo, type: O.typeSite, license: null, docs: 'readme' },
+    ...sortedResearch.filter((r) => r.repo && !r.project).map((r) => ({ name: r.short, page: `/research/${r.slug}/`, repo: r.repo, type: O.typeResearch, license: r.license ?? null, docs: 'readme' })),
+    ...sortedResearch.filter((r) => r.repo && r.project).map((r) => ({ name: r.short, page: `/research/${r.slug}/`, repo: r.repo, type: O.typeResearch, license: r.license ?? null, docs: 'readme' })),
+    { name: 'dfteam-eg.com', page: '/', repo: site.siteRepo, type: O.typeSite, license: 'MIT', docs: 'readme' },
   ];
   const licensed = rows.filter((r) => r.license).length;
   const body = `${pageHead(lang, trail, T(O.title, lang), T(O.intro, lang))}

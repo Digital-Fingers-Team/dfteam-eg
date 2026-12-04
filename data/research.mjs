@@ -1,10 +1,11 @@
 // Research portfolio. Every entry summarises the PDF in /papers/ and nothing else.
-// Numbers are copied from the paper. If a paper does not name its authors, leave authors empty.
+// Numbers are copied from the paper. Authors come from the paper or, where the PDF has a placeholder, from the team.
 // kind: exploratory | simulation | preregistered | protocol   (see ui.researchKind)
 
 export const research = [
   {
     slug: 'theta-aware',
+    license: 'MIT',
     short: 'θ-Aware',
     title: 'θ-Aware: Measuring the Angle-Dependent Error of Fractional RZZ(θ) Gates on Superconducting Hardware, and What a Compiler Could Do with It',
     field: { ar: 'الحوسبة الكمية', en: 'Quantum computing' },
@@ -53,6 +54,7 @@ export const research = [
   },
   {
     slug: 'failure-alert-guard',
+    license: 'MIT',
     short: 'Failure-alert guard',
     title: 'Low Error Is Not a Safe Alarm: Certified Miss-Rate Guarantees for Machine-Failure Alerts, Tested on Simulated Jet Engines and 343,944 Real Hard Drives',
     field: { ar: 'الصيانة التنبؤية', en: 'Predictive maintenance' },
@@ -63,7 +65,7 @@ export const research = [
       en: 'Pre-registered study: eight hypotheses were frozen with SHA-256 hashes before the confirmatory analysis. Seven were supported.',
     },
     date: '2026-10-20',
-    authors: [],
+    authors: ['salma-alaa', 'hla-sarhan'],
     abstract: {
       ar: 'تُقيَّم نماذج التنبؤ بالعمر المتبقي للآلات عادةً بمتوسط خطئها، بينما يعمل فريق الصيانة على الإنذارات. قدّمنا «الحارس»، وهو قاعدة إنذار مطابقة (conformal) تحدد عتبتها من مجموعة صغيرة من الأعطال المسجّلة بحيث لا تتجاوز نسبة الإخفاق بين الآلات المتعطلة قيمة α مختارة، مع ضمان لعينات محدودة. على بيانات C-MAPSS من ناسا أخفق الحارس (α = 10%) في 7.9% من المحركات المتعطلة. وعلى أسطول حقيقي من 343,944 قرصًا صلبًا أخفقت قاعدة SMART المستخدمة في الصناعة في 25.6% من الأعطال مقابل 7.4% للحارس.',
       en: 'Models that predict a machine’s remaining useful life are usually judged by average error, but maintenance teams act on alarms. We introduce the guard, a conformal alert rule that sets its threshold from a small set of recorded failures so that the miss rate among failing machines is at most a chosen α, with a finite-sample guarantee. On NASA’s C-MAPSS data the guard (α = 10%) missed 7.9% of failing engines. On a real fleet of 343,944 hard drives, the industry SMART rule missed 25.6% of failures and the guard 7.4%.',
@@ -101,6 +103,7 @@ export const research = [
   },
   {
     slug: 'echosync',
+    license: 'MIT',
     short: 'EchoSync',
     title: 'Protocol-Level Optimization and Evaluation of EchoSync: A Broadcast-Based Data Synchronization Framework for Resource-Constrained LoRa Networks',
     field: { ar: 'شبكات إنترنت الأشياء', en: 'IoT networking' },
@@ -111,7 +114,7 @@ export const research = [
       en: 'All results are simulated (2,782 runs). Validation on ESP32 and SX127x hardware is the next step.',
     },
     date: '2026-10-16',
-    authors: [],
+    authors: [{ name: { ar: 'ريتال', en: 'Retal' } }, 'lamar-mahmoud'],
     abstract: {
       ar: 'تحتاج عُقد شبكات LoRa البعيدة عن الإنترنت إلى إبقاء بياناتها المشتركة متطابقة، لكن المزامنة الثنائية تكبر خطيًا مع عدد العُقد تحت حد زمن البث 1%. في EchoSync تبث عقدة منتخبة سلسلة واحدة من رموز RIBLT المشفّرة، يفك منها كل مستقبِل الفرق الخاص به. بنينا محاكيًا متحققًا منه مقابل معادلة Semtech لزمن البث، وكشفنا عيبين في التصميم الأصلي وصححناهما. عند 10 عُقد استخدم EchoSync زمن بث أقل بـ 88% واكتمل أسرع بـ 93% من المزامنة الثنائية المتتابعة، وعند 100 عقدة: 3.2 ساعة مقابل 45 يومًا.',
       en: 'Nodes in off-grid LoRa networks must keep shared datasets consistent, but pairwise synchronisation scales linearly with node count under 1% duty-cycle limits. In EchoSync one elected node broadcasts a single stream of RIBLT coded symbols, from which every receiver decodes its own set difference. We built a simulator validated against the Semtech airtime formula, found two flaws in the original design and corrected them. At 10 nodes EchoSync used 88% less airtime and converged 93% faster than sequential pairwise RIBLT; at 100 nodes, 3.2 hours against 45 days.',

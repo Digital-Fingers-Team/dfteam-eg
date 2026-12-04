@@ -4,7 +4,7 @@
 //
 // status:  live (demo online) | prototype | in-development | offline (built, not hosted now)
 // domain:  see ui.domain in data/ui.mjs
-// license: SPDX id from the repository's LICENSE file, or null when the repository has none
+// license: SPDX id from the repository's LICENSE file, or null when the repository has none (all MIT since 2026-12-04)
 // docs:    'readme' when the repository has a real README, otherwise 'none'
 // contributors: person ids from data/people.mjs, or { name: {ar, en} } for people not on the roster
 // screenshot: true when assets/img/projects/<slug>.webp exists (captured from the live demo)
@@ -93,7 +93,7 @@ export const projects = [
     },
     repo: 'https://github.com/Digital-Fingers-Team/idos',
     demo: 'https://idos.dfteam-eg.com/',
-    license: null,
+    license: 'MIT',
     docs: 'readme',
     contributors: ['soha-sameh', 'salma-sameh'],
     research: [],
@@ -136,9 +136,9 @@ export const projects = [
     },
     repo: 'https://github.com/Digital-Fingers-Team/dtes',
     demo: 'https://digital-fingers-team.github.io/dtes/',
-    license: null,
+    license: 'MIT',
     docs: 'none',
-    contributors: [{ name: { ar: 'أحمد عبد الرؤوف سمير', en: 'Ahmed Abdelraouf Samir' } }, 'baraa-saad'],
+    contributors: ['ahmed-elegaly', 'baraa-saad'],
     research: [],
     screenshot: true,
   },
@@ -175,7 +175,7 @@ export const projects = [
     },
     repo: 'https://github.com/Digital-Fingers-Team/QYS',
     demo: 'https://qys.dfteam-eg.com/',
-    license: null,
+    license: 'MIT',
     docs: 'readme',
     contributors: ['hla-magdi', 'maryam-elgohary'],
     research: [],
@@ -209,7 +209,7 @@ export const projects = [
     stack: ['HTML', 'CSS', 'JavaScript', 'localStorage'],
     repo: 'https://github.com/Digital-Fingers-Team/Kid-Edu',
     demo: 'https://edukid.dfteam-eg.com/',
-    license: null,
+    license: 'MIT',
     docs: 'none',
     contributors: ['salma-alaa', 'hla-sarhan'],
     research: [],
@@ -243,7 +243,7 @@ export const projects = [
     stack: ['HTML', 'CSS', 'JavaScript'],
     repo: 'https://github.com/Digital-Fingers-Team/ursa',
     demo: 'https://ursa.dfteam-eg.com/',
-    license: null,
+    license: 'MIT',
     docs: 'none',
     contributors: [{ name: { ar: 'ريتاج محمد حمدي', en: 'Retaj Mohamed Hamdy' } }],
     research: [],
@@ -277,7 +277,7 @@ export const projects = [
     stack: ['HTML', 'CSS', 'JavaScript'],
     repo: 'https://github.com/Digital-Fingers-Team/bbekya',
     demo: 'https://bekya.dfteam-eg.com/',
-    license: null,
+    license: 'MIT',
     docs: 'none',
     contributors: [{ name: { ar: 'أحمد هشام جمال', en: 'Ahmed Hesham Gamal' } }],
     research: [],
@@ -311,7 +311,7 @@ export const projects = [
     ],
     stack: ['JavaScript', 'Node.js', 'Fastify', 'Aladin Lite', 'FITS / WCS'],
     repo: 'https://github.com/Digital-Fingers-Team/blink',
-    license: null,
+    license: 'MIT',
     docs: 'readme',
     contributors: [],
     research: [],
@@ -345,7 +345,7 @@ export const projects = [
     stack: ['Python', 'scikit-learn', 'XGBoost', 'HTML', 'JavaScript'],
     repo: 'https://github.com/Digital-Fingers-Team/EMFPP.',
     demo: 'https://digital-fingers-team.github.io/EMFPP./',
-    license: null,
+    license: 'MIT',
     docs: 'none',
     contributors: [],
     research: ['failure-alert-guard'],
