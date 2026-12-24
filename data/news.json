@@ -1,0 +1,37 @@
+[
+  {
+    "id": "news-gomhuria-2026",
+    "type": "press",
+    "source": "بوابة الجمهورية أونلاين",
+    "date": "2026-12-22",
+    "title": "إطلاق مسابقة الأنامل الرقمية بالقليوبية لاكتشاف المبتكرين الشباب في التكنولوجيا والذكاء الاصطناعي",
+    "url": "https://www.gomhuriaonline.com/5073645"
+  },
+  {
+    "id": "yt-hadath-1",
+    "type": "video",
+    "source": "قناة الحدث اليوم",
+    "date": "2026-07-31",
+    "youtubeId": "zYSDwPJAxK8",
+    "title": "عضو فريق الأنامل الرقمية يكشف تجربته وكيفية اتقانه لعالم البرمجة",
+    "url": "https://www.youtube.com/watch?v=zYSDwPJAxK8"
+  },
+  {
+    "id": "yt-hadath-2",
+    "type": "video",
+    "source": "قناة الحدث اليوم",
+    "date": "2026-07-31",
+    "youtubeId": "XGzIVXbH3d4",
+    "title": "عضو فريق الأنامل الرقمية يروي قصة دخوله في عالم البرمجة وكيفية التطوير داخل المدرسة",
+    "url": "https://www.youtube.com/watch?v=XGzIVXbH3d4"
+  },
+  {
+    "id": "yt-hadath-3",
+    "type": "video",
+    "source": "قناة الحدث اليوم",
+    "date": "2026-07-31",
+    "youtubeId": "H1l9S8WB8gk",
+    "title": "عضو فريق الأنامل الرقمية تكشف عن أشهر التطبيقات الذكية المميزة والاستفادة منها داخل المجتمع",
+    "url": "https://www.youtube.com/watch?v=H1l9S8WB8gk"
+  }
+]

@@ -1,187 +1,2635 @@
-<!doctype html>
-<html lang="ar-EG" dir="rtl">
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>فريق الأنامل الرقمية — مشاريع وأبحاث تقنية مفتوحة المصدر</title>
-<meta name="description" content="فريق تقني طلابي تحت مظلة إدارة بنها التعليمية يطوّر مشاريع مفتوحة المصدر في الإتاحة والصحة والتعليم، وينشر أبحاثه بنتائجها وحدودها.">
-<link rel="canonical" href="https://dfteam-eg.com/">
-<link rel="alternate" hreflang="ar" href="https://dfteam-eg.com/">
-<link rel="alternate" hreflang="en" href="https://dfteam-eg.com/en/">
-<link rel="alternate" hreflang="x-default" href="https://dfteam-eg.com/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="فريق الأنامل الرقمية — DF Team">
-<meta property="og:title" content="فريق الأنامل الرقمية — مشاريع وأبحاث تقنية مفتوحة المصدر">
-<meta property="og:description" content="فريق تقني طلابي تحت مظلة إدارة بنها التعليمية يطوّر مشاريع مفتوحة المصدر في الإتاحة والصحة والتعليم، وينشر أبحاثه بنتائجها وحدودها.">
-<meta property="og:url" content="https://dfteam-eg.com/">
-<meta property="og:image" content="https://dfteam-eg.com/assets/img/brand/og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:locale" content="ar_EG">
-<meta property="og:locale:alternate" content="en_US">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0B0F1A">
-<link rel="icon" href="/favicon.ico" sizes="32x32">
-<link rel="icon" href="/assets/img/brand/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/assets/img/brand/apple-touch-icon.png">
-<link rel="preload" href="/assets/fonts/plex-arabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=b3e92c472d">
-<script>(()=>{const d=document.documentElement;d.classList.add('js');try{const t=localStorage.getItem('theme');if(t==='dark'||t==='light')d.dataset.theme=t}catch(e){}})();</script>
-<script src="/assets/js/site.js?v=062552095b" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://dfteam-eg.com/#org","name":"DF Team","alternateName":["DF Team","Digital Fingers Team","فريق الأنامل الرقمية"],"url":"https://dfteam-eg.com/","logo":"https://dfteam-eg.com/assets/img/brand/df-badge-480.webp","email":"mailto:info@dfteam-eg.com","telephone":"+201557732629","address":{"@type":"PostalAddress","addressLocality":"Benha","addressRegion":"Qalyubia","addressCountry":"EG"},"parentOrganization":{"@type":"GovernmentOrganization","name":"Benha Educational Administration"},"sameAs":["https://github.com/Digital-Fingers-Team","https://huggingface.co/DF-Team","https://www.facebook.com/share/1AZsPrUD2n/","https://www.instagram.com/dfteam_eg/"]},{"@type":"WebSite","@id":"https://dfteam-eg.com/#website","url":"https://dfteam-eg.com/","name":"DF Team","alternateName":"فريق الأنامل الرقمية","inLanguage":["ar","en"],"publisher":{"@id":"https://dfteam-eg.com/#org"}}]}</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>فريق الأنامل الرقمية — DF Team | إدارة بنها التعليمية</title>
+  <meta name="description" content="فريق الأنامل الرقمية (DF Team) بإدارة بنها التعليمية، القليوبية — 9 مشاريع مفتوحة المصدر، 5 أوراق بحثية في الحوسبة الكمية والروبوتات والذكاء الاصطناعي، مسابقة الأنامل الرقمية بالقليوبية، والتحقق من شهادات حملة Upgrade." />
+  <meta name="keywords" content="فريق الأنامل الرقمية, DF Team, إدارة بنها التعليمية, القليوبية, مركز التطوير التكنولوجي, مسابقة الأنامل الرقمية, حملة Upgrade, ISEF, DT Edu, SLI, IDOS, QYS, الذكاء الاصطناعي, الروبوتكس, برمجة الطلاب مصر" />
+  <meta name="author" content="Digital Fingers Team (DF Team) - Benha Educational Administration" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#050c1f" />
+  <link rel="canonical" href="https://dfteam-eg.com/" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="alternate" hreflang="ar-EG" href="https://dfteam-eg.com/" />
+  <link rel="alternate" hreflang="en" href="https://dfteam-eg.com/" />
+  <link rel="alternate" hreflang="x-default" href="https://dfteam-eg.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_EG" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:site_name" content="فريق الأنامل الرقمية — DF Team" />
+  <meta property="og:title" content="فريق الأنامل الرقمية (DF Team) | مشاريع وأبحاث تقنية مفتوحة المصدر من بنها" />
+  <meta property="og:description" content="9 مشاريع مفتوحة المصدر، 5 أوراق بحثية، 21 عضوًا طلابيًا، مسابقة الأنامل الرقمية بالقليوبية، والتحقق من الشهادات الرقمية." />
+  <meta property="og:url" content="https://dfteam-eg.com/" />
+  <meta property="og:image" content="https://dfteam-eg.com/assets/hero-lab.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="فريق الأنامل الرقمية (DF Team) | إدارة بنها التعليمية" />
+  <meta name="twitter:description" content="مشاريع وأبحاث تقنية مفتوحة المصدر في الذكاء الاصطناعي والأنظمة المدمجة والحوسبة الكمية." />
+  <meta name="twitter:image" content="https://dfteam-eg.com/assets/hero-lab.jpg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "EducationalOrganization",
+        "@id": "https://dfteam-eg.com/#organization",
+        "name": "فريق الأنامل الرقمية — Digital Fingers Team (DF Team)",
+        "alternateName": ["DF Team", "الأنامل الرقمية بنها"],
+        "url": "https://dfteam-eg.com/",
+        "email": "mailto:info@dfteam-eg.com",
+        "telephone": "+201557732629",
+        "foundingDate": "2025-06",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "مركز التطوير التكنولوجي، إدارة بنها التعليمية",
+          "addressLocality": "بنها",
+          "addressRegion": "القليوبية",
+          "addressCountry": "EG"
+        },
+        "sameAs": [
+          "https://github.com/Digital-Fingers-Team",
+          "https://huggingface.co/DF-Team",
+          "https://facebook.com/dfteam"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dfteam-eg.com/#website",
+        "url": "https://dfteam-eg.com/",
+        "name": "فريق الأنامل الرقمية — DF Team",
+        "inLanguage": ["ar-EG", "en"],
+        "publisher": { "@id": "https://dfteam-eg.com/#organization" }
+      },
+      {
+        "@type": "Event",
+        "name": "مسابقة الأنامل الرقمية بالقليوبية للمشروعات والابتكارات التكنولوجية",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "@type": "Place",
+          "name": "محافظة القليوبية — بالشراكة المقترحة مع مديرية الشباب والرياضة وكيان شباب الدلتا",
+          "address": { "@type": "PostalAddress", "addressLocality": "بنها", "addressRegion": "القليوبية", "addressCountry": "EG" }
+        },
+        "organizer": { "@id": "https://dfteam-eg.com/#organization" }
+      },
+      {
+        "@type": "ItemList",
+        "name": "DF Team Open-Source Projects",
+        "numberOfItems": 9,
+        "itemListElement": [
+          { "@type": "SoftwareSourceCode", "position": 1, "name": "SLI", "codeRepository": "https://github.com/Digital-Fingers-Team/sli-ai", "license": "https://opensource.org/licenses/MIT" },
+          { "@type": "SoftwareSourceCode", "position": 2, "name": "IDOS", "codeRepository": "https://github.com/Digital-Fingers-Team/idos", "license": "https://opensource.org/licenses/MIT" },
+          { "@type": "SoftwareSourceCode", "position": 3, "name": "DT Edu", "codeRepository": "https://github.com/Digital-Fingers-Team/dtes", "license": "https://opensource.org/licenses/MIT" },
+          { "@type": "SoftwareSourceCode", "position": 4, "name": "QYS", "codeRepository": "https://github.com/Digital-Fingers-Team/QYS", "license": "https://opensource.org/licenses/MIT" },
+          { "@type": "SoftwareSourceCode", "position": 5, "name": "Kid-Edu", "codeRepository": "https://github.com/Digital-Fingers-Team/Kid-Edu", "license": "https://opensource.org/licenses/MIT" },
+          { "@type": "SoftwareSourceCode", "position": 6, "name": "URSA", "codeRepository": "https://github.com/Digital-Fingers-Team/ursa", "license": "https://opensource.org/licenses/MIT" },
+          { "@type": "SoftwareSourceCode", "position": 7, "name": "Bekya", "codeRepository": "https://github.com/Digital-Fingers-Team/bbekya", "license": "https://opensource.org/licenses/MIT" },
+          { "@type": "SoftwareSourceCode", "position": 8, "name": "BLINK", "codeRepository": "https://github.com/Digital-Fingers-Team/blink", "license": "https://opensource.org/licenses/MIT" },
+          { "@type": "SoftwareSourceCode", "position": 9, "name": "Guard", "codeRepository": "https://github.com/Digital-Fingers-Team/EMFPP.", "license": "https://opensource.org/licenses/MIT" }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "name": "DF Team Research Papers",
+        "numberOfItems": 5,
+        "itemListElement": [
+          { "@type": "ScholarlyArticle", "position": 1, "headline": "θ-Aware: Measuring the Angle-Dependent Error of Fractional RZZ(θ) Gates on Superconducting Hardware, and What a Compiler Could Do with It", "datePublished": "2026-11" },
+          { "@type": "ScholarlyArticle", "position": 2, "headline": "Hardware-Aware Training and Digital-Twin Evaluation of PNEUMA: A Pneumatic Moment-Balance Neural Network for Electronics-Free Soft-Robot Reflexes", "datePublished": "2026-10" },
+          { "@type": "ScholarlyArticle", "position": 3, "headline": "Low Error Is Not a Safe Alarm: Certified Miss-Rate Guarantees for Machine-Failure Alerts, Tested on Simulated Jet Engines and 343,944 Real Hard Drives", "datePublished": "2026-10" },
+          { "@type": "ScholarlyArticle", "position": 4, "headline": "Protocol-Level Optimization and Evaluation of EchoSync: A Broadcast-Based Data Synchronization Framework for Resource-Constrained LoRa Networks", "datePublished": "2026-10" },
+          { "@type": "ScholarlyArticle", "position": 5, "headline": "AURA: Risk- and Uncertainty-Aware Adaptive Perception for Mobile Robots", "datePublished": "2026-10" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "هل الانضمام والتدريبات في فريق الأنامل الرقمية مجانية؟", "acceptedAnswer": { "@type": "Answer", "text": "نعم، جميع التدريبات وورش العمل مجانية بالكامل لأعضاء الفريق، ولا يُشترط مستوى خبرة مسبق." } },
+          { "@type": "Question", "name": "كيف يمكن التحقق من شهادة تدريبية صادرة عن الفريق؟", "acceptedAnswer": { "@type": "Answer", "text": "من خلال قسم التحقق من الشهادات الرقمية في الموقع بإدخال الرقم التعريفي المطبوع على الشهادة." } },
+          { "@type": "Question", "name": "هل يمكن لمدرستي استضافة ورشة من حملة Upgrade؟", "acceptedAnswer": { "@type": "Answer", "text": "نعم، عبر نموذج طلب استضافة الورش للمدارس ومراكز الشباب في الموقع أو مراسلة info@dfteam-eg.com." } }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      --bg-primary: #050c1f;
+      --bg-secondary: #0a1632;
+      --bg-card: #0f1f44;
+      --bg-card-hover: #142856;
+      --border-subtle: rgba(0, 212, 255, 0.18);
+      --border-strong: rgba(0, 212, 255, 0.52);
+      --text-primary: #f8fafc;
+      --text-secondary: #d1e0f4;
+      --text-muted: #93abc9;
+      --cyan: #00d4ff;
+      --cyan-soft: rgba(0, 212, 255, 0.13);
+      --gold: #f5b935;
+      --gold-bright: #ffd369;
+      --gold-soft: rgba(245, 185, 53, 0.14);
+      --silver: #e2e8f0;
+      --nav-bg: rgba(5, 12, 31, 0.86);
+      --shadow-card: 0 18px 40px -22px rgba(0, 8, 28, 0.92), 0 0 0 1px rgba(0, 212, 255, 0.06);
+      --dot-color: rgba(0, 212, 255, 0.14);
+    }
+
+    html[data-theme="light"] {
+      --bg-primary: #f2f6fc;
+      --bg-secondary: #e6eef9;
+      --bg-card: #ffffff;
+      --bg-card-hover: #f7faff;
+      --border-subtle: rgba(10, 22, 50, 0.12);
+      --border-strong: rgba(2, 132, 199, 0.48);
+      --text-primary: #0a1632;
+      --text-secondary: #263b5e;
+      --text-muted: #5a6f91;
+      --cyan: #0284c7;
+      --cyan-soft: rgba(2, 132, 199, 0.11);
+      --gold: #b8800b;
+      --gold-bright: #9a6805;
+      --gold-soft: rgba(184, 128, 11, 0.11);
+      --silver: #475569;
+      --nav-bg: rgba(242, 246, 252, 0.9);
+      --shadow-card: 0 14px 32px -20px rgba(10, 22, 50, 0.16);
+      --dot-color: rgba(2, 132, 199, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: 'Cairo', 'Inter', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+    html[dir="ltr"] body {
+      font-family: 'Inter', 'Cairo', system-ui, -apple-system, sans-serif;
+    }
+    html[dir="rtl"] h1 {
+      line-height: 1.52 !important;
+      letter-spacing: 0 !important;
+    }
+    html[dir="rtl"] h2 {
+      line-height: 1.48 !important;
+      letter-spacing: 0 !important;
+    }
+    html[dir="rtl"] h3,
+    html[dir="rtl"] h4 {
+      line-height: 1.58 !important;
+      letter-spacing: 0 !important;
+    }
+    html[dir="rtl"] .gold-text {
+      padding-bottom: 0.08em;
+      display: inline-block;
+    }
+
+    .surface-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      box-shadow: var(--shadow-card);
+      transition: transform 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
+    }
+    .surface-card:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-card-hover);
+      box-shadow: 0 20px 44px -22px rgba(0, 8, 28, 0.95), 0 0 22px -8px rgba(0, 212, 255, 0.32);
+      transform: translateY(-2px);
+    }
+    .surface-static {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      box-shadow: var(--shadow-card);
+    }
+    .glass-nav {
+      background: var(--nav-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .gold-text {
+      background: linear-gradient(135deg, var(--cyan) 0%, #7be8ff 46%, var(--gold-bright) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .gold-btn {
+      background: linear-gradient(135deg, #00d4ff 0%, #0284c7 100%);
+      color: #041024;
+      font-weight: 800;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+    }
+    .gold-btn:hover {
+      filter: brightness(1.08);
+      box-shadow: 0 10px 28px -8px rgba(0, 212, 255, 0.65);
+      transform: translateY(-1px);
+    }
+    .outline-btn {
+      background: transparent;
+      color: var(--text-primary);
+      border: 1px solid var(--border-strong);
+      transition: background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .outline-btn:hover {
+      background: var(--cyan-soft);
+      border-color: var(--cyan);
+      box-shadow: 0 0 16px -6px rgba(0, 212, 255, 0.45);
+    }
+    .pill-btn {
+      background: var(--bg-secondary);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-subtle);
+      transition: all 0.18s ease;
+    }
+    .pill-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--text-primary);
+    }
+    .pill-btn.active {
+      background: var(--cyan-soft);
+      color: var(--cyan);
+      border-color: var(--cyan);
+      font-weight: 700;
+    }
+    .hero-mesh {
+      background-color: var(--bg-primary);
+      background-image:
+        radial-gradient(circle at 18% 22%, rgba(0, 212, 255, 0.18), transparent 44%),
+        radial-gradient(circle at 82% 16%, rgba(245, 185, 53, 0.14), transparent 38%),
+        radial-gradient(var(--dot-color) 1.25px, transparent 1.25px);
+      background-size: 100% 100%, 100% 100%, 24px 24px;
+    }
+    html[data-theme="light"] .hero-mesh {
+      background-image:
+        radial-gradient(circle at 18% 22%, rgba(2, 132, 199, 0.14), transparent 46%),
+        radial-gradient(circle at 82% 16%, rgba(184, 128, 11, 0.1), transparent 40%),
+        radial-gradient(var(--dot-color) 1.25px, transparent 1.25px);
+      background-size: 100% 100%, 100% 100%, 24px 24px;
+    }
+    .circuit-accent {
+      position: relative;
+    }
+    .circuit-accent::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.22;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%2300d4ff' stroke-width='1.1'%3E%3Cpath d='M10 30 H70 L95 55 H160'/%3E%3Ccircle cx='160' cy='55' r='3' fill='%2300d4ff'/%3E%3Cpath d='M210 140 H150 L125 165 H55'/%3E%3Ccircle cx='55' cy='165' r='3' fill='%23f5b935'/%3E%3Cpath d='M40 210 V150 L65 125 V75'/%3E%3Ccircle cx='65' cy='75' r='2.5' fill='%2300d4ff'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 220px 220px;
+    }
+    .section-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--cyan), var(--gold), transparent);
+      opacity: 0.55;
+    }
+    .modal-backdrop {
+      background: rgba(4, 10, 26, 0.82);
+      backdrop-filter: blur(8px);
+    }
+    .badge-gold {
+      background: var(--gold-soft);
+      color: var(--gold-bright);
+      border: 1px solid rgba(245, 185, 53, 0.42);
+    }
+    .badge-muted {
+      background: var(--bg-secondary);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-subtle);
+    }
+    .input-field {
+      background: var(--bg-secondary);
+      color: var(--text-primary);
+      border: 1px solid var(--border-subtle);
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .input-field:focus {
+      outline: none;
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px var(--gold-soft);
+    }
+  </style>
 </head>
-<body>
-<a class="skip-link" href="#main">انتقل إلى المحتوى</a>
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="/"><svg viewBox="0 0 124 72" aria-hidden="true" focusable="false"><defs><mask id="dfm1"><rect width="124" height="72" fill="#fff"/><g stroke="#000" stroke-width="2.4" fill="none"><path d="M1 1l14 14M1 71l14-14M71 36H52M76 1l15 14M76 71l15-15"/></g></mask></defs><g fill="currentColor" mask="url(#dfm1)"><path fill-rule="evenodd" d="M0 0h34a36 36 0 0 1 0 72H0zM17 15h16a21 21 0 0 1 0 42H17z"/><path d="M76 0h48l-11 15H93v12h22l-9 13H93v32H76z"/></g></svg><span class="brand-name"><strong>فريق الأنامل الرقمية</strong><span>إدارة بنها التعليمية</span></span></a>
-    <nav class="nav" id="site-nav" aria-label="التنقل الرئيسي"><ul><li><a href="/projects/">المشاريع</a></li><li><a href="/research/">الأبحاث</a></li><li><a href="/open-source/">المصدر المفتوح</a></li><li><a href="/activities/">الأنشطة</a></li><li><a href="/team/">الفريق</a></li><li><a href="/about/">عن الفريق</a></li><li><a href="/contact/">تواصل</a></li></ul></nav>
-    <div class="header-tools">
-      <a class="tool" href="/en/" hreflang="en" lang="en" title="Read this page in English"><span class="long">English</span><span class="short" aria-hidden="true">EN</span></a>
-      <button class="tool theme-toggle" type="button" data-theme-toggle aria-pressed="false" title="تبديل المظهر الفاتح والداكن"><span class="visually-hidden">تبديل المظهر الفاتح والداكن</span><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
-      <button class="tool menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="menu-label">القائمة</span></button>
-    </div>
-  </div>
-</header>
-<main id="main">
-
-<section class="hero on-ink" aria-labelledby="hero-title">
-  <div class="wrap hero-grid">
-    <div>
-      <p class="kicker">إدارة بنها التعليمية · مصر</p>
-      <h1 id="hero-title">نبني تقنيات مفتوحة المصدر لاحتياجات حقيقية في التعليم والمجتمع.</h1>
-      <p class="lead">فريق الأنامل الرقمية فريق طلابي من مدارس بنها. نطوّر برمجيات يستخدمها الناس، ونجري أبحاثًا نوثّق فيها ما ثبت وما لم يثبت، وننشر الكود على GitHub.</p>
-      <div class="actions"><a class="btn btn-primary" href="/projects/">استكشف المشاريع <span class="flip" aria-hidden="true">→</span></a><a class="btn btn-secondary" href="/research/">اقرأ الأبحاث</a></div>
-    </div>
-    <div>
-      <dl class="facts"><div><dt>مشروع منشور</dt><dd>9</dd></div><div><dt>أوراق بحثية</dt><dd>5</dd></div><div><dt>عضوًا</dt><dd>21</dd></div><div><dt>نشاطًا موثّقًا</dt><dd>21</dd></div></dl>
-      <p class="tagline-mono" lang="en">Ideas · Code · Impact</p>
-    </div>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="s-projects">
-  <div class="wrap">
-    <header class="sec-head"><span class="label-num">01</span><h2 id="s-projects">مشاريع مختارة</h2><a class="link-arrow" href="/projects/">كل المشاريع (9) <span class="flip" aria-hidden="true">→</span></a></header>
-    <ul class="feature-list"><li class="feature">
-  <div class="feature-media"><figure class="shot"><img src="/assets/img/projects/sli-1600.webp" srcset="/assets/img/projects/sli-800.webp 800w, /assets/img/projects/sli-1600.webp 1600w" sizes="(min-width: 56rem) 40rem, 100vw" width="1600" height="1000" alt="لقطة شاشة من النسخة التجريبية لمشروع SLI" fetchpriority="high"></figure></div>
-  <div>
-    <div class="meta-line"><span>إتاحة</span><span class="status status-live">نسخة تجريبية متاحة</span></div>
-    <h3><a href="/projects/sli/">SLI</a></h3>
-    <p class="tagline">مترجم لغة الإشارة العربية بالذكاء الاصطناعي</p>
-    <p class="summary">يترجم SLI بين لغة الإشارة العربية والنص العربي والكلام في الاتجاهين، ويعمل بالكامل داخل المتصفح دون أن تغادر صور الكاميرا الجهاز.</p>
-    <p class="links"><a class="link-arrow" href="/projects/sli/">التفاصيل <span class="flip" aria-hidden="true">→</span></a><a class="ext" href="https://130-110-124-121.sslip.io/" rel="noopener">النسخة التجريبية</a><a class="ext" href="https://github.com/Digital-Fingers-Team/sli-ai" rel="noopener">GitHub</a></p>
-  </div>
-</li><li class="feature">
-  <div class="feature-media"><figure class="shot"><img src="/assets/img/projects/idos-1600.webp" srcset="/assets/img/projects/idos-800.webp 800w, /assets/img/projects/idos-1600.webp 1600w" sizes="(min-width: 56rem) 40rem, 100vw" width="1600" height="1000" alt="لقطة شاشة من النسخة التجريبية لمشروع IDOS" loading="lazy" decoding="async"></figure></div>
-  <div>
-    <div class="meta-line"><span>صحة</span><span class="status status-live">نسخة تجريبية متاحة</span></div>
-    <h3><a href="/projects/idos/">IDOS</a></h3>
-    <p class="tagline">فحص مبدئي للأعراض بالعامية المصرية ونظام مستشفى</p>
-    <p class="summary">IDOS (التشخيص الفوري للأعراض) نظام مستشفى باللغة العربية يبدأ بفحص مبدئي للأعراض يفهم العامية المصرية، ثم يغطي المواعيد والسجل الطبي والتواصل مع الطبيب.</p>
-    <p class="links"><a class="link-arrow" href="/projects/idos/">التفاصيل <span class="flip" aria-hidden="true">→</span></a><a class="ext" href="https://idos.dfteam-eg.com/" rel="noopener">النسخة التجريبية</a><a class="ext" href="https://github.com/Digital-Fingers-Team/idos" rel="noopener">GitHub</a></p>
-  </div>
-</li><li class="feature">
-  <div class="feature-media"><figure class="shot"><img src="/assets/img/projects/dt-edu-1600.webp" srcset="/assets/img/projects/dt-edu-800.webp 800w, /assets/img/projects/dt-edu-1600.webp 1600w" sizes="(min-width: 56rem) 40rem, 100vw" width="1600" height="1000" alt="لقطة شاشة من النسخة التجريبية لمشروع DT Edu" loading="lazy" decoding="async"></figure></div>
-  <div>
-    <div class="meta-line"><span>تعليم</span><span class="status status-live">نسخة تجريبية متاحة</span></div>
-    <h3><a href="/projects/dt-edu/">DT Edu</a></h3>
-    <p class="tagline">توأم رقمي للفصل الدراسي بحساسات ESP32</p>
-    <p class="summary">منصة تعليمية تربط حساسات حقيقية في الفصل (الحرارة والرطوبة والإضاءة والضوضاء) بلوحات تحكم تعمل لحظيًا لأربعة أدوار: المدير والمعلم والطالب وولي الأمر.</p>
-    <p class="links"><a class="link-arrow" href="/projects/dt-edu/">التفاصيل <span class="flip" aria-hidden="true">→</span></a><a class="ext" href="https://digital-fingers-team.github.io/dtes/" rel="noopener">النسخة التجريبية</a><a class="ext" href="https://github.com/Digital-Fingers-Team/dtes" rel="noopener">GitHub</a></p>
-  </div>
-</li></ul>
-    <h3 class="visually-hidden">كل المشاريع</h3>
-    <ul class="index" style="margin-block-start: var(--space-8)"><li class="index-row" data-domain="youth">
-  <div class="name"><a href="/projects/qys/">QYS</a><span class="tagline">منصة لإدارة مراكز الشباب والرياضة في القليوبية</span></div>
-  <div class="meta-mobile"><span class="cell">شباب ورياضة</span><span class="cell"><span class="status status-live">نسخة تجريبية متاحة</span></span><span class="year">2026</span></div>
-</li><li class="index-row" data-domain="education">
-  <div class="name"><a href="/projects/kid-edu/">Kid-Edu</a><span class="tagline">منصة تعلّم تفاعلية لرياض الأطفال</span></div>
-  <div class="meta-mobile"><span class="cell">تعليم</span><span class="cell"><span class="status status-live">نسخة تجريبية متاحة</span></span><span class="year">2026</span></div>
-</li><li class="index-row" data-domain="civic">
-  <div class="name"><a href="/projects/ursa/">URSA</a><span class="tagline">منصة موحّدة للبلاغات المجتمعية</span></div>
-  <div class="meta-mobile"><span class="cell">خدمات مجتمعية</span><span class="cell"><span class="status status-live">نسخة تجريبية متاحة</span></span><span class="year">2026</span></div>
-</li><li class="index-row" data-domain="environment">
-  <div class="name"><a href="/projects/bekya/">Bekya</a><span class="tagline">نقاط مقابل المواد القابلة لإعادة التدوير</span></div>
-  <div class="meta-mobile"><span class="cell">بيئة</span><span class="cell"><span class="status status-live">نسخة تجريبية متاحة</span></span><span class="year">2026</span></div>
-</li><li class="index-row" data-domain="science">
-  <div class="name"><a href="/projects/blink/">BLINK</a><span class="tagline">آلة زمن لصور تلسكوب SPHEREx</span></div>
-  <div class="meta-mobile"><span class="cell">علوم الفضاء</span><span class="cell"><span class="status status-offline">غير مستضاف حاليًا</span></span><span class="year">2026</span></div>
-</li><li class="index-row" data-domain="engineering">
-  <div class="name"><a href="/projects/failure-guard/">Guard</a><span class="tagline">إنذارات أعطال الآلات بضمان لنسبة الإخفاق</span></div>
-  <div class="meta-mobile"><span class="cell">هندسة وصيانة</span><span class="cell"><span class="status status-live">نسخة تجريبية متاحة</span></span><span class="year">2026</span></div>
-</li></ul>
-  </div>
-</section>
-
-<section class="section tint" aria-labelledby="s-research">
-  <div class="wrap">
-    <header class="sec-head"><span class="label-num">02</span><h2 id="s-research">أحدث الأبحاث</h2><a class="link-arrow" href="/research/">كل الأبحاث (5) <span class="flip" aria-hidden="true">→</span></a></header>
-    <ul class="papers"><li class="paper">
-  <div class="paper-meta"><span class="kind">نتائج استكشافية</span><span>الحوسبة الكمية</span><time datetime="2026-11-07">نوفمبر 2026</time></div>
-  <div>
-    <h3><span class="short">θ-Aware</span><a class="en-block" lang="en" dir="ltr" href="/research/theta-aware/">θ-Aware: Measuring the Angle-Dependent Error of Fractional RZZ(θ) Gates on Superconducting Hardware, and What a Compiler Could Do with It</a></h3>
-    <p class="excerpt">تبلّغ IBM عن قيمة خطأ واحدة لبوابة RZZ(θ) الكسرية عند كل الزوايا، وتوضح وثائقها أنها نسخة من خطأ البوابة غير الكسرية.</p>
-    <p class="byline">إعداد: <a href="/team/#baraa-saad">البراء سعد السيد</a> و<a href="/team/#eyad-abdelraouf">إياد عبد الرؤوف</a></p>
-    <p class="links"><a class="link-arrow" href="/research/theta-aware/">التفاصيل <span class="flip" aria-hidden="true">→</span></a><a href="/papers/theta-aware.pdf" type="application/pdf">تنزيل الوثيقة (PDF)</a></p>
-  </div>
-</li><li class="paper">
-  <div class="paper-meta"><span class="kind">نتائج محاكاة</span><span>الروبوتات اللينة</span><time datetime="2026-10-23">أكتوبر 2026</time></div>
-  <div>
-    <h3><span class="short">PNEUMA</span><a class="en-block" lang="en" dir="ltr" href="/research/pneuma/">Hardware-Aware Training and Digital-Twin Evaluation of PNEUMA: A Pneumatic Moment-Balance Neural Network for Electronics-Free Soft-Robot Reflexes</a></h3>
-    <p class="excerpt">لا تستطيع الروبوتات اللينة المخصصة لغرف الرنين المغناطيسي وبيئات الإشعاع حمل أشباه موصلات.</p>
-    <p class="byline">إعداد: <a href="/team/#abdullah-qadry">عبد الله قدري</a></p>
-    <p class="links"><a class="link-arrow" href="/research/pneuma/">التفاصيل <span class="flip" aria-hidden="true">→</span></a><a href="/papers/pneuma.pdf" type="application/pdf">تنزيل الوثيقة (PDF)</a></p>
-  </div>
-</li><li class="paper">
-  <div class="paper-meta"><span class="kind">دراسة مسجّلة مسبقًا</span><span>الصيانة التنبؤية</span><time datetime="2026-10-20">أكتوبر 2026</time></div>
-  <div>
-    <h3><span class="short">Failure-alert guard</span><a class="en-block" lang="en" dir="ltr" href="/research/failure-alert-guard/">Low Error Is Not a Safe Alarm: Certified Miss-Rate Guarantees for Machine-Failure Alerts, Tested on Simulated Jet Engines and 343,944 Real Hard Drives</a></h3>
-    <p class="excerpt">تُقيَّم نماذج التنبؤ بالعمر المتبقي للآلات عادةً بمتوسط خطئها، بينما يعمل فريق الصيانة على الإنذارات.</p>
-    <p class="byline">إعداد: <a href="/team/#salma-alaa">سلمى علاء</a> و<a href="/team/#hla-sarhan">حلا سرحان</a></p>
-    <p class="links"><a class="link-arrow" href="/research/failure-alert-guard/">التفاصيل <span class="flip" aria-hidden="true">→</span></a><a href="/papers/failure-alert-guard.pdf" type="application/pdf">تنزيل الوثيقة (PDF)</a></p>
-  </div>
-</li></ul>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="s-principles">
-  <div class="wrap">
-    <header class="sec-head"><span class="label-num">03</span><h2 id="s-principles">كيف نعمل</h2></header>
-    <ul class="columns three"><li><h3>مفتوح افتراضيًا</h3><p>كود المشاريع منشور على GitHub، وكثير منها له نسخة تجريبية يمكن تجربتها في المتصفح.</p></li><li><h3>نقيس قبل أن ندّعي</h3><p>نختبر على بيانات محجوزة، ونسجّل الفرضيات قبل التحليل حين نستطيع، ونكتب حدود كل نتيجة بجوارها.</p></li><li><h3>مصمّم للسياق المحلي</h3><p>واجهات عربية أولًا، وفهم للعامية المصرية، وعمل دون اتصال حين تكون الشبكة ضعيفة.</p></li></ul>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="s-activity">
-  <div class="wrap">
-    <header class="sec-head"><span class="label-num">04</span><h2 id="s-activity">من أنشطة الفريق</h2><a class="link-arrow" href="/activities/">كل الأنشطة <span class="flip" aria-hidden="true">→</span></a></header>
-    <ul class="home-events"><li><time datetime="2026-07-31">31 يوليو 2026</time><div><span class="label">إعلام</span><h3>استضافة الفريق في برنامج «نقطة ومن أول السطر»</h3></div></li><li><time datetime="2026-07-28">28 يوليو 2026</time><div><span class="label">فعالية</span><h3>زيارة مدير إدارة بنها التعليمية خلال حملة Upgrade</h3></div></li><li><time datetime="2026-04-09">9 أبريل 2026</time><div><span class="label">محطة</span><h3>اجتماع الفريق في مكتبة مصر العامة</h3></div></li><li><time datetime="2026-03-13">13 مارس 2026</time><div><span class="label">حملة توعية</span><h3>حملة Upgrade: المستوى الثاني</h3></div></li><li><time datetime="2026-02-15">15 فبراير 2026</time><div><span class="label">حملة توعية</span><h3>حملة Upgrade في مدرسة الشبان المسلمين</h3></div></li></ul>
-  </div>
-</section>
-
-<section class="section tint" aria-labelledby="s-context">
-  <div class="wrap context-band">
-    <div class="measure"><h2 id="s-context" style="font-size: var(--step-2)">تحت مظلة الإدارة التعليمية</h2><p style="margin-block-start: var(--space-3); color: var(--text-2)">يعمل الفريق على مستوى إدارة بنها التعليمية كاملة، ومقره مركز التطوير التكنولوجي بالإدارة، ويضم طلابًا من مدارس مختلفة.</p></div>
-    <div class="actions" style="display:flex;gap:var(--space-3);flex-wrap:wrap"><a class="btn btn-secondary" href="/about/">عن الفريق</a><a class="btn btn-primary" href="/contact/">تواصل <span class="flip" aria-hidden="true">→</span></a></div>
-  </div>
-</section>
-</main>
-<footer class="site-footer on-ink">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div class="about">
-        <a class="brand" href="/"><svg viewBox="0 0 124 72" aria-hidden="true" focusable="false"><defs><mask id="dfm2"><rect width="124" height="72" fill="#fff"/><g stroke="#000" stroke-width="2.4" fill="none"><path d="M1 1l14 14M1 71l14-14M71 36H52M76 1l15 14M76 71l15-15"/></g></mask></defs><g fill="currentColor" mask="url(#dfm2)"><path fill-rule="evenodd" d="M0 0h34a36 36 0 0 1 0 72H0zM17 15h16a21 21 0 0 1 0 42H17z"/><path d="M76 0h48l-11 15H93v12h22l-9 13H93v32H76z"/></g></svg><span class="brand-name"><strong>فريق الأنامل الرقمية</strong><span>إدارة بنها التعليمية</span></span></a>
-        <p>فريق تقني طلابي يعمل تحت مظلة إدارة بنها التعليمية، يطوّر مشاريع وأبحاثًا تقنية مفتوحة المصدر تخدم التعليم والمجتمع.</p>
+<body class="antialiased selection:bg-amber-400/30">
+  <!-- Top Breaking News Ribbon -->
+  <div id="newsRibbon" class="w-full border-b" style="background: var(--bg-secondary); border-color: var(--border-subtle);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
+      <div class="flex items-center gap-2 min-w-0">
+        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold badge-gold shrink-0" id="ribbonBadge">جديد · 22 ديسمبر 2026</span>
+        <p class="truncate" style="color: var(--text-secondary);" id="ribbonText">
+          إطلاق «مسابقة الأنامل الرقمية» على مستوى محافظة القليوبية بالشراكة المقترحة مع مديرية الشباب والرياضة وكيان شباب الدلتا
+        </p>
       </div>
-      <div><h2>الأعمال</h2><ul><li><a href="/projects/">المشاريع</a></li><li><a href="/research/">الأبحاث</a></li><li><a href="/open-source/">المصدر المفتوح</a></li></ul></div>
-      <div><h2>الفريق</h2><ul><li><a href="/about/">عن الفريق</a></li><li><a href="/team/">الفريق</a></li><li><a href="/activities/">الأنشطة</a></li><li><a href="/contact/">تواصل</a></li></ul></div>
-      <div><h2>حساباتنا</h2><ul><li><a href="https://github.com/Digital-Fingers-Team" rel="me noopener">GitHub</a></li><li><a href="https://huggingface.co/DF-Team" rel="me noopener">Hugging Face</a></li><li><a href="https://www.facebook.com/share/1AZsPrUD2n/" rel="me noopener">Facebook</a></li><li><a href="https://www.instagram.com/dfteam_eg/" rel="me noopener">Instagram</a></li></ul></div>
-    </div>
-    <div class="footer-base">
-      <span>© 2025–2026 فريق الأنامل الرقمية، إدارة بنها التعليمية</span>
-      <span><a href="https://github.com/Digital-Fingers-Team/dfteam-eg">كود هذا الموقع مفتوح على GitHub</a> · <a href="/en/" hreflang="en" lang="en">English</a></span>
+      <a href="#newsroom" class="shrink-0 font-semibold hover:underline" style="color: var(--gold-bright);" id="ribbonLink">المركز الإعلامي ←</a>
     </div>
   </div>
-</footer>
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 glass-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <!-- Brand -->
+      <a href="#top" class="flex items-center gap-3 shrink-0 group">
+        <div class="w-11 h-11 rounded-full flex items-center justify-center border-2 shadow-md" style="background: linear-gradient(145deg, #f8fafc, #cbd5e1); border-color: var(--cyan); box-shadow: 0 0 14px -4px rgba(0, 212, 255, 0.55);">
+          <svg viewBox="0 0 44 44" class="w-9 h-9" aria-hidden="true">
+            <circle cx="22" cy="22" r="20" fill="none" stroke="#0a1632" stroke-width="1.8"></circle>
+            <circle cx="22" cy="22" r="16.5" fill="none" stroke="#0284c7" stroke-width="0.9" stroke-dasharray="2.5 2"></circle>
+            <path d="M8 15 H14 L17 18 M36 29 H30 L27 26" stroke="#0a1632" stroke-width="0.9" fill="none" opacity="0.65"></path>
+            <circle cx="8" cy="15" r="1.2" fill="#0284c7"></circle>
+            <circle cx="36" cy="29" r="1.2" fill="#0284c7"></circle>
+            <text x="22" y="27" text-anchor="middle" fill="#060d1f" font-family="Inter, sans-serif" font-weight="900" font-size="15" letter-spacing="0.4">DF</text>
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <div class="font-extrabold text-sm sm:text-base tracking-tight" id="brandTitle">فريق الأنامل الرقمية</div>
+          <div class="text-[11px]" style="color: var(--text-muted);" id="brandSub">إدارة بنها التعليمية · مصر</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden lg:flex items-center gap-1 text-sm font-semibold" id="desktopNav" aria-label="Main navigation">
+        <a href="#projects" class="px-3 py-2 rounded-lg hover:bg-amber-400/10 transition" data-nav="projects">المشاريع</a>
+        <a href="#research" class="px-3 py-2 rounded-lg hover:bg-amber-400/10 transition" data-nav="research">الأبحاث</a>
+        <a href="#opensource" class="px-3 py-2 rounded-lg hover:bg-amber-400/10 transition" data-nav="opensource">المصدر المفتوح</a>
+        <a href="#newsroom" class="px-3 py-2 rounded-lg hover:bg-cyan-400/10 transition" data-nav="newsroom">الأخبار والإعلام</a>
+        <a href="#activities" class="px-3 py-2 rounded-lg hover:bg-cyan-400/10 transition" data-nav="activities">الأنشطة</a>
+        <a href="#team" class="px-3 py-2 rounded-lg hover:bg-cyan-400/10 transition" data-nav="team">الفريق</a>
+        <a href="#competition" class="px-3 py-2 rounded-lg hover:bg-cyan-400/10 transition" data-nav="competition">المسابقة</a>
+        <a href="#services" class="px-3 py-2 rounded-lg hover:bg-cyan-400/10 transition" data-nav="services">الشهادات</a>
+        <a href="#contact" class="px-3 py-2 rounded-lg hover:bg-amber-400/10 transition" data-nav="contact">تواصل</a>
+      </nav>
+
+      <!-- Action Controls -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="openSearchBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold outline-btn" aria-label="Search">
+          <i data-lucide="search" class="w-4 h-4"></i>
+          <span class="hidden sm:inline" id="searchBtnLabel">بحث</span>
+          <kbd class="hidden md:inline-block px-1.5 py-0.5 text-[10px] rounded border opacity-75" style="border-color: var(--border-subtle);">Ctrl K</kbd>
+        </button>
+        <button id="langToggleBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-bold outline-btn" aria-label="Toggle language">EN</button>
+        <button id="themeToggleBtn" type="button" class="p-2 rounded-lg outline-btn" aria-label="Toggle theme">
+          <i data-lucide="sun" id="themeIcon" class="w-4 h-4"></i>
+        </button>
+        <button id="mobileMenuBtn" type="button" class="lg:hidden p-2 rounded-lg outline-btn" aria-label="Open menu">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden border-t px-4 py-3 space-y-1" style="background: var(--bg-secondary); border-color: var(--border-subtle);">
+      <a href="#projects" class="block px-3 py-2 rounded-lg text-sm font-semibold hover:bg-amber-400/10" data-nav="projects">المشاريع</a>
+      <a href="#research" class="block px-3 py-2 rounded-lg text-sm font-semibold hover:bg-amber-400/10" data-nav="research">الأبحاث</a>
+      <a href="#opensource" class="block px-3 py-2 rounded-lg text-sm font-semibold hover:bg-amber-400/10" data-nav="opensource">المصدر المفتوح</a>
+      <a href="#newsroom" class="block px-3 py-2 rounded-lg text-sm font-semibold hover:bg-cyan-400/10" data-nav="newsroom">الأخبار والإعلام</a>
+      <a href="#activities" class="block px-3 py-2 rounded-lg text-sm font-semibold hover:bg-cyan-400/10" data-nav="activities">الأنشطة</a>
+      <a href="#team" class="block px-3 py-2 rounded-lg text-sm font-semibold hover:bg-cyan-400/10" data-nav="team">الفريق</a>
+      <a href="#competition" class="block px-3 py-2 rounded-lg text-sm font-semibold hover:bg-cyan-400/10" data-nav="competition">مسابقة القليوبية</a>
+      <a href="#services" class="block px-3 py-2 rounded-lg text-sm font-semibold hover:bg-cyan-400/10" data-nav="services">الشهادات واستضافة الورش</a>
+      <a href="#about" class="block px-3 py-2 rounded-lg text-sm font-semibold hover:bg-cyan-400/10" data-nav="about">عن الفريق</a>
+      <a href="#contact" class="block px-3 py-2 rounded-lg text-sm font-semibold hover:bg-amber-400/10" data-nav="contact">تواصل</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden hero-mesh circuit-accent">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-12 pb-16 lg:pt-20 lg:pb-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold badge-gold">
+              <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+              <span id="heroEyebrow">إدارة بنها التعليمية · مركز التطوير التكنولوجي · القليوبية</span>
+            </div>
+            <h1 class="text-3xl sm:text-5xl font-black leading-relaxed" id="heroTitle">
+              نبني <span class="gold-text">تقنيات مفتوحة المصدر</span> لاحتياجات حقيقية في التعليم والمجتمع
+            </h1>
+            <p class="text-base sm:text-lg leading-relaxed max-w-2xl" style="color: var(--text-secondary);" id="heroDesc">
+              فريق الأنامل الرقمية (DF Team) فريق طلابي تقني من مدارس بنها. نطوّر برمجيات وأنظمة مدمجة يستخدمها الناس فعليًا، ونجري أبحاثًا علمية نوثّق فيها ما ثبت وما لم يثبت، وننشر جميع أكوادنا علنًا على GitHub بترخيص MIT.
+            </p>
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a href="#projects" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm gold-btn" id="heroCtaPrimary">
+                <i data-lucide="layers" class="w-4 h-4"></i>
+                <span>استكشف المشاريع (9)</span>
+              </a>
+              <a href="#research" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold outline-btn" id="heroCtaSecondary">
+                <i data-lucide="flask-conical" class="w-4 h-4"></i>
+                <span>الأوراق البحثية (5)</span>
+              </a>
+              <a href="#contact" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold hover:underline" style="color: var(--gold-bright);" id="heroCtaJoin">
+                <span>انضم للفريق</span>
+                <i data-lucide="arrow-left" class="w-4 h-4 rtl-flip"></i>
+              </a>
+            </div>
+
+            <!-- KPI Metrics Strip -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4">
+              <div class="surface-static rounded-2xl p-4">
+                <div class="text-2xl sm:text-3xl font-black gold-text">9</div>
+                <div class="text-xs font-semibold mt-1" style="color: var(--text-muted);" id="kpiProjectsLabel">مشروع منشور</div>
+              </div>
+              <div class="surface-static rounded-2xl p-4">
+                <div class="text-2xl sm:text-3xl font-black gold-text">5</div>
+                <div class="text-xs font-semibold mt-1" style="color: var(--text-muted);" id="kpiResearchLabel">أوراق بحثية</div>
+              </div>
+              <div class="surface-static rounded-2xl p-4">
+                <div class="text-2xl sm:text-3xl font-black gold-text">21</div>
+                <div class="text-xs font-semibold mt-1" style="color: var(--text-muted);" id="kpiMembersLabel">عضوًا طلابيًا</div>
+              </div>
+              <div class="surface-static rounded-2xl p-4">
+                <div class="text-2xl sm:text-3xl font-black gold-text">13</div>
+                <div class="text-xs font-semibold mt-1" style="color: var(--text-muted);" id="kpiReposLabel">مستودع MIT</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Visual Card -->
+          <div class="lg:col-span-5">
+            <div class="surface-static rounded-3xl overflow-hidden p-2">
+              <div class="relative rounded-2xl overflow-hidden">
+                <img
+                  src="assets/hero-lab.jpg"
+                  alt="DF Team Innovation Lab"
+                  class="w-full h-64 sm:h-80 object-cover max-w-full"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent"></div>
+                <div class="absolute bottom-4 inset-x-4 flex items-end justify-between gap-3">
+                  <div>
+                    <div class="text-[11px] font-bold tracking-widest uppercase text-amber-300">IDEAS · CODE · IMPACT</div>
+                    <div class="text-white font-extrabold text-base sm:text-lg mt-0.5" id="heroImgCaption">من مدارس بنها إلى المنافسات العلمية</div>
+                  </div>
+                  <a href="https://github.com/Digital-Fingers-Team" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-white/15 text-white border border-white/25 hover:bg-white/25 backdrop-blur">
+                    <i data-lucide="github" class="w-4 h-4"></i>
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+              <div class="grid grid-cols-3 gap-2 p-3 text-center">
+                <div class="rounded-xl p-2.5" style="background: var(--bg-secondary);">
+                  <div class="text-xs font-bold" style="color: var(--gold-bright);" id="pillar1Title">مفتوح افتراضيًا</div>
+                  <div class="text-[11px] mt-0.5" style="color: var(--text-muted);" id="pillar1Sub">ترخيص MIT</div>
+                </div>
+                <div class="rounded-xl p-2.5" style="background: var(--bg-secondary);">
+                  <div class="text-xs font-bold" style="color: var(--gold-bright);" id="pillar2Title">نقيس قبل أن ندّعي</div>
+                  <div class="text-[11px] mt-0.5" style="color: var(--text-muted);" id="pillar2Sub">نتائج موثّقة</div>
+                </div>
+                <div class="rounded-xl p-2.5" style="background: var(--bg-secondary);">
+                  <div class="text-xs font-bold" style="color: var(--gold-bright);" id="pillar3Title">للسياق المحلي</div>
+                  <div class="text-[11px] mt-0.5" style="color: var(--text-muted);" id="pillar3Sub">عربي أولًا</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- 01. Projects Hub -->
+    <section id="projects" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 lg:py-20">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+        <div>
+          <span class="text-xs font-black tracking-widest uppercase" style="color: var(--gold);">01 · PORTFOLIO</span>
+          <h2 class="text-2xl sm:text-4xl font-black mt-1" id="projectsHeading">المشاريع التقنية المنشورة</h2>
+          <p class="text-sm sm:text-base mt-2 max-w-2xl" style="color: var(--text-secondary);" id="projectsSub">
+            تسعة مشاريع مفتوحة المصدر تغطي الإتاحة، الصحة، التعليم، مراكز الشباب، البيئة، علوم الفضاء، والصيانة التنبؤية — لكل مشروع مستودع عام على GitHub.
+          </p>
+        </div>
+        <div class="w-full lg:w-72 relative">
+          <input id="projectSearchInput" type="text" class="w-full rounded-xl px-4 py-2.5 text-sm input-field" placeholder="ابحث في المشاريع..." />
+        </div>
+      </div>
+
+      <!-- Featured Hardware Highlight Strip -->
+      <div class="surface-static rounded-3xl overflow-hidden mb-8 grid grid-cols-1 lg:grid-cols-12">
+        <div class="lg:col-span-5 relative min-h-[220px]">
+          <img
+            src="assets/projects-esp32.jpg"
+            alt="ESP32 Hardware & Digital Twin"
+            class="w-full h-full object-cover max-w-full"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+          <span class="absolute top-3 start-3 px-3 py-1 rounded-full text-xs font-bold badge-gold" id="featuredProjectTag">مشروع محوري · ESP32 + IoT</span>
+        </div>
+        <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-center">
+          <div class="flex flex-wrap items-center gap-2 text-xs font-bold mb-2">
+            <span class="px-2.5 py-1 rounded-full badge-gold">DT Edu</span>
+            <span class="px-2.5 py-1 rounded-full badge-muted" id="featuredProjectStatus">نسخة تجريبية متاحة · 2025</span>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-extrabold" id="featuredProjectTitle">توأم رقمي للفصل الدراسي بحساسات ESP32</h3>
+          <p class="text-sm sm:text-base mt-2 leading-relaxed" style="color: var(--text-secondary);" id="featuredProjectDesc">
+            منصة تعليمية تربط حساسات حقيقية داخل الفصل الدراسي (الحرارة، الرطوبة، الإضاءة، والضوضاء) بلوحات تحكم تعمل لحظيًا لأربعة أدوار مستقلة: المدير، المعلم، الطالب، وولي الأمر.
+          </p>
+          <div class="flex flex-wrap items-center gap-3 mt-5">
+            <button type="button" data-open-project="dtes" class="px-4 py-2 rounded-xl text-xs sm:text-sm gold-btn" id="featuredProjectDetailsBtn">استعراض التفاصيل</button>
+            <a href="https://github.com/Digital-Fingers-Team/dtes" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold outline-btn">
+              <i data-lucide="github" class="w-4 h-4"></i>
+              <span>Digital-Fingers-Team/dtes</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Standout Feature: DT Edu ESP32 Live Classroom Twin Simulator -->
+      <div class="surface-static rounded-3xl p-5 sm:p-7 mb-8 border" style="border-color: var(--border-strong);">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 mb-5">
+          <div>
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold badge-gold mb-1.5">
+              <i data-lucide="cpu" class="w-3.5 h-3.5"></i>
+              <span id="simBadge">تجربة تفاعلية حية · ESP32 Digital Twin</span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-black" id="simTitle">جرّب محاكي التوأم الرقمي للفصل الدراسي (DT Edu)</h3>
+            <p class="text-xs sm:text-sm mt-1" style="color: var(--text-secondary);" id="simDesc">حرّك قراءات الحساسات لمحاكاة بيئة الفصل الذكي ومتابعة مؤشر جودة التعلم والتنبيهات اللحظية.</p>
+          </div>
+          <div class="flex items-center gap-3 shrink-0">
+            <div class="rounded-2xl px-4 py-2.5 text-center border" style="background: var(--bg-secondary); border-color: var(--border-subtle);">
+              <div class="text-[11px] font-semibold" style="color: var(--text-muted);" id="simScoreLabel">مؤشر جودة الفصل</div>
+              <div id="simScoreVal" class="text-2xl font-black gold-text">94%</div>
+            </div>
+            <button type="button" id="simResetBtn" class="px-3.5 py-2.5 rounded-xl text-xs font-bold outline-btn">إعادة ضبط</button>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="rounded-2xl p-3.5" style="background: var(--bg-secondary);">
+            <div class="flex justify-between text-xs font-bold mb-2">
+              <span id="simTempLbl">الحرارة (DHT11)</span>
+              <span id="simTempRead" style="color: var(--cyan);" dir="ltr">23 °C</span>
+            </div>
+            <input id="simTemp" type="range" min="14" max="42" value="23" class="w-full accent-cyan-400 cursor-pointer" />
+          </div>
+          <div class="rounded-2xl p-3.5" style="background: var(--bg-secondary);">
+            <div class="flex justify-between text-xs font-bold mb-2">
+              <span id="simHumLbl">الرطوبة</span>
+              <span id="simHumRead" style="color: var(--cyan);" dir="ltr">48 %</span>
+            </div>
+            <input id="simHum" type="range" min="20" max="90" value="48" class="w-full accent-cyan-400 cursor-pointer" />
+          </div>
+          <div class="rounded-2xl p-3.5" style="background: var(--bg-secondary);">
+            <div class="flex justify-between text-xs font-bold mb-2">
+              <span id="simLightLbl">الإضاءة (LDR)</span>
+              <span id="simLightRead" style="color: var(--cyan);" dir="ltr">450 Lux</span>
+            </div>
+            <input id="simLight" type="range" min="50" max="900" step="10" value="450" class="w-full accent-cyan-400 cursor-pointer" />
+          </div>
+          <div class="rounded-2xl p-3.5" style="background: var(--bg-secondary);">
+            <div class="flex justify-between text-xs font-bold mb-2">
+              <span id="simNoiseLbl">الضوضاء</span>
+              <span id="simNoiseRead" style="color: var(--cyan);" dir="ltr">42 dB</span>
+            </div>
+            <input id="simNoise" type="range" min="25" max="95" value="42" class="w-full accent-cyan-400 cursor-pointer" />
+          </div>
+        </div>
+        <div id="simAlertBox" class="mt-4 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold border flex items-center gap-2" style="background: var(--bg-secondary); border-color: var(--border-subtle);"></div>
+
+        <!-- Secondary Live Demo: IDOS Colloquial Egyptian Arabic Triage Prototype -->
+        <div class="mt-6 pt-5 border-t" style="border-color: var(--border-subtle);">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold badge-gold">IDOS · Demo</span>
+              <h4 class="font-extrabold text-sm sm:text-base" id="idosDemoTitle">تجربة فهم العامية المصرية في نظام IDOS</h4>
+            </div>
+            <span class="text-[11px]" style="color: var(--text-muted);" id="idosDisclaimer">عرض تقني تجريبي للمشروع — لا يغني عن استشارة الطبيب</span>
+          </div>
+          <div class="flex flex-wrap gap-2 mb-3">
+            <button type="button" data-idos-sample="صداع وزغللة وإرهاق من امبارح" class="px-3 py-1 rounded-full text-xs pill-btn">«صداع وزغللة وإرهاق»</button>
+            <button type="button" data-idos-sample="سخونية عالية وكحة ناشفة وضيق نفس" class="px-3 py-1 rounded-full text-xs pill-btn">«سخونية وكحة ناشفة»</button>
+            <button type="button" data-idos-sample="وجع في بطني ومغص بعد الأكل" class="px-3 py-1 rounded-full text-xs pill-btn">«وجع في البطن ومغص»</button>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-2">
+            <input id="idosInput" type="text" class="flex-1 rounded-xl px-3.5 py-2 text-xs sm:text-sm input-field" placeholder="اكتب وصفًا بالعامية المصرية لتجربة تصنيف التخصص الطبي..." />
+            <button type="button" id="idosAnalyzeBtn" class="px-5 py-2 rounded-xl text-xs font-bold gold-btn shrink-0">تحليل تجريبي</button>
+          </div>
+          <div id="idosResultBox" class="hidden mt-3 rounded-xl p-3.5 text-xs sm:text-sm border" style="background: var(--bg-secondary); border-color: var(--border-strong);"></div>
+        </div>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div id="projectFilters" class="flex flex-wrap gap-2 mb-6"></div>
+
+      <!-- Projects Grid -->
+      <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- 02. Research Hub -->
+    <section id="research" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 lg:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-4 space-y-5">
+          <div>
+            <span class="text-xs font-black tracking-widest uppercase" style="color: var(--gold);">02 · RESEARCH</span>
+            <h2 class="text-2xl sm:text-4xl font-black mt-1" id="researchHeading">الأبحاث العلمية الموثّقة</h2>
+            <p class="text-sm sm:text-base mt-2 leading-relaxed" style="color: var(--text-secondary);" id="researchSub">
+              نعرض كل ورقة بحثية بشفافية كاملة: نوع النتائج (استكشافية، محاكاة، دراسة مسجّلة مسبقًا، أو بروتوكول بحثي)، وما ثبت وما لم يثبت، مع إمكانية نسخ الاستشهاد الأكاديمي فورًا.
+            </p>
+          </div>
+          <div class="surface-static rounded-3xl overflow-hidden">
+            <img
+              src="assets/research-quantum.jpg"
+              alt="Quantum Computing & Soft Robotics Research"
+              class="w-full h-52 object-cover max-w-full"
+            />
+            <div class="p-4">
+              <div class="text-xs font-bold" style="color: var(--gold-bright);" id="researchVisualTitle">منهجية علمية قابلة لإعادة الإنتاج</div>
+              <p class="text-xs mt-1 leading-relaxed" style="color: var(--text-muted);" id="researchVisualSub">
+                الحوسبة الكمية، الروبوتات اللينة، الصيانة التنبؤية، شبكات LoRa، والروبوتات المتنقلة — 5 أوراق بحثية أعدّها طلاب الفريق خلال أكتوبر ونوفمبر 2026.
+              </p>
+            </div>
+          </div>
+          <!-- Research Filters -->
+          <div id="researchFilters" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <div class="lg:col-span-8 space-y-4" id="researchList"></div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- 03. Open Source & Analytics -->
+    <section id="opensource" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 lg:py-20">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-xs font-black tracking-widest uppercase" style="color: var(--gold);">03 · OPEN SOURCE</span>
+          <h2 class="text-2xl sm:text-4xl font-black mt-1" id="osHeading">سجل مستودعات GitHub المفتوحة</h2>
+          <p class="text-sm sm:text-base mt-2 max-w-2xl" style="color: var(--text-secondary);" id="osSub">
+            13 مستودعًا عامًا جميعها مرخّصة بترخيص MIT، مع متابعة شفافة لحالة التوثيق (README) لتسهيل المساهمة وإعادة التشغيل.
+          </p>
+        </div>
+        <div id="repoFilters" class="flex flex-wrap gap-2"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <!-- Table -->
+        <div class="lg:col-span-8 surface-static rounded-3xl overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm text-start border-collapse">
+              <thead>
+                <tr class="border-b text-xs uppercase" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-muted);">
+                  <th class="py-3.5 px-4 text-start font-bold" id="thRepo">المستودع</th>
+                  <th class="py-3.5 px-4 text-start font-bold" id="thType">النوع</th>
+                  <th class="py-3.5 px-4 text-start font-bold" id="thLicense">الترخيص</th>
+                  <th class="py-3.5 px-4 text-start font-bold" id="thDocs">التوثيق</th>
+                </tr>
+              </thead>
+              <tbody id="reposTableBody" class="divide-y" style="border-color: var(--border-subtle);"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Chart + Contribution Card -->
+        <div class="lg:col-span-4 space-y-5">
+          <div class="surface-static rounded-3xl p-5">
+            <h3 class="font-bold text-sm mb-3" id="chartTitle">توزيع المستودعات والتوثيق (13 مستودعًا)</h3>
+            <div class="relative h-56">
+              <canvas id="repoChart"></canvas>
+            </div>
+          </div>
+          <div class="surface-static rounded-3xl p-5 space-y-3">
+            <div class="flex items-center gap-2 font-bold text-sm" style="color: var(--gold-bright);">
+              <i data-lucide="git-pull-request" class="w-4 h-4"></i>
+              <span id="contribTitle">كيف تساهم معنا؟</span>
+            </div>
+            <p class="text-xs leading-relaxed" style="color: var(--text-secondary);" id="contribDesc">
+              افتح Issue للإبلاغ عن خطأ أو اقتراح تطوير، أو أنشئ Fork ثم Branch وافتح Pull Request يشرح التعديل. نرحّب أيضًا بمحاولات إعادة إنتاج نتائج أبحاثنا العلمية.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <a href="https://github.com/Digital-Fingers-Team" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold gold-btn">
+                <i data-lucide="github" class="w-3.5 h-3.5"></i>
+                <span>GitHub Org</span>
+              </a>
+              <a href="https://huggingface.co/DF-Team" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold outline-btn">
+                <span>Hugging Face</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- 04. Newsroom & Media Hub (Press + YouTube TV + Facebook) -->
+    <section id="newsroom" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 lg:py-20">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-8">
+        <div>
+          <span class="text-xs font-black tracking-widest uppercase" style="color: var(--cyan);">04 · NEWSROOM &amp; MEDIA</span>
+          <h2 class="text-2xl sm:text-4xl font-black mt-1" id="newsHeading">أخبار الفريق والمركز الإعلامي</h2>
+          <p class="text-sm sm:text-base mt-2 max-w-2xl" style="color: var(--text-secondary);" id="newsSub">
+            تغطية شاملة لأحدث أخبار فريق الأنامل الرقمية في الصحافة المصرية، ولقاءات قناة «الحدث اليوم» التلفزيونية، ومنشورات الصفحة الرسمية على فيسبوك — مع مشغّل فيديو مدمج.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" id="copyPressKitBtn" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold outline-btn">
+            <i data-lucide="file-text" class="w-4 h-4" style="color: var(--gold);"></i>
+            <span id="pressKitLabel">نسخ النبذة الصحفية (Press Kit)</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="newsFilters" class="flex flex-wrap gap-2 mb-6"></div>
+      <div id="newsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- 05. Activities Timeline -->
+    <section id="activities" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 lg:py-20">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-xs font-black tracking-widest uppercase" style="color: var(--gold);">04 · TIMELINE</span>
+          <h2 class="text-2xl sm:text-4xl font-black mt-1" id="activitiesHeading">سجل الأنشطة والمحطات الموثّقة</h2>
+          <p class="text-sm sm:text-base mt-2 max-w-2xl" style="color: var(--text-secondary);" id="activitiesSub">
+            22 محطة ونشاطًا رسميًا من أغسطس 2025 حتى ديسمبر 2026: حملات Upgrade في مدارس بنها، معرض ISEF، مكتبة مصر العامة، الظهور التلفزيوني، وإطلاق مسابقة القليوبية.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <div id="activityYearFilters" class="flex gap-1.5"></div>
+        </div>
+      </div>
+
+      <div id="activityCatFilters" class="flex flex-wrap gap-2 mb-6"></div>
+      <div id="activitiesList" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- 05. Team Directory -->
+    <section id="team" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 lg:py-20">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-xs font-black tracking-widest uppercase" style="color: var(--gold);">05 · PEOPLE</span>
+          <h2 class="text-2xl sm:text-4xl font-black mt-1" id="teamHeading">أعضاء وقيادة الفريق</h2>
+          <p class="text-sm sm:text-base mt-2 max-w-2xl" style="color: var(--text-secondary);" id="teamSub">
+            إشراف مؤسسي من مركز التطوير التكنولوجي بإدارة بنها التعليمية، مع 21 طالبًا وطالبة موزعين على أقسام البرمجة والروبوتكس والإعلام والعمليات.
+          </p>
+        </div>
+        <div id="teamFilters" class="flex flex-wrap gap-2"></div>
+      </div>
+
+      <div id="teamGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"></div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- 06. About & Institutional Context -->
+    <section id="about" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 lg:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <div class="lg:col-span-5 space-y-5">
+          <span class="text-xs font-black tracking-widest uppercase" style="color: var(--gold);">06 · ABOUT DF TEAM</span>
+          <h2 class="text-2xl sm:text-4xl font-black" id="aboutHeading">تحت مظلة إدارة بنها التعليمية</h2>
+          <p class="text-sm sm:text-base leading-relaxed" style="color: var(--text-secondary);" id="aboutOrigin">
+            بدأ فريق الأنامل الرقمية في صيف 2025 داخل مدرسة الشهيد مدحت طلعت الرسمية للغات، ثم اعتُمد رسميًا على مستوى إدارة بنها التعليمية ليضم طلابًا من مدارس مختلفة دون أن يتبع مدرسة بعينها. ومنذ يناير 2026 أصبح مقره الدائم مركز التطوير التكنولوجي بالإدارة، التابعة لمديرية التربية والتعليم بالقليوبية.
+          </p>
+          <div class="surface-static rounded-2xl p-5 space-y-3">
+            <div>
+              <div class="text-xs font-bold uppercase" style="color: var(--gold-bright);" id="visionLabel">الرؤية</div>
+              <p class="text-sm mt-1" style="color: var(--text-secondary);" id="visionText">جيل من الطلاب قادر على بناء التقنيات التي يحتاجها مجتمعه، بدءًا من بنها والقليوبية.</p>
+            </div>
+            <div class="section-divider"></div>
+            <div>
+              <div class="text-xs font-bold uppercase" style="color: var(--gold-bright);" id="missionLabel">الرسالة</div>
+              <p class="text-sm mt-1" style="color: var(--text-secondary);" id="missionText">تمكين الطلاب تقنيًا وقياديًا، وتنفيذ مشاريع تعليمية وتنموية وتقنية مفتوحة، والمشاركة في المسابقات العلمية بأعمال موثّقة.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4" id="unitsCards"></div>
+          <div class="surface-static rounded-2xl p-5">
+            <div class="text-xs font-bold uppercase mb-3" style="color: var(--gold-bright);" id="valuesLabel">القيم الأساسية للفريق</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3" id="valuesGrid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- 07. Qalyubia Digital Fingers Competition Portal -->
+    <section id="competition" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 lg:py-20">
+      <div class="surface-static rounded-3xl p-6 sm:p-10 circuit-accent overflow-hidden border" style="border-color: var(--border-strong);">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-6 space-y-5">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold badge-gold">
+              <i data-lucide="trophy" class="w-3.5 h-3.5"></i>
+              <span id="compBadge">مسابقة محافظة القليوبية · ديسمبر 2026</span>
+            </div>
+            <h2 class="text-2xl sm:text-4xl font-black" id="compHeading">بوابة «مسابقة الأنامل الرقمية» بالقليوبية</h2>
+            <p class="text-sm sm:text-base leading-relaxed" style="color: var(--text-secondary);" id="compDesc">
+              مبادرة لاكتشاف ورعاية المبتكرين الشباب في البرمجة والروبوتات والذكاء الاصطناعي على مستوى محافظة القليوبية، بالتعاون المقترح بين فريق الأنامل الرقمية ومديرية الشباب والرياضة بالقليوبية وكيان شباب الدلتا.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="compTracks"></div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded-2xl p-5 sm:p-6 border" style="background: var(--bg-secondary); border-color: var(--border-subtle);">
+              <h3 class="text-base sm:text-lg font-extrabold mb-1" id="compFormTitle">التسجيل المبدئي للفرق والمبتكرين</h3>
+              <p class="text-xs mb-4" style="color: var(--text-muted);" id="compFormSub">سجّل بيانات فكرتك أو فريقك لتجهيز طلب مشاركة منظّم جاهز للإرسال إلى لجنة التنسيق.</p>
+              <form id="compForm" class="space-y-3">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <input id="compTeamName" type="text" required class="w-full rounded-xl px-3.5 py-2.5 text-xs sm:text-sm input-field" placeholder="اسم الفريق أو المتسابق *" />
+                  <input id="compCity" type="text" required class="w-full rounded-xl px-3.5 py-2.5 text-xs sm:text-sm input-field" placeholder="المدينة / المركز (مثال: بنها، شبين القناطر) *" />
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <input id="compSchool" type="text" required class="w-full rounded-xl px-3.5 py-2.5 text-xs sm:text-sm input-field" placeholder="المدرسة أو مركز الشباب *" />
+                  <select id="compTrackSelect" class="w-full rounded-xl px-3.5 py-2.5 text-xs sm:text-sm input-field">
+                    <option value="الذكاء الاصطناعي والبرمجة">الذكاء الاصطناعي والبرمجة</option>
+                    <option value="الروبوتات والأنظمة المدمجة (IoT)">الروبوتات والأنظمة المدمجة (IoT)</option>
+                    <option value="التطبيقات التعليمية والمجتمعية">التطبيقات التعليمية والمجتمعية</option>
+                    <option value="البحث العلمي والابتكار">البحث العلمي والابتكار</option>
+                  </select>
+                </div>
+                <textarea id="compIdea" rows="2" required class="w-full rounded-xl px-3.5 py-2.5 text-xs sm:text-sm input-field" placeholder="ملخص مختصر لفكرة المشروع أو الابتكار *"></textarea>
+                <div class="flex flex-wrap gap-2 pt-1">
+                  <button type="submit" class="px-5 py-2.5 rounded-xl text-xs sm:text-sm gold-btn" id="compSubmitBtn">تجهيز استمارة المسابقة</button>
+                  <button type="button" id="compCopyBtn" class="hidden px-4 py-2.5 rounded-xl text-xs font-bold outline-btn">نسخ الاستمارة</button>
+                  <a id="compMailto" href="mailto:info@dfteam-eg.com" class="hidden px-4 py-2.5 rounded-xl text-xs font-bold outline-btn">إرسال بالبريد</a>
+                </div>
+              </form>
+              <div id="compPreview" class="hidden mt-3 rounded-xl p-3 text-xs whitespace-pre-line border" style="background: var(--bg-card); border-color: var(--border-strong); color: var(--text-secondary);"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- 08. Digital Certificate Verification & School Workshop Hosting -->
+    <section id="services" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 lg:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Certificate Verifier -->
+        <div class="lg:col-span-6 surface-static rounded-3xl p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-black tracking-widest uppercase" style="color: var(--cyan);">CERTIFICATE VERIFICATION</span>
+            <h2 class="text-xl sm:text-2xl font-black mt-1" id="certHeading">التحقق من الشهادات الرقمية</h2>
+            <p class="text-xs sm:text-sm mt-2 leading-relaxed" style="color: var(--text-secondary);" id="certSub">
+              تحقق من صحة شهادات حملة Upgrade وبرامج TOT وورش فريق الأنامل الرقمية بإدخال الكود المطبوع على الشهادة.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mt-3 mb-4 text-[11px]">
+              <span style="color: var(--text-muted);" id="certSampleLbl">أكواد تجريبية للاختبار:</span>
+              <button type="button" data-cert-sample="DF-2026-UPG-001" class="px-2 py-0.5 rounded-md font-mono pill-btn">DF-2026-UPG-001</button>
+              <button type="button" data-cert-sample="DF-2026-TOT-002" class="px-2 py-0.5 rounded-md font-mono pill-btn">DF-2026-TOT-002</button>
+              <button type="button" data-cert-sample="DF-2025-ISEF-003" class="px-2 py-0.5 rounded-md font-mono pill-btn">DF-2025-ISEF-003</button>
+            </div>
+            <form id="certForm" class="flex flex-col sm:flex-row gap-2">
+              <input id="certInput" type="text" dir="ltr" class="flex-1 rounded-xl px-3.5 py-2.5 text-sm font-mono input-field" placeholder="DF-2026-UPG-001" />
+              <button type="submit" class="px-5 py-2.5 rounded-xl text-xs sm:text-sm gold-btn shrink-0" id="certVerifyBtn">تحقق الآن</button>
+            </form>
+            <div id="certResult" class="hidden mt-4 rounded-2xl p-4 border text-xs sm:text-sm"></div>
+          </div>
+          <p class="text-[11px] mt-4 pt-3 border-t" style="border-color: var(--border-subtle); color: var(--text-muted);" id="certNote">
+            * يرتبط هذا النظام في حزمة GitHub Pages بملف data/certificates.json لإضافة أرقام الشهادات الرسمية المعتمدة بسهولة.
+          </p>
+        </div>
+
+        <!-- School & Youth Center Workshop Hosting -->
+        <div class="lg:col-span-6 surface-static rounded-3xl p-6 sm:p-8">
+          <span class="text-xs font-black tracking-widest uppercase" style="color: var(--gold);">SCHOOLS &amp; PARTNERS</span>
+          <h2 class="text-xl sm:text-2xl font-black mt-1" id="hostHeading">استضف ورشة Upgrade في مدرستك</h2>
+          <p class="text-xs sm:text-sm mt-2 leading-relaxed mb-4" style="color: var(--text-secondary);" id="hostSub">
+            خدمة مخصصة لمديري المدارس ومراكز الشباب لطلب استضافة ورشة توعية تقنية مجانية أو عرض عملي لمشاريع الفريق مثل DT Edu وSLI.
+          </p>
+          <form id="hostForm" class="space-y-3">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <input id="hostOrg" type="text" required class="w-full rounded-xl px-3.5 py-2.5 text-xs sm:text-sm input-field" placeholder="اسم المدرسة أو مركز الشباب *" />
+              <input id="hostPerson" type="text" required class="w-full rounded-xl px-3.5 py-2.5 text-xs sm:text-sm input-field" placeholder="اسم المسؤول / المنسق *" />
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <input id="hostPhone" type="text" required class="w-full rounded-xl px-3.5 py-2.5 text-xs sm:text-sm input-field" placeholder="رقم التواصل *" />
+              <select id="hostProgram" class="w-full rounded-xl px-3.5 py-2.5 text-xs sm:text-sm input-field">
+                <option value="حملة Upgrade (توعية ومهارات رقمية)">حملة Upgrade (توعية ومهارات رقمية)</option>
+                <option value="عرض وتطبيق التوأم الرقمي DT Edu">عرض وتطبيق التوأم الرقمي DT Edu</option>
+                <option value="ورشة أساسيات البرمجة والذكاء الاصطناعي">ورشة أساسيات البرمجة والذكاء الاصطناعي</option>
+                <option value="شراكة وتعاون مؤسسي">شراكة وتعاون مؤسسي</option>
+              </select>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <button type="submit" class="px-5 py-2.5 rounded-xl text-xs sm:text-sm gold-btn" id="hostSubmitBtn">تجهيز طلب الاستضافة</button>
+              <a id="hostMailto" href="mailto:info@dfteam-eg.com" class="hidden px-4 py-2.5 rounded-xl text-xs font-bold outline-btn">إرسال عبر البريد</a>
+            </div>
+          </form>
+          <div id="hostPreview" class="hidden mt-3 rounded-xl p-3 text-xs whitespace-pre-line border" style="background: var(--bg-secondary); border-color: var(--border-strong); color: var(--text-secondary);"></div>
+        </div>
+      </div>
+
+      <!-- Interactive FAQ Accordion (SEO Matched) -->
+      <div class="mt-10 surface-static rounded-3xl p-6 sm:p-8">
+        <div class="mb-5">
+          <span class="text-xs font-black tracking-widest uppercase" style="color: var(--cyan);">FAQ</span>
+          <h3 class="text-xl sm:text-2xl font-black mt-1" id="faqHeading">الأسئلة الشائعة حول فريق الأنامل الرقمية</h3>
+        </div>
+        <div id="faqList" class="space-y-2.5"></div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- 09. Contact & Interactive Join Form -->
+    <section id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 lg:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <!-- Contact Info -->
+        <div class="lg:col-span-5 space-y-5">
+          <span class="text-xs font-black tracking-widest uppercase" style="color: var(--gold);">07 · CONTACT & JOIN</span>
+          <h2 class="text-2xl sm:text-4xl font-black" id="contactHeading">تواصل معنا أو انضم للفريق</h2>
+          <p class="text-sm sm:text-base leading-relaxed" style="color: var(--text-secondary);" id="contactSub">
+            للاستفسارات، التعاون المؤسسي، الطلبات الإعلامية، أو استخدام أحد مشاريعنا المفتوحة في مدرستك أو مؤسستك.
+          </p>
+
+          <div class="surface-static rounded-2xl p-5 space-y-4 text-sm">
+            <div class="flex items-start gap-3">
+              <i data-lucide="mail" class="w-5 h-5 shrink-0 mt-0.5" style="color: var(--gold);"></i>
+              <div>
+                <div class="text-xs" style="color: var(--text-muted);" id="emailLabel">البريد الإلكتروني</div>
+                <a href="mailto:info@dfteam-eg.com" class="font-bold hover:underline">info@dfteam-eg.com</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <i data-lucide="phone" class="w-5 h-5 shrink-0 mt-0.5" style="color: var(--gold);"></i>
+              <div>
+                <div class="text-xs" style="color: var(--text-muted);" id="phoneLabel">الهاتف</div>
+                <a href="tel:+201557732629" dir="ltr" class="font-bold hover:underline inline-block">0155 773 2629</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <i data-lucide="map-pin" class="w-5 h-5 shrink-0 mt-0.5" style="color: var(--gold);"></i>
+              <div>
+                <div class="text-xs" style="color: var(--text-muted);" id="addressLabel">المقر</div>
+                <div class="font-semibold" id="addressText">مركز التطوير التكنولوجي، إدارة بنها التعليمية، القليوبية، مصر</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="surface-static rounded-2xl p-5 space-y-2.5 text-xs sm:text-sm" style="color: var(--text-secondary);">
+            <div class="font-bold text-sm" style="color: var(--gold-bright);" id="joinRulesTitle">شروط وضوابط الانضمام</div>
+            <ul class="space-y-1.5 list-disc list-inside" id="joinRulesList"></ul>
+          </div>
+        </div>
+
+        <!-- Interactive Join Form -->
+        <div class="lg:col-span-7">
+          <div class="surface-static rounded-3xl p-6 sm:p-8">
+            <h3 class="text-lg sm:text-xl font-extrabold mb-1" id="formTitle">استمارة التقديم للانضمام لفريق الأنامل الرقمية</h3>
+            <p class="text-xs sm:text-sm mb-6" style="color: var(--text-muted);" id="formSubtitle">املأ البيانات لتجهيز رسالة تقديم منظمة جاهزة للإرسال مباشرة إلى info@dfteam-eg.com أو للنسخ الفوري.</p>
+
+            <form id="joinForm" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="applicantName" class="block text-xs font-bold mb-1.5" id="lblName">الاسم الكامل *</label>
+                  <input id="applicantName" type="text" required class="w-full rounded-xl px-3.5 py-2.5 text-sm input-field" placeholder="مثال: يوسف محمد" />
+                </div>
+                <div>
+                  <label for="applicantSchool" class="block text-xs font-bold mb-1.5" id="lblSchool">المدرسة *</label>
+                  <input id="applicantSchool" type="text" required class="w-full rounded-xl px-3.5 py-2.5 text-sm input-field" placeholder="مثال: مدرسة الشهيد مدحت طلعت" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="applicantGrade" class="block text-xs font-bold mb-1.5" id="lblGrade">الصف الدراسي *</label>
+                  <input id="applicantGrade" type="text" required class="w-full rounded-xl px-3.5 py-2.5 text-sm input-field" placeholder="مثال: الأول الثانوي" />
+                </div>
+                <div>
+                  <label for="applicantTrack" class="block text-xs font-bold mb-1.5" id="lblTrack">القسم المفضّل *</label>
+                  <select id="applicantTrack" class="w-full rounded-xl px-3.5 py-2.5 text-sm input-field">
+                    <option value="البرمجة">البرمجة (Programming)</option>
+                    <option value="الروبوتكس">الروبوتكس (Robotics)</option>
+                    <option value="الإعلام">الإعلام والتصميم (Media)</option>
+                    <option value="العمليات">العمليات وتنظيم الفعاليات (Operations)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="applicantNote" class="block text-xs font-bold mb-1.5" id="lblNote">اهتماماتك التقنية أو مشاريعك السابقة (اختياري)</label>
+                <textarea id="applicantNote" rows="3" class="w-full rounded-xl px-3.5 py-2.5 text-sm input-field" placeholder="اذكر المهارات التي تود تعلمها أو أي تجربة سابقة..."></textarea>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-3 pt-2">
+                <button type="submit" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm gold-btn" id="submitFormBtn">
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                  <span>تجهيز طلب الانضمام</span>
+                </button>
+                <button type="button" id="copyAppBtn" class="hidden inline-flex items-center gap-2 px-4 py-3 rounded-xl text-sm font-bold outline-btn">
+                  <i data-lucide="copy" class="w-4 h-4"></i>
+                  <span id="copyAppLabel">نسخ نص الطلب</span>
+                </button>
+                <a id="mailtoAppLink" href="mailto:info@dfteam-eg.com" class="hidden inline-flex items-center gap-2 px-4 py-3 rounded-xl text-sm font-bold outline-btn">
+                  <i data-lucide="mail" class="w-4 h-4"></i>
+                  <span id="mailtoAppLabel">فتح البريد للإرسال</span>
+                </a>
+              </div>
+            </form>
+
+            <div id="applicationPreview" class="hidden mt-5 rounded-2xl p-4 border text-xs sm:text-sm whitespace-pre-line" style="background: var(--bg-secondary); border-color: var(--border-strong); color: var(--text-secondary);"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t" style="background: var(--bg-secondary); border-color: var(--border-subtle);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <div class="font-extrabold text-base" id="footerBrand">فريق الأنامل الرقمية · DF Team</div>
+          <p class="text-xs mt-1 max-w-md" style="color: var(--text-muted);" id="footerDesc">
+            فريق تقني طلابي يعمل تحت مظلة إدارة بنها التعليمية بمحافظة القليوبية، يطوّر مشاريع وأبحاثًا مفتوحة المصدر تخدم التعليم والمجتمع.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 text-xs font-bold">
+          <a href="https://github.com/Digital-Fingers-Team" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg outline-btn">GitHub</a>
+          <a href="https://huggingface.co/DF-Team" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg outline-btn">Hugging Face</a>
+          <a href="https://facebook.com/dfteam" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg outline-btn">Facebook</a>
+          <a href="https://dfteam-eg.com" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg outline-btn">dfteam-eg.com</a>
+        </div>
+      </div>
+      <div class="section-divider my-6"></div>
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-2 text-xs" style="color: var(--text-muted);">
+        <span id="footerCopy">© 2025–2026 فريق الأنامل الرقمية، إدارة بنها التعليمية — جميع الأكواد مفتوحة المصدر بترخيص MIT</span>
+        <a href="https://github.com/Digital-Fingers-Team/dfteam-eg" target="_blank" rel="noopener noreferrer" class="hover:underline" style="color: var(--gold-bright);" id="footerRepoLink">كود الموقع على GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Detail Modal (Projects & Research) -->
+  <div id="detailModal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-4">
+    <div class="surface-static rounded-3xl max-w-2xl w-full max-h-[88vh] overflow-y-auto p-6 sm:p-8 relative">
+      <button id="closeDetailModal" type="button" class="absolute top-4 end-4 p-2 rounded-xl outline-btn" aria-label="Close">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+      <div id="detailModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Global Quick Search Modal -->
+  <div id="searchModal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-start justify-center p-4 pt-16 sm:pt-24">
+    <div class="surface-static rounded-3xl max-w-xl w-full overflow-hidden">
+      <div class="p-4 border-b flex items-center gap-3" style="border-color: var(--border-subtle);">
+        <i data-lucide="search" class="w-5 h-5 shrink-0" style="color: var(--gold);"></i>
+        <input id="globalSearchInput" type="text" class="w-full bg-transparent text-sm focus:outline-none" placeholder="ابحث عن مشروع، ورقة بحثية، عضو، أو نشاط..." />
+        <button id="closeSearchModal" type="button" class="p-1.5 rounded-lg outline-btn text-xs">ESC</button>
+      </div>
+      <div id="globalSearchResults" class="max-h-96 overflow-y-auto p-3 space-y-2"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-5 start-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-2xl text-xs sm:text-sm font-bold shadow-xl border" style="background: var(--bg-card); border-color: var(--gold); color: var(--gold-bright);"></div>
+
+  <script>
+    const DATA = {
+      projects: [
+        {
+          id: 'sli',
+          name: 'SLI',
+          repo: 'Digital-Fingers-Team/sli-ai',
+          year: '2026',
+          statusAr: 'نسخة تجريبية متاحة',
+          statusEn: 'Live demo',
+          hasDemo: true,
+          catAr: 'إتاحة',
+          catEn: 'Accessibility',
+          titleAr: 'مترجم لغة الإشارة العربية بالذكاء الاصطناعي',
+          titleEn: 'AI Interpreter for Arabic Sign Language',
+          descAr: 'يترجم SLI بين لغة الإشارة العربية والنص العربي والكلام في الاتجاهين، ويعمل بالكامل داخل المتصفح دون أن تغادر صور الكاميرا الجهاز حفاظًا على الخصوصية.',
+          descEn: 'Translates between Arabic Sign Language, Arabic text, and speech in both directions—running entirely in the browser so camera frames never leave the device.',
+          contributorsAr: ['إياد عبد الرؤوف', 'أنس محمد'],
+          contributorsEn: ['Eyad Abdelraouf', 'Anas Mohamed'],
+          siteUrl: 'https://dfteam-eg.com/projects/'
+        },
+        {
+          id: 'idos',
+          name: 'IDOS',
+          repo: 'Digital-Fingers-Team/idos',
+          year: '2026',
+          statusAr: 'نسخة تجريبية متاحة',
+          statusEn: 'Live demo',
+          hasDemo: true,
+          catAr: 'صحة',
+          catEn: 'Health',
+          titleAr: 'فحص مبدئي للأعراض بالعامية المصرية ونظام مستشفى',
+          titleEn: 'Egyptian Arabic Symptom Triage & Hospital System',
+          descAr: 'IDOS (التشخيص الفوري للأعراض) نظام مستشفى باللغة العربية يبدأ بفحص مبدئي للأعراض يفهم العامية المصرية، ثم يغطي المواعيد والسجل الطبي والتواصل مع الطبيب.',
+          descEn: 'An Arabic hospital system starting with preliminary symptom triage that understands colloquial Egyptian Arabic, extending to appointments, medical records, and doctor communication.',
+          contributorsAr: ['سلمى سامح', 'سهى سامح'],
+          contributorsEn: ['Salma Sameh', 'Soha Sameh'],
+          siteUrl: 'https://dfteam-eg.com/projects/'
+        },
+        {
+          id: 'dtes',
+          name: 'DT Edu',
+          repo: 'Digital-Fingers-Team/dtes',
+          year: '2025',
+          statusAr: 'نسخة تجريبية متاحة',
+          statusEn: 'Live demo',
+          hasDemo: true,
+          catAr: 'تعليم',
+          catEn: 'Education',
+          titleAr: 'توأم رقمي للفصل الدراسي بحساسات ESP32',
+          titleEn: 'Classroom Digital Twin with ESP32 Sensors',
+          descAr: 'منصة تعليمية تربط حساسات حقيقية في الفصل (الحرارة والرطوبة والإضاءة والضوضاء) بلوحات تحكم تعمل لحظيًا لأربعة أدوار: المدير والمعلم والطالب وولي الأمر.',
+          descEn: 'An educational platform connecting live classroom ESP32 sensors (temperature, humidity, light, noise) to real-time dashboards for four roles: admin, teacher, student, and parent.',
+          contributorsAr: ['أحمد العجيلي', 'البراء سعد السيد'],
+          contributorsEn: ['Ahmed El-Egely', 'Al-Baraa Saad'],
+          siteUrl: 'https://dfteam-eg.com/projects/'
+        },
+        {
+          id: 'qys',
+          name: 'QYS',
+          repo: 'Digital-Fingers-Team/QYS',
+          year: '2026',
+          statusAr: 'نسخة تجريبية متاحة',
+          statusEn: 'Live demo',
+          hasDemo: true,
+          catAr: 'شباب ورياضة',
+          catEn: 'Youth & Sports',
+          titleAr: 'منصة لإدارة مراكز الشباب والرياضة في القليوبية',
+          titleEn: 'Qalyubia Youth & Sports Centres Platform',
+          descAr: 'لوحات حسب الدور لإدارة المديرية ومديري المراكز والمستخدمين، مع رفع تقارير Excel الشهرية والتحقق منها، وخريطة للمراكز، ومساعد ذكي يفهم الصفحة الحالية ودور المستخدم.',
+          descEn: 'Role-based dashboards for Qalyubia Directorate, centre managers, and users—with monthly Excel report validation, interactive centre map, and context-aware assistant.',
+          contributorsAr: ['مريم الجوهري', 'حلا مجدي'],
+          contributorsEn: ['Mariam El-Gohary', 'Hla Magdy'],
+          siteUrl: 'https://dfteam-eg.com/projects/qys/'
+        },
+        {
+          id: 'kidedu',
+          name: 'Kid-Edu',
+          repo: 'Digital-Fingers-Team/Kid-Edu',
+          year: '2026',
+          statusAr: 'نسخة تجريبية متاحة',
+          statusEn: 'Live demo',
+          hasDemo: true,
+          catAr: 'تعليم',
+          catEn: 'Education',
+          titleAr: 'منصة تعلّم تفاعلية لرياض الأطفال',
+          titleEn: 'Interactive Kindergarten Learning Platform',
+          descAr: 'منصة تعليمية تفاعلية مصمّمة خصيصًا لمرحلة رياض الأطفال لتبسيط المهارات التأسيسية عبر أنشطة بصرية وصوتية عربية.',
+          descEn: 'An interactive Arabic learning platform tailored for kindergarten children with engaging foundational activities.',
+          contributorsAr: ['سلمى علاء', 'حلا سرحان'],
+          contributorsEn: ['Salma Alaa', 'Hla Sarhan'],
+          siteUrl: 'https://dfteam-eg.com/projects/'
+        },
+        {
+          id: 'ursa',
+          name: 'URSA',
+          repo: 'Digital-Fingers-Team/ursa',
+          year: '2026',
+          statusAr: 'نسخة تجريبية متاحة',
+          statusEn: 'Live demo',
+          hasDemo: true,
+          catAr: 'خدمات مجتمعية',
+          catEn: 'Community',
+          titleAr: 'منصة موحّدة للبلاغات المجتمعية',
+          titleEn: 'Unified Community Reporting Platform',
+          descAr: 'نظام رقمي موحّد لتسجيل ومتابعة البلاغات والمشكلات المجتمعية المحلية وتوجيهها بكفاءة.',
+          descEn: 'A unified platform for submitting, categorizing, and tracking local community service reports.',
+          contributorsAr: ['فريق البرمجة'],
+          contributorsEn: ['Programming Unit'],
+          siteUrl: 'https://dfteam-eg.com/projects/'
+        },
+        {
+          id: 'bekya',
+          name: 'Bekya',
+          repo: 'Digital-Fingers-Team/bbekya',
+          year: '2026',
+          statusAr: 'نسخة تجريبية متاحة',
+          statusEn: 'Live demo',
+          hasDemo: true,
+          catAr: 'بيئة',
+          catEn: 'Environment',
+          titleAr: 'نقاط مقابل المواد القابلة لإعادة التدوير',
+          titleEn: 'Recycling Rewards & Points Platform',
+          descAr: 'منصة بيئية تحفّز السلوك المستدام عبر نظام نقاط ومكافآت مقابل تسليم المواد القابلة لإعادة التدوير.',
+          descEn: 'An environmental platform incentivizing recycling through a digital points-and-rewards model.',
+          contributorsAr: ['فريق البرمجة'],
+          contributorsEn: ['Programming Unit'],
+          siteUrl: 'https://dfteam-eg.com/projects/'
+        },
+        {
+          id: 'blink',
+          name: 'BLINK',
+          repo: 'Digital-Fingers-Team/blink',
+          year: '2026',
+          statusAr: 'غير مستضاف حاليًا',
+          statusEn: 'Not hosted',
+          hasDemo: false,
+          catAr: 'علوم الفضاء',
+          catEn: 'Space Science',
+          titleAr: 'آلة زمن لصور تلسكوب SPHEREx',
+          titleEn: 'SPHEREx Telescope Time-Machine',
+          descAr: 'أداة ويب تجمع كل صور تلسكوب SPHEREx التابع لناسا لأي نقطة في السماء وتعرضها متتابعة، بالطريقة التي اكتُشف بها بلوتو عام 1930. بُنيت لتحدي NASA Space Apps.',
+          descEn: 'A web tool collecting NASA SPHEREx telescope observations for any sky coordinate and blinking them sequentially—inspired by Pluto’s 1930 discovery. Built for NASA Space Apps.',
+          contributorsAr: ['فريق الأنامل الرقمية'],
+          contributorsEn: ['DF Team'],
+          siteUrl: 'https://dfteam-eg.com/projects/blink/'
+        },
+        {
+          id: 'guard',
+          name: 'Guard',
+          repo: 'Digital-Fingers-Team/EMFPP.',
+          year: '2026',
+          statusAr: 'نسخة تجريبية متاحة',
+          statusEn: 'Live demo',
+          hasDemo: true,
+          catAr: 'هندسة وصيانة',
+          catEn: 'Engineering',
+          titleAr: 'إنذارات أعطال الآلات بضمان لنسبة الإخفاق',
+          titleEn: 'Machine-Failure Alerts with Miss-Rate Guarantees',
+          descAr: 'تطبيق عملي للصيانة التنبؤية يوفّر إنذارات مبكرة لأعطال الآلات مع ضمانات إحصائية معتمدة لنسبة الإخفاق.',
+          descEn: 'A predictive maintenance application delivering early machine-failure alarms with certified miss-rate guarantees.',
+          contributorsAr: ['سلمى علاء', 'حلا سرحان'],
+          contributorsEn: ['Salma Alaa', 'Hla Sarhan'],
+          siteUrl: 'https://dfteam-eg.com/projects/'
+        }
+      ],
+      research: [
+        {
+          id: 'theta-aware',
+          code: 'θ-Aware',
+          dateAr: 'نوفمبر 2026',
+          dateEn: 'November 2026',
+          domainAr: 'الحوسبة الكمية',
+          domainEn: 'Quantum Computing',
+          typeAr: 'نتائج استكشافية',
+          typeEn: 'Exploratory results',
+          title: 'θ-Aware: Measuring the Angle-Dependent Error of Fractional RZZ(θ) Gates on Superconducting Hardware, and What a Compiler Could Do with It',
+          summaryAr: 'تبلّغ IBM عن قيمة خطأ واحدة لبوابة RZZ(θ) الكسرية عند كل الزوايا، وتوضح وثائقها أنها نسخة من خطأ البوابة غير الكسرية. يدرس البحث الخطأ المعتمد على الزاوية على العتاد الفائق التوصيل وما يمكن لمُصرّف الكم (Compiler) الاستفادة منه.',
+          summaryEn: 'IBM reports a single error value for fractional RZZ(θ) gates across all angles; this study measures angle-dependent error on superconducting hardware and explores compiler-level optimizations.',
+          authorsAr: 'البراء سعد السيد، إياد عبد الرؤوف',
+          authorsEn: 'Al-Baraa Saad El-Sayed, Eyad Abdelraouf',
+          repo: 'Digital-Fingers-Team/theta-aware',
+          url: 'https://dfteam-eg.com/research/'
+        },
+        {
+          id: 'pneuma',
+          code: 'PNEUMA',
+          dateAr: 'أكتوبر 2026',
+          dateEn: 'October 2026',
+          domainAr: 'الروبوتات اللينة',
+          domainEn: 'Soft Robotics',
+          typeAr: 'نتائج محاكاة',
+          typeEn: 'Simulation results',
+          title: 'Hardware-Aware Training and Digital-Twin Evaluation of PNEUMA: A Pneumatic Moment-Balance Neural Network for Electronics-Free Soft-Robot Reflexes',
+          summaryAr: 'لا تستطيع الروبوتات اللينة المخصصة لغرف الرنين المغناطيسي وبيئات الإشعاع حمل أشباه موصلات؛ يقدّم البحث شبكة عصبية هوائية قائمة على توازن العزم لردود فعل خالية من الإلكترونيات.',
+          summaryEn: 'Soft robots designed for MRI suites and high-radiation environments cannot carry semiconductors. PNEUMA evaluates a pneumatic moment-balance neural network for electronics-free reflexes.',
+          authorsAr: 'عبد الله قدري',
+          authorsEn: 'Abdullah Qadry',
+          repo: null,
+          url: 'https://dfteam-eg.com/research/pneuma/'
+        },
+        {
+          id: 'failure-alert-guard',
+          code: 'Failure-alert guard',
+          dateAr: 'أكتوبر 2026',
+          dateEn: 'October 2026',
+          domainAr: 'الصيانة التنبؤية',
+          domainEn: 'Predictive Maintenance',
+          typeAr: 'دراسة مسجّلة مسبقًا',
+          typeEn: 'Pre-registered study',
+          title: 'Low Error Is Not a Safe Alarm: Certified Miss-Rate Guarantees for Machine-Failure Alerts, Tested on Simulated Jet Engines and 343,944 Real Hard Drives',
+          summaryAr: 'تُقيَّم نماذج التنبؤ بالعمر المتبقي للآلات عادةً بمتوسط خطئها، بينما يعمل فريق الصيانة على الإنذارات. تختبر الدراسة المسجّلة مسبقًا ضمانات معتمدة لنسبة الإخفاق على محركات نفاثة محاكاة و343,944 قرصًا صلبًا حقيقيًا.',
+          summaryEn: 'Remaining-useful-life models are typically judged by average error, whereas maintenance teams act on alarms. Tested on simulated jet engines and 343,944 real hard drives.',
+          authorsAr: 'سلمى علاء، حلا سرحان',
+          authorsEn: 'Salma Alaa, Hla Sarhan',
+          repo: 'Digital-Fingers-Team/failure-alert-guard',
+          url: 'https://dfteam-eg.com/en/research/failure-alert-guard/'
+        },
+        {
+          id: 'echosync',
+          code: 'EchoSync',
+          dateAr: 'أكتوبر 2026',
+          dateEn: 'October 2026',
+          domainAr: 'شبكات إنترنت الأشياء',
+          domainEn: 'IoT Networks',
+          typeAr: 'نتائج محاكاة',
+          typeEn: 'Simulation results',
+          title: 'Protocol-Level Optimization and Evaluation of EchoSync: A Broadcast-Based Data Synchronization Framework for Resource-Constrained LoRa Networks',
+          summaryAr: 'تحتاج عُقد شبكات LoRa البعيدة عن الإنترنت إلى إبقاء بياناتها المشتركة متطابقة، لكن المزامنة الثنائية تكبر خطيًا مع عدد العُقد تحت حد زمن البث 1%. يقدّم EchoSync إطار مزامنة قائمًا على البث.',
+          summaryEn: 'Offline LoRa nodes need shared-state synchronization under a 1% duty-cycle limit where pairwise sync scales linearly. EchoSync optimizes broadcast-based synchronization.',
+          authorsAr: 'ريتال، لمار محمود',
+          authorsEn: 'Retal, Lamar Mahmoud',
+          repo: 'Digital-Fingers-Team/echosync',
+          url: 'https://dfteam-eg.com/research/'
+        },
+        {
+          id: 'aura',
+          code: 'AURA',
+          dateAr: 'أكتوبر 2026',
+          dateEn: 'October 2026',
+          domainAr: 'الروبوتات المتنقلة',
+          domainEn: 'Mobile Robotics',
+          typeAr: 'بروتوكول بحثي',
+          typeEn: 'Research protocol',
+          title: 'AURA: Risk- and Uncertainty-Aware Adaptive Perception for Mobile Robots',
+          summaryAr: 'يدرس AURA جدولة معدل تشغيل الإدراك البصري في الروبوتات المتنقلة تكيفيًا وفق مستوى المخاطر وعدم اليقين في البيئة المحيطة.',
+          summaryEn: 'Investigates risk- and uncertainty-aware adaptive scheduling of visual perception rates in mobile robots.',
+          authorsAr: 'ساندي أدهم',
+          authorsEn: 'Sandy Adham',
+          repo: null,
+          url: 'https://dfteam-eg.com/research/'
+        }
+      ],
+      repos: [
+        { label: 'SLI', path: 'Digital-Fingers-Team/sli-ai', type: 'Project', license: 'MIT', hasReadme: true },
+        { label: 'IDOS', path: 'Digital-Fingers-Team/idos', type: 'Project', license: 'MIT', hasReadme: true },
+        { label: 'DT Edu', path: 'Digital-Fingers-Team/dtes', type: 'Project', license: 'MIT', hasReadme: false },
+        { label: 'QYS', path: 'Digital-Fingers-Team/QYS', type: 'Project', license: 'MIT', hasReadme: true },
+        { label: 'Kid-Edu', path: 'Digital-Fingers-Team/Kid-Edu', type: 'Project', license: 'MIT', hasReadme: false },
+        { label: 'URSA', path: 'Digital-Fingers-Team/ursa', type: 'Project', license: 'MIT', hasReadme: false },
+        { label: 'Bekya', path: 'Digital-Fingers-Team/bbekya', type: 'Project', license: 'MIT', hasReadme: false },
+        { label: 'BLINK', path: 'Digital-Fingers-Team/blink', type: 'Project', license: 'MIT', hasReadme: true },
+        { label: 'Guard', path: 'Digital-Fingers-Team/EMFPP.', type: 'Project', license: 'MIT', hasReadme: false },
+        { label: 'θ-Aware', path: 'Digital-Fingers-Team/theta-aware', type: 'Research', license: 'MIT', hasReadme: true },
+        { label: 'EchoSync', path: 'Digital-Fingers-Team/echosync', type: 'Research', license: 'MIT', hasReadme: true },
+        { label: 'Failure-alert guard', path: 'Digital-Fingers-Team/failure-alert-guard', type: 'Research', license: 'MIT', hasReadme: true },
+        { label: 'dfteam-eg.com', path: 'Digital-Fingers-Team/dfteam-eg', type: 'Website', license: 'MIT', hasReadme: true }
+      ],
+      activities: [
+        { dateAr: '22 ديسمبر 2026', dateEn: '22 Dec 2026', year: '2026', catAr: 'محطة', catEn: 'Milestone', titleAr: 'إطلاق «مسابقة الأنامل الرقمية» على مستوى القليوبية', titleEn: 'Qalyubia Digital Fingers Competition Launch', descAr: 'استقبلت الدكتورة إيمان رمضان مدير مديرية الشباب والرياضة بالقليوبية وبحضور أ. دعاء نبيه وكيل المديرية للشباب وفد الفريق بقيادة أحمد العجيلي لبحث شراكة تنظيم «مسابقة الأنامل الرقمية» بالتعاون مع المديرية وكيان شباب الدلتا.', descEn: 'Dr. Iman Ramadan (Director of Qalyubia Directorate of Youth & Sports) and Doaa Nabih welcomed DF Team led by Ahmed El-Egely to launch the Qalyubia-wide Digital Fingers Competition with Delta Youth Entity.', locAr: 'مديرية الشباب والرياضة بالقليوبية', locEn: 'Qalyubia Directorate of Youth & Sports', isNew: true },
+        { dateAr: '31 يوليو 2026', dateEn: '31 Jul 2026', year: '2026', catAr: 'إعلام', catEn: 'Media', titleAr: 'استضافة الفريق في برنامج «نقطة ومن أول السطر»', titleEn: 'TV Appearance on "Noqta w Men Awel El-Satr"', descAr: 'حلّ الفريق ضيفًا على قناة الحدث اليوم مع الإعلامية الدكتورة رحاب فارس للحديث عن مسيرة الفريق ومشاريعه خلال عامه الأول.', descEn: 'Featured on Al-Hadath Al-Youm TV with Dr. Rehab Fares highlighting DF Team’s first-year journey and projects.', locAr: 'قناة الحدث اليوم', locEn: 'Al-Hadath Al-Youm TV' },
+        { dateAr: '28 يوليو 2026', dateEn: '28 Jul 2026', year: '2026', catAr: 'فعالية', catEn: 'Event', titleAr: 'زيارة مدير إدارة بنها التعليمية خلال حملة Upgrade', titleEn: 'Benha Education Director Visit during Upgrade', descAr: 'زار الدكتور سعد عسل مدير إدارة بنها التعليمية والأستاذ أحمد زهران مدير الشؤون التنفيذية الفريقَ أثناء فعاليات حملة Upgrade لمتابعة سير العمل.', descEn: 'Dr. Saad Asal and Mr. Ahmed Zahran visited the team during Upgrade campaign sessions.', locAr: 'مدرسة بنها الثانوية بنات', locEn: 'Benha Secondary School for Girls' },
+        { dateAr: '9 أبريل 2026', dateEn: '9 Apr 2026', year: '2026', catAr: 'محطة', catEn: 'Milestone', titleAr: 'اجتماع الفريق في مكتبة مصر العامة', titleEn: 'Team Planning Meeting at Misr Public Library', descAr: 'بعد انتقال اجتماعات الفريق إلى مكتبة مصر العامة، ناقش الأعضاء خطة العمل والمشاريع للفترة التالية.', descEn: 'Following the transition of team meetings to Misr Public Library in Benha, members planned the next roadmap.', locAr: 'مكتبة مصر العامة، بنها', locEn: 'Misr Public Library, Benha' },
+        { dateAr: '13 مارس 2026', dateEn: '13 Mar 2026', year: '2026', catAr: 'حملة توعية', catEn: 'Outreach', titleAr: 'حملة Upgrade: المستوى الثاني', titleEn: 'Upgrade Campaign: Level 2', descAr: 'نفّذ الفريق المستوى الثاني من الحملة في مدرسة بنها الثانوية بنات ومدرسة أم المؤمنين الثانوية بنات.', descEn: 'Delivered Level 2 of Upgrade at Benha Secondary Girls and Om El-Mo’menin Secondary Girls schools.', locAr: 'بنها', locEn: 'Benha' },
+        { dateAr: '15 فبراير 2026', dateEn: '15 Feb 2026', year: '2026', catAr: 'حملة توعية', catEn: 'Outreach', titleAr: 'حملة Upgrade في مدرسة الشبان المسلمين', titleEn: 'Upgrade at Al-Shubban Al-Muslimeen School', descAr: 'جلسة من الحملة حضرها مدير مجمع مدارس الشبان المسلمين ومدير التطوير بالمديرية.', descEn: 'Campaign session attended by the school complex director and Directorate Technology Development Director.', locAr: 'مدرسة الشبان المسلمين، بنها', locEn: 'Al-Shubban Al-Muslimeen, Benha' },
+        { dateAr: '12 فبراير 2026', dateEn: '12 Feb 2026', year: '2026', catAr: 'حملة توعية', catEn: 'Outreach', titleAr: 'انطلاق المرحلة الأولى من حملة Upgrade', titleEn: 'Launch of Upgrade Campaign Phase 1', descAr: 'بدأت المرحلة الأولى من الحملة في مدرسة مصطفى كامل الرسمية للغات، وقدّم فيها الأعضاء المحتوى للطلاب.', descEn: 'Phase 1 kicked off at Mostafa Kamel Official Language School with student-led training.', locAr: 'مدرسة مصطفى كامل الرسمية للغات، بنها', locEn: 'Mostafa Kamel Language School, Benha' },
+        { dateAr: '10 فبراير 2026', dateEn: '10 Feb 2026', year: '2026', catAr: 'محطة', catEn: 'Milestone', titleAr: 'اعتماد حملة Upgrade رسميًا', titleEn: 'Official Accreditation of Upgrade Campaign', descAr: 'اعتماد حملة تنمية مهارات الشباب من مديرية التربية والتعليم بالقليوبية (د. ياسر محمود) ومديرية الشباب والرياضة بالقليوبية (د. وليد الفرماوي).', descEn: 'Accredited by Qalyubia Directorate of Education (Dr. Yasser Mahmoud) and Youth & Sports (Dr. Walid El-Farmawy).', locAr: 'القليوبية', locEn: 'Qalyubia' },
+        { dateAr: '25 يناير 2026', dateEn: '25 Jan 2026', year: '2026', catAr: 'حملة توعية', catEn: 'Outreach', titleAr: 'فعالية توعوية في المدرسة المصرية الدولية (EIS)', titleEn: 'Outreach Event at Egyptian International School', descAr: 'نظّم الفريق فعالية توعوية للطلاب، واستقبلته الأستاذة إيمان رجب مديرة المرحلة.', descEn: 'Organized a student tech awareness event hosted by Principal Iman Ragab.', locAr: 'المدرسة المصرية الدولية (EIS)، الشيخ زايد', locEn: 'EIS, Sheikh Zayed' },
+        { dateAr: '19 يناير 2026', dateEn: '19 Jan 2026', year: '2026', catAr: 'محطة', catEn: 'Milestone', titleAr: 'مقر دائم في مركز التطوير التكنولوجي', titleEn: 'Permanent HQ at Technology Development Center', descAr: 'انتقل الفريق إلى مركز التطوير التكنولوجي بإدارة بنها التعليمية، وزار الأستاذ أحمد ذكي مدير الإدارة المركز للاطلاع على عمل الفريق.', descEn: 'Established permanent HQ at Benha Technology Development Center with a visit from Administration Director Ahmed Zaki.', locAr: 'مركز التطوير التكنولوجي، إدارة بنها', locEn: 'Tech Development Center, Benha' },
+        { dateAr: '10 ديسمبر 2025', dateEn: '10 Dec 2025', year: '2025', catAr: 'مسابقة', catEn: 'Competition', titleAr: 'معرض ISEF — المركز الأول محليًا', titleEn: 'ISEF Local Fair — 1st Place', descAr: 'حصل مشروع البراء سعد السيد وأحمد العجيلي على المركز الأول على مستوى إدارة بنها في فئة تحت السن.', descEn: 'Al-Baraa Saad and Ahmed El-Egely won 1st place across Benha Administration in the junior division.', locAr: 'إدارة بنها التعليمية', locEn: 'Benha Administration' },
+        { dateAr: '18 نوفمبر 2025', dateEn: '18 Nov 2025', year: '2025', catAr: 'مسابقة', catEn: 'Competition', titleAr: 'معرض ISEF — المستوى الإداري', titleEn: 'ISEF Administration Level', descAr: 'شارك الفريق بأربعة مشاريع وثمانية أعضاء، وتأهل مشروعان وأربعة أعضاء إلى المستوى المحلي.', descEn: 'Participated with 4 projects and 8 members; 2 projects and 4 members qualified for the local level.', locAr: 'إدارة بنها التعليمية', locEn: 'Benha Administration' },
+        { dateAr: '2 أكتوبر 2025', dateEn: '2 Oct 2025', year: '2025', catAr: 'تدريب', catEn: 'Training', titleAr: 'ورشة تطوير المواقع', titleEn: 'Web Development Workshop', descAr: 'أساسيات بناء مواقع الويب — التدريب: البراء سعد.', descEn: 'Web development fundamentals led by Al-Baraa Saad.', locAr: 'بنها', locEn: 'Benha' },
+        { dateAr: '17 سبتمبر 2025', dateEn: '17 Sep 2025', year: '2025', catAr: 'فعالية', catEn: 'Event', titleAr: 'عرض أعمال الفريق الأول', titleEn: 'First Team Showcase', descAr: 'عرض الأعضاء ما أنجزوه خلال أول شهر ونصف من النشاط بحضور قيادات من الإدارة التعليمية.', descEn: 'Members presented their first 6 weeks of projects before Educational Administration leaders.', locAr: 'بنها', locEn: 'Benha' },
+        { dateAr: '13 سبتمبر 2025', dateEn: '13 Sep 2025', year: '2025', catAr: 'إعلام', catEn: 'Media', titleAr: 'أول ظهور تلفزيوني للفريق', titleEn: 'First TV Appearance', descAr: 'تكريم قائد الفريق، المدرب الدولي المعتمد أحمد العجيلي، على شاشة التلفاز.', descEn: 'Television recognition of team leader and certified international trainer Ahmed El-Egely.', locAr: 'تلفزيون', locEn: 'Television' },
+        { dateAr: 'سبتمبر 2025', dateEn: 'Sep 2025', year: '2025', catAr: 'فعالية', catEn: 'Event', titleAr: 'الندوة الثقافية الثالثة: مهارات الاتصال والتواصل', titleEn: '3rd Cultural Seminar: Communication Skills', descAr: 'ندوة لأولياء الأمور والطلاب عن الفرق بين الاتصال والتواصل وأثرهما في بناء علاقات فعّالة.', descEn: 'Seminar for parents and students on effective communication.', locAr: 'مدرسة الشهيد مدحت طلعت الرسمية للغات', locEn: 'Shahid Medhat Talaat School' },
+        { dateAr: '30 أغسطس 2025', dateEn: '30 Aug 2025', year: '2025', catAr: 'فعالية', catEn: 'Event', titleAr: 'ندوة مهارات الاتصال والتواصل الفعّال', titleEn: 'Effective Communication Seminar', descAr: 'تدريبات عملية وتمارين تفاعلية في التواصل والعمل الجماعي للأعضاء والطلاب.', descEn: 'Hands-on exercises in teamwork and communication.', locAr: 'بنها', locEn: 'Benha' },
+        { dateAr: '25 أغسطس 2025', dateEn: '25 Aug 2025', year: '2025', catAr: 'تدريب', catEn: 'Training', titleAr: 'ورشة برمجة Scratch', titleEn: 'Scratch Programming Workshop', descAr: 'أساسيات البرمجة في بيئة Scratch عبر إنشاء ألعاب وقصص ورسوم متحركة — التدريب: إياد عبد الرؤوف.', descEn: 'Programming fundamentals with Scratch games and animations led by Eyad Abdelraouf.', locAr: 'بنها', locEn: 'Benha' },
+        { dateAr: '20 أغسطس 2025', dateEn: '20 Aug 2025', year: '2025', catAr: 'تدريب', catEn: 'Training', titleAr: 'منحة إعداد القادة', titleEn: 'Leadership Preparation Grant', descAr: 'تدريب للأعضاء على مهارات القيادة وتدريب الآخرين — التدريب: أحمد العجيلي.', descEn: 'Leadership and peer-mentoring training led by Ahmed El-Egely.', locAr: 'بنها', locEn: 'Benha' },
+        { dateAr: '13 أغسطس 2025', dateEn: '13 Aug 2025', year: '2025', catAr: 'تدريب', catEn: 'Training', titleAr: 'مهارات التواصل الفعّال (ITI)', titleEn: 'Effective Presentation Skills (ITI)', descAr: 'تدريب على التواصل مع المتدربين ومهارات الإلقاء أمام الجمهور، قدّمه مدرب من معهد تكنولوجيا المعلومات (ITI) — أ. أسماء صابر.', descEn: 'Public speaking and trainee communication delivered by ITI trainer Asmaa Saber.', locAr: 'بنها', locEn: 'Benha' },
+        { dateAr: '12 أغسطس 2025', dateEn: '12 Aug 2025', year: '2025', catAr: 'تدريب', catEn: 'Training', titleAr: 'برنامج تدريب المدربين (TOT)', titleEn: 'Training of Trainers (TOT)', descAr: 'أول أيام الأعضاء في الفريق: كيف تصبح مدربًا ناجحًا — التدريب: أحمد العجيلي.', descEn: 'Foundational TOT track led by Ahmed El-Egely.', locAr: 'بنها', locEn: 'Benha' },
+        { dateAr: '1 أغسطس 2025', dateEn: '1 Aug 2025', year: '2025', catAr: 'تدريب', catEn: 'Training', titleAr: 'مقدمة في أساسيات Python', titleEn: 'Introduction to Python Basics', descAr: 'المفاهيم الأساسية للغة Python — التدريب: أحمد العجيلي.', descEn: 'Core Python programming concepts led by Ahmed El-Egely.', locAr: 'بنها', locEn: 'Benha' }
+      ],
+      team: [
+        { nameAr: 'أ. عماد الدين صالح', nameEn: 'Mr. Emad El-Din Saleh', roleAr: 'المشرف العام والإداري · مدير مركز التطوير', roleEn: 'General & Admin Supervisor · Center Director', unit: 'supervision', works: [] },
+        { nameAr: 'أ. خضرة عبد الباسط السيد', nameEn: 'Ms. Khadra Abdelbaset', roleAr: 'المشرف التنفيذي', roleEn: 'Executive Supervisor', unit: 'supervision', works: [] },
+        { nameAr: 'أحمد العجيلي', nameEn: 'Ahmed El-Egely', roleAr: 'القائد العام ومؤسس الفريق', roleEn: 'General Leader & Founder', unit: 'leadership', works: ['DT Edu'] },
+        { nameAr: 'إياد عبد الرؤوف', nameEn: 'Eyad Abdelraouf', roleAr: 'نائب القائد العام', roleEn: 'Deputy General Leader', unit: 'leadership', works: ['SLI', 'θ-Aware'] },
+        { nameAr: 'سلمى سامح', nameEn: 'Salma Sameh', roleAr: 'القائد التنفيذي', roleEn: 'Executive Leader', unit: 'leadership', works: ['IDOS'] },
+        { nameAr: 'سلمى علاء', nameEn: 'Salma Alaa', roleAr: 'نائب القائد التنفيذي', roleEn: 'Deputy Executive Leader', unit: 'leadership', works: ['Kid-Edu', 'Failure-alert guard'] },
+        { nameAr: 'البراء سعد السيد', nameEn: 'Al-Baraa Saad El-Sayed', roleAr: 'قائد البرمجة', roleEn: 'Programming Lead', unit: 'leadership', works: ['DT Edu', 'θ-Aware'] },
+        { nameAr: 'حلا سرحان', nameEn: 'Hla Sarhan', roleAr: 'قائدة الفريق الإعلامي', roleEn: 'Media Lead', unit: 'leadership', works: ['Kid-Edu', 'Failure-alert guard'] },
+        { nameAr: 'حلا محمد رشاد', nameEn: 'Hla Mohamed Rashad', roleAr: 'قائدة قسم العمليات', roleEn: 'Operations Lead', unit: 'leadership', works: [] },
+        { nameAr: 'أنس محمد', nameEn: 'Anas Mohamed', roleAr: 'قائد الروبوتكس', roleEn: 'Robotics Lead', unit: 'leadership', works: ['SLI'] },
+        { nameAr: 'سهى سامح', nameEn: 'Soha Sameh', roleAr: 'عضو قسم البرمجة', roleEn: 'Programming Member', unit: 'programming', works: ['IDOS'] },
+        { nameAr: 'مهند أحمد', nameEn: 'Mohanad Ahmed', roleAr: 'عضو قسم البرمجة', roleEn: 'Programming Member', unit: 'programming', works: [] },
+        { nameAr: 'عبد الله قدري', nameEn: 'Abdullah Qadry', roleAr: 'عضو قسم البرمجة', roleEn: 'Programming Member', unit: 'programming', works: ['PNEUMA'] },
+        { nameAr: 'آلاء السيد', nameEn: 'Alaa El-Sayed', roleAr: 'عضو قسم البرمجة', roleEn: 'Programming Member', unit: 'programming', works: [] },
+        { nameAr: 'عبد الله إسلام', nameEn: 'Abdullah Islam', roleAr: 'عضو قسم البرمجة', roleEn: 'Programming Member', unit: 'programming', works: [] },
+        { nameAr: 'مريم الجوهري', nameEn: 'Mariam El-Gohary', roleAr: 'عضو قسم البرمجة', roleEn: 'Programming Member', unit: 'programming', works: ['QYS'] },
+        { nameAr: 'حلا مجدي', nameEn: 'Hla Magdy', roleAr: 'عضو قسم البرمجة', roleEn: 'Programming Member', unit: 'programming', works: ['QYS'] },
+        { nameAr: 'حبيبة طلال', nameEn: 'Habiba Talal', roleAr: 'برمجة وروبوتكس', roleEn: 'Programming & Robotics', unit: 'robotics', works: [] },
+        { nameAr: 'ساندي أدهم', nameEn: 'Sandy Adham', roleAr: 'الفريق الإعلامي', roleEn: 'Media Team', unit: 'media', works: ['AURA'] },
+        { nameAr: 'لمار محمود', nameEn: 'Lamar Mahmoud', roleAr: 'الفريق الإعلامي', roleEn: 'Media Team', unit: 'media', works: ['EchoSync'] },
+        { nameAr: 'سلمى رامي', nameEn: 'Salma Ramy', roleAr: 'قسم العمليات', roleEn: 'Operations Member', unit: 'operations', works: [] },
+        { nameAr: 'آسر حاتم', nameEn: 'Aser Hatem', roleAr: 'قسم العمليات', roleEn: 'Operations Member', unit: 'operations', works: [] },
+        { nameAr: 'إياد أحمد', nameEn: 'Eyad Ahmed', roleAr: 'قسم العمليات', roleEn: 'Operations Member', unit: 'operations', works: [] }
+      ],
+      units: [
+        { icon: 'code-2', titleAr: 'البرمجة', titleEn: 'Programming', descAr: 'تطوير المواقع والتطبيقات ونماذج الذكاء الاصطناعي المفتوحة.', descEn: 'Websites, applications, and open-source AI models.' },
+        { icon: 'cpu', titleAr: 'الروبوتكس', titleEn: 'Robotics', descAr: 'الأنظمة المدمجة والمتحكمات الدقيقة مثل ESP32 والحساسات.', descEn: 'Embedded systems, microcontrollers like ESP32, and sensors.' },
+        { icon: 'camera', titleAr: 'الإعلام', titleEn: 'Media', descAr: 'المحتوى المرئي والتصميم وتوثيق الفعاليات والأنشطة.', descEn: 'Visual storytelling, design, and documenting team activities.' },
+        { icon: 'calendar-check', titleAr: 'العمليات', titleEn: 'Operations', descAr: 'تنظيم الفعاليات وتوزيع المهام ومتابعة الجداول الزمنية.', descEn: 'Event organization, task allocation, and schedules.' }
+      ],
+      values: [
+        { titleAr: 'الابتكار المفيد', titleEn: 'Useful Innovation', descAr: 'أفكار تقنية تحل مشكلة حقيقية.', descEn: 'Tech ideas solving real needs.' },
+        { titleAr: 'الجودة', titleEn: 'Quality', descAr: 'عمل نختبره ونوثّقه قبل عرضه.', descEn: 'Tested and documented work.' },
+        { titleAr: 'العمل الجماعي', titleEn: 'Teamwork', descAr: 'تكامل البرمجة والروبوتكس والإعلام والعمليات.', descEn: 'Cross-unit collaboration.' },
+        { titleAr: 'المسؤولية المجتمعية', titleEn: 'Social Impact', descAr: 'خدمة المجتمع التعليمي ومن حوله.', descEn: 'Serving the local community.' },
+        { titleAr: 'القيادة', titleEn: 'Leadership', descAr: 'كل عضو يتعلّم أن يقود ويدرّب غيره.', descEn: 'Every member learns to lead.' }
+      ],
+      news: [
+        {
+          id: 'news-gomhuria-2026',
+          type: 'press',
+          sourceAr: 'بوابة الجمهورية أونلاين',
+          sourceEn: 'Gomhuria Online',
+          dateAr: '22 ديسمبر 2026',
+          dateEn: '22 Dec 2026',
+          titleAr: 'إطلاق «مسابقة الأنامل الرقمية» بالقليوبية لاكتشاف المبتكرين الشباب في التكنولوجيا والذكاء الاصطناعي',
+          titleEn: 'Launch of Qalyubia Digital Fingers Competition for Young Tech & AI Innovators',
+          descAr: 'استقبلت الدكتورة إيمان رمضان مدير مديرية الشباب والرياضة بالقليوبية وبحضور أ. دعاء نبيه وكيل المديرية للشباب وفد فريق الأنامل الرقمية بقيادة أحمد العجيلي لبحث شراكة تنظيم المسابقة على مستوى المحافظة بالتعاون مع المديرية وكيان شباب الدلتا.',
+          descEn: 'Dr. Iman Ramadan (Director of Qalyubia Directorate of Youth & Sports) welcomed DF Team led by Ahmed El-Egely to launch a governorate-wide tech & AI competition with Delta Youth Entity.',
+          url: 'https://www.gomhuriaonline.com/5073645',
+          youtubeId: null
+        },
+        {
+          id: 'yt-hadath-1',
+          type: 'video',
+          sourceAr: 'قناة الحدث اليوم · يوتيوب',
+          sourceEn: 'Al-Hadath Al-Youm TV · YouTube',
+          dateAr: '31 يوليو 2026',
+          dateEn: '31 Jul 2026',
+          duration: '01:40',
+          titleAr: 'عضو فريق الأنامل الرقمية يكشف تجربته وكيفية إتقانه لعالم البرمجة',
+          titleEn: 'DF Team Member Reveals His Journey and How He Mastered Programming',
+          descAr: 'مقطع من استضافة فريق الأنامل الرقمية على شاشة قناة الحدث اليوم للحديث عن تجربة التعلم العملي وإتقان البرمجة ضمن أنشطة الفريق.',
+          descEn: 'TV interview clip on Al-Hadath Al-Youm highlighting hands-on coding mastery inside DF Team.',
+          url: 'https://www.youtube.com/watch?v=zYSDwPJAxK8',
+          youtubeId: 'zYSDwPJAxK8'
+        },
+        {
+          id: 'yt-hadath-2',
+          type: 'video',
+          sourceAr: 'قناة الحدث اليوم · يوتيوب',
+          sourceEn: 'Al-Hadath Al-Youm TV · YouTube',
+          dateAr: '31 يوليو 2026',
+          dateEn: '31 Jul 2026',
+          duration: '05:55',
+          titleAr: 'عضو فريق الأنامل الرقمية يروي قصة دخوله في عالم البرمجة وكيفية التطوير داخل المدرسة',
+          titleEn: 'DF Team Member Shares His Programming Story & School Tech Development',
+          descAr: 'حوار تلفزيوني مطوّل على قناة الحدث اليوم حول بداية دخول الطلاب عالم البرمجة ونقل ثقافة التطوير التقني داخل مدارس بنها.',
+          descEn: 'Extended TV segment on Al-Hadath Al-Youm about student coding journeys and school-based innovation in Benha.',
+          url: 'https://www.youtube.com/watch?v=XGzIVXbH3d4',
+          youtubeId: 'XGzIVXbH3d4'
+        },
+        {
+          id: 'yt-hadath-3',
+          type: 'video',
+          sourceAr: 'قناة الحدث اليوم · يوتيوب',
+          sourceEn: 'Al-Hadath Al-Youm TV · YouTube',
+          dateAr: '31 يوليو 2026',
+          dateEn: '31 Jul 2026',
+          duration: '02:50',
+          titleAr: 'عضو فريق الأنامل الرقمية تكشف عن أشهر التطبيقات الذكية المميزة والاستفادة منها داخل المجتمع',
+          titleEn: 'DF Team Member Highlights Flagship Smart Community Apps',
+          descAr: 'استعراض لأبرز التطبيقات الذكية التي يطورها فريق الأنامل الرقمية وكيفية توظيفها لخدمة التعليم والمجتمع المحلي.',
+          descEn: 'Overview of DF Team’s flagship smart apps and their practical community impact.',
+          url: 'https://www.youtube.com/watch?v=H1l9S8WB8gk',
+          youtubeId: 'H1l9S8WB8gk'
+        },
+        {
+          id: 'fb-break-dec16',
+          type: 'social',
+          sourceAr: 'فيسبوك الرسمي · dfteam',
+          sourceEn: 'Official Facebook · dfteam',
+          dateAr: '16 ديسمبر 2026',
+          dateEn: '16 Dec 2026',
+          titleAr: 'إعلان إداري رسمي: تنظيم إجازة الفريق تحت مظلة مركز التطوير التكنولوجي',
+          titleEn: 'Official Admin Notice: Team Break Schedule under Tech Development Center',
+          descAr: 'بيان إداري صادر عن قيادة الفريق عبر صفحة فيسبوك الرسمية لتنظيم مواعيد الإجازة واستئناف المشاريع تحت إشراف مركز التطوير التكنولوجي بإدارة بنها.',
+          descEn: 'Official administrative update posted on DF Team’s Facebook page regarding team break schedules under Benha Tech Development Center.',
+          url: 'https://www.facebook.com/photo?fbid=122146356987231583&set=pb.61586947496929.-2207520000',
+          youtubeId: null
+        },
+        {
+          id: 'fb-isef-dec5',
+          type: 'social',
+          sourceAr: 'فيسبوك الرسمي · dfteam',
+          sourceEn: 'Official Facebook · dfteam',
+          dateAr: '5 ديسمبر 2026',
+          dateEn: '5 Dec 2026',
+          titleAr: 'تهنئة الفائزين بالمركز الأول ومشاركات فريق الأنامل الرقمية في مسابقة ISEF',
+          titleEn: 'Celebrating 1st Place Winners & DF Team Participants at ISEF',
+          descAr: 'تغطية رسمية على صفحة فيسبوك لتكريم الفائزين بالمركز الأول واستعراض مشاركات أعضاء الفريق في معرض العلوم والهندسة ISEF.',
+          descEn: 'Official Facebook showcase honoring 1st-place winners and DF Team ISEF competitors.',
+          url: 'https://www.facebook.com/photo/?fbid=122145162135231583&set=pb.61586947496929.-2207520000',
+          youtubeId: null
+        }
+      ],
+      compTracks: [
+        { icon: 'brain-circuit', ar: 'الذكاء الاصطناعي والبرمجة', en: 'AI & Software', subAr: 'تطبيقات ويب وموبايل ونماذج ذكية', subEn: 'Web, mobile & AI models' },
+        { icon: 'cpu', ar: 'الروبوتات وIoT', en: 'Robotics & IoT', subAr: 'أنظمة مدمجة وحساسات ESP32', subEn: 'Embedded systems & sensors' },
+        { icon: 'graduation-cap', ar: 'التعليم والمجتمع', en: 'EdTech & Impact', subAr: 'حلول رقمية تخدم المدارس والمواطنين', subEn: 'Community & school platforms' },
+        { icon: 'microscope', ar: 'البحث العلمي', en: 'Scientific Research', subAr: 'أوراق بحثية قابلة لإعادة الإنتاج', subEn: 'Reproducible student research' }
+      ],
+      sampleCertificates: {
+        'DF-2026-UPG-001': { holderAr: 'نموذج تجريبي — طالب بحملة Upgrade', holderEn: 'Demo Record — Upgrade Student', programAr: 'حملة Upgrade: المستوى الثاني للمهارات الرقمية', programEn: 'Upgrade Campaign: Level 2 Digital Skills', date: '2026-03-13', issuerAr: 'فريق الأنامل الرقمية · مركز التطوير التكنولوجي ببنها', issuerEn: 'DF Team · Benha Tech Development Center' },
+        'DF-2026-TOT-002': { holderAr: 'نموذج تجريبي — متدرب TOT', holderEn: 'Demo Record — TOT Trainee', programAr: 'برنامج تدريب المدربين وإعداد القادة (TOT)', programEn: 'Training of Trainers & Leadership (TOT)', date: '2026-02-15', issuerAr: 'فريق الأنامل الرقمية · إدارة بنها التعليمية', issuerEn: 'DF Team · Benha Educational Administration' },
+        'DF-2025-ISEF-003': { holderAr: 'نموذج تجريبي — مشارك معرض ISEF', holderEn: 'Demo Record — ISEF Participant', programAr: 'شهادة مشاركة وتمثيل الفريق في معرض ISEF', programEn: 'ISEF Science & Engineering Fair Participation', date: '2025-12-10', issuerAr: 'فريق الأنامل الرقمية · إدارة بنها التعليمية', issuerEn: 'DF Team · Benha Educational Administration' }
+      },
+      faqs: [
+        { qAr: 'هل الانضمام والتدريبات في فريق الأنامل الرقمية مجانية؟', qEn: 'Are membership and trainings in DF Team free?', aAr: 'نعم، جميع التدريبات والورش مجانية بالكامل للطلاب الأعضاء، ولا يُشترط وجود خبرة برمجية مسبقة بل الشغف بالتعلم والالتزام الأسبوعي (5–10 ساعات).', aEn: 'Yes, all internal trainings and workshops are 100% free with no prior experience required—only curiosity and 5–10 hours/week commitment.' },
+        { qAr: 'كيف يمكن التحقق من صحة شهادة صادرة عن الفريق؟', qEn: 'How can I verify a DF Team certificate?', aAr: 'من خلال أداة «التحقق من الشهادات الرقمية» أعلاه بإدخال الكود التعريفي المطبوع على الشهادة لتظهر بيانات البرنامج وتاريخ الإصدار فورًا.', aEn: 'Use the Digital Certificate Verification tool above by entering the certificate ID printed on the certificate.' },
+        { qAr: 'هل يمكن للمدارس ومراكز الشباب استضافة ورشة من حملة Upgrade؟', qEn: 'Can schools or youth centres host an Upgrade workshop?', aAr: 'بكل تأكيد؛ يمكن لمديري المدارس ومراكز الشباب إرسال طلب استضافة عبر النموذج المخصص في الموقع أو عبر البريد الإلكتروني info@dfteam-eg.com.', aEn: 'Yes! Principals and youth centre coordinators can request a free session via the hosting form or info@dfteam-eg.com.' },
+        { qAr: 'هل أكواد مشاريع الفريق متاحة للاستخدام والتعلم؟', qEn: 'Is DF Team’s project code open for learning and reuse?', aAr: 'نعم، جميع مستودعات الفريق الـ 13 على GitHub مفتوحة المصدر بترخيص MIT ويمكن الاطلاع عليها أو المساهمة فيها بحرية.', aEn: 'Yes, all 13 public repositories on GitHub are MIT-licensed and open for study, replication, and contributions.' }
+      ],
+      joinRulesAr: [
+        'الفريق مفتوح لطلاب مدارس إدارة بنها التعليمية، وتوسعت العضوية لتشمل طلابًا من مدارس أخرى.',
+        'لا يُشترط مستوى خبرة معيّن؛ المطلوب الاهتمام بالتقنية والرغبة الحقيقية في التعلم.',
+        'التدريبات مجانية بالكامل لأعضاء الفريق.',
+        'يُتوقع حضور الاجتماع الأسبوعي والمشاركة في المشاريع بما يقارب 5 إلى 10 ساعات أسبوعيًا.'
+      ],
+      joinRulesEn: [
+        'Open to students across Benha Educational Administration and expanding to other schools.',
+        'No prior experience required—only genuine curiosity in technology and willingness to learn.',
+        'All internal trainings and workshops are 100% free for members.',
+        'Members are expected to attend the weekly meeting and contribute ~5–10 hours/week.'
+      ]
+    };
+
+    const state = {
+      lang: 'ar',
+      theme: 'dark',
+      projectCat: 'all',
+      projectQuery: '',
+      researchType: 'all',
+      repoFilter: 'all',
+      newsFilter: 'all',
+      activityYear: 'all',
+      activityCat: 'all',
+      teamUnit: 'all'
+    };
+
+    let repoChartInstance = null;
+
+    function loadPrefs() {
+      try {
+        const savedTheme = localStorage.getItem('dfteam_theme');
+        const savedLang = localStorage.getItem('dfteam_lang');
+        if (savedTheme === 'light' || savedTheme === 'dark') state.theme = savedTheme;
+        if (savedLang === 'en' || savedLang === 'ar') state.lang = savedLang;
+      } catch (e) {}
+    }
+
+    function savePrefs() {
+      try {
+        localStorage.setItem('dfteam_theme', state.theme);
+        localStorage.setItem('dfteam_lang', state.lang);
+      } catch (e) {}
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => el.classList.add('hidden'), 2800);
+    }
+
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast(successMsg); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    function applyTheme() {
+      document.documentElement.setAttribute('data-theme', state.theme);
+      const icon = document.getElementById('themeIcon');
+      if (icon) {
+        icon.setAttribute('data-lucide', state.theme === 'dark' ? 'sun' : 'moon');
+      }
+      renderChart();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function applyLanguage() {
+      const ar = state.lang === 'ar';
+      document.documentElement.lang = ar ? 'ar' : 'en';
+      document.documentElement.dir = ar ? 'rtl' : 'ltr';
+      document.getElementById('langToggleBtn').textContent = ar ? 'EN' : 'عربي';
+
+      // Static text updates
+      const map = {
+        ribbonBadge: ar ? 'جديد · 22 ديسمبر 2026' : 'NEW · 22 Dec 2026',
+        ribbonText: ar
+          ? 'إطلاق «مسابقة الأنامل الرقمية» على مستوى محافظة القليوبية بالشراكة المقترحة مع مديرية الشباب والرياضة وكيان شباب الدلتا'
+          : 'Launch of the Qalyubia-wide "Digital Fingers Competition" in proposed partnership with Qalyubia Youth & Sports Directorate and Delta Youth Entity',
+        ribbonLink: ar ? 'المركز الإعلامي ←' : 'Newsroom →',
+        newsHeading: ar ? 'أخبار الفريق والمركز الإعلامي' : 'DF Team Newsroom & Media Hub',
+        newsSub: ar
+          ? 'تغطية شاملة لأحدث أخبار فريق الأنامل الرقمية في الصحافة المصرية، ولقاءات قناة «الحدث اليوم» التلفزيونية، ومنشورات الصفحة الرسمية على فيسبوك — مع مشغّل فيديو مدمج.'
+          : 'Press coverage, Al-Hadath Al-Youm TV interviews on YouTube with an inline video player, and official Facebook announcements.',
+        pressKitLabel: ar ? 'نسخ النبذة الصحفية (Press Kit)' : 'Copy Official Press Kit',
+        simBadge: ar ? 'تجربة تفاعلية حية · ESP32 Digital Twin' : 'Live Interactive Demo · ESP32 Digital Twin',
+        simTitle: ar ? 'جرّب محاكي التوأم الرقمي للفصل الدراسي (DT Edu)' : 'Try the Classroom Digital Twin Simulator (DT Edu)',
+        simDesc: ar ? 'حرّك قراءات الحساسات لمحاكاة بيئة الفصل الذكي ومتابعة مؤشر جودة التعلم والتنبيهات اللحظية.' : 'Adjust live ESP32 sensor readings to test classroom comfort scoring and automated alerts.',
+        simScoreLabel: ar ? 'مؤشر جودة الفصل' : 'Comfort Score',
+        simResetBtn: ar ? 'إعادة ضبط' : 'Reset',
+        simTempLbl: ar ? 'الحرارة (DHT11)' : 'Temperature (DHT11)',
+        simHumLbl: ar ? 'الرطوبة' : 'Humidity',
+        simLightLbl: ar ? 'الإضاءة (LDR)' : 'Lighting (LDR)',
+        simNoiseLbl: ar ? 'الضوضاء' : 'Noise Level',
+        idosDemoTitle: ar ? 'تجربة فهم العامية المصرية في نظام IDOS' : 'IDOS Egyptian Arabic Triage Prototype Demo',
+        idosDisclaimer: ar ? 'عرض تقني تجريبي للمشروع — لا يغني عن استشارة الطبيب' : 'Technical prototype demo — not medical advice',
+        idosAnalyzeBtn: ar ? 'تحليل تجريبي' : 'Analyze Demo',
+        compBadge: ar ? 'مسابقة محافظة القليوبية · ديسمبر 2026' : 'Qalyubia Competition · Dec 2026',
+        compHeading: ar ? 'بوابة «مسابقة الأنامل الرقمية» بالقليوبية' : 'Qalyubia Digital Fingers Competition Portal',
+        compDesc: ar ? 'مبادرة لاكتشاف ورعاية المبتكرين الشباب في البرمجة والروبوتات والذكاء الاصطناعي على مستوى محافظة القليوبية، بالتعاون المقترح بين فريق الأنامل الرقمية ومديرية الشباب والرياضة بالقليوبية وكيان شباب الدلتا.' : 'A governorate-wide initiative to discover young innovators in coding, robotics, and AI across Qalyubia in proposed partnership with Qalyubia Youth & Sports Directorate and Delta Youth Entity.',
+        compFormTitle: ar ? 'التسجيل المبدئي للفرق والمبتكرين' : 'Team Pre-Registration Builder',
+        compFormSub: ar ? 'سجّل بيانات فكرتك أو فريقك لتجهيز طلب مشاركة منظّم جاهز للإرسال إلى لجنة التنسيق.' : 'Prepare a structured registration summary ready to copy or email to the organizing committee.',
+        compSubmitBtn: ar ? 'تجهيز استمارة المسابقة' : 'Prepare Registration',
+        certHeading: ar ? 'التحقق من الشهادات الرقمية' : 'Digital Certificate Verification',
+        certSub: ar ? 'تحقق من صحة شهادات حملة Upgrade وبرامج TOT وورش فريق الأنامل الرقمية بإدخال الكود المطبوع على الشهادة.' : 'Verify Upgrade campaign, TOT, and workshop certificates by entering the certificate ID.',
+        certSampleLbl: ar ? 'أكواد تجريبية للاختبار:' : 'Demo IDs to test:',
+        certVerifyBtn: ar ? 'تحقق الآن' : 'Verify Now',
+        certNote: ar ? '* يرتبط هذا النظام في حزمة GitHub Pages بملف data/certificates.json لإضافة أرقام الشهادات الرسمية المعتمدة بسهولة.' : '* Connects to data/certificates.json in the GitHub Pages package for easy official certificate updates.',
+        hostHeading: ar ? 'استضف ورشة Upgrade في مدرستك' : 'Host an Upgrade Workshop at Your School',
+        hostSub: ar ? 'خدمة مخصصة لمديري المدارس ومراكز الشباب لطلب استضافة ورشة توعية تقنية مجانية أو عرض عملي لمشاريع الفريق مثل DT Edu وSLI.' : 'For school principals and youth centres to request a free tech workshop or live DT Edu / SLI showcase.',
+        hostSubmitBtn: ar ? 'تجهيز طلب الاستضافة' : 'Prepare Hosting Request',
+        faqHeading: ar ? 'الأسئلة الشائعة حول فريق الأنامل الرقمية' : 'Frequently Asked Questions',
+        brandTitle: ar ? 'فريق الأنامل الرقمية' : 'DF Team',
+        brandSub: ar ? 'إدارة بنها التعليمية · مصر' : 'Benha Educational Administration · Egypt',
+        searchBtnLabel: ar ? 'بحث' : 'Search',
+        heroEyebrow: ar ? 'إدارة بنها التعليمية · مركز التطوير التكنولوجي · القليوبية' : 'Benha Educational Administration · Tech Development Center · Qalyubia',
+        heroDesc: ar
+          ? 'فريق الأنامل الرقمية (DF Team) فريق طلابي تقني من مدارس بنها. نطوّر برمجيات وأنظمة مدمجة يستخدمها الناس فعليًا، ونجري أبحاثًا علمية نوثّق فيها ما ثبت وما لم يثبت، وننشر جميع أكوادنا علنًا على GitHub بترخيص MIT.'
+          : 'Digital Fingers Team (DF Team) is a student technology team from schools across Benha. We build real-world software and embedded systems, conduct transparent scientific research, and publish all code openly on GitHub under MIT.',
+        kpiProjectsLabel: ar ? 'مشروع منشور' : 'Published Projects',
+        kpiResearchLabel: ar ? 'أوراق بحثية' : 'Research Papers',
+        kpiMembersLabel: ar ? 'عضوًا طلابيًا' : 'Student Members',
+        kpiReposLabel: ar ? 'مستودع MIT' : 'MIT Repositories',
+        heroImgCaption: ar ? 'من مدارس بنها إلى المنافسات العلمية' : 'From Benha Schools to Science Competitions',
+        pillar1Title: ar ? 'مفتوح افتراضيًا' : 'Open by Default',
+        pillar1Sub: ar ? 'ترخيص MIT' : 'MIT Licensed',
+        pillar2Title: ar ? 'نقيس قبل أن ندّعي' : 'Measure First',
+        pillar2Sub: ar ? 'نتائج موثّقة' : 'Verified Results',
+        pillar3Title: ar ? 'للسياق المحلي' : 'Local Context',
+        pillar3Sub: ar ? 'عربي أولًا' : 'Arabic-First',
+        projectsHeading: ar ? 'المشاريع التقنية المنشورة' : 'Published Technology Projects',
+        projectsSub: ar
+          ? 'تسعة مشاريع مفتوحة المصدر تغطي الإتاحة، الصحة، التعليم، مراكز الشباب، البيئة، علوم الفضاء، والصيانة التنبؤية — لكل مشروع مستودع عام على GitHub.'
+          : 'Nine open-source projects spanning accessibility, health, education, youth centres, environment, space science, and predictive maintenance—each with a public GitHub repository.',
+        featuredProjectTag: ar ? 'مشروع محوري · ESP32 + IoT' : 'Flagship Project · ESP32 + IoT',
+        featuredProjectStatus: ar ? 'نسخة تجريبية متاحة · 2025' : 'Live Demo · 2025',
+        featuredProjectTitle: ar ? 'توأم رقمي للفصل الدراسي بحساسات ESP32' : 'Classroom Digital Twin Fed by ESP32 Sensors',
+        featuredProjectDesc: ar
+          ? 'منصة تعليمية تربط حساسات حقيقية داخل الفصل الدراسي (الحرارة، الرطوبة، الإضاءة، والضوضاء) بلوحات تحكم تعمل لحظيًا لأربعة أدوار مستقلة: المدير، المعلم، الطالب، وولي الأمر.'
+          : 'An educational platform connecting real classroom sensors (temperature, humidity, light, noise) to live dashboards for four roles: administrator, teacher, student, and parent.',
+        featuredProjectDetailsBtn: ar ? 'استعراض التفاصيل' : 'View Details',
+        researchHeading: ar ? 'الأبحاث العلمية الموثّقة' : 'Documented Scientific Research',
+        researchSub: ar
+          ? 'نعرض كل ورقة بحثية بشفافية كاملة: نوع النتائج (استكشافية، محاكاة، دراسة مسجّلة مسبقًا، أو بروتوكول بحثي)، وما ثبت وما لم يثبت، مع إمكانية نسخ الاستشهاد الأكاديمي فورًا.'
+          : 'Every paper is presented transparently with its result type (exploratory, simulation, pre-registered study, or protocol) and one-click academic citation copy.',
+        researchVisualTitle: ar ? 'منهجية علمية قابلة لإعادة الإنتاج' : 'Reproducible Scientific Method',
+        researchVisualSub: ar
+          ? 'الحوسبة الكمية، الروبوتات اللينة، الصيانة التنبؤية، شبكات LoRa، والروبوتات المتنقلة — 5 أوراق بحثية أعدّها طلاب الفريق خلال أكتوبر ونوفمبر 2026.'
+          : 'Quantum computing, soft robotics, predictive maintenance, LoRa IoT, and mobile robotics—5 papers authored by team students in Oct–Nov 2026.',
+        osHeading: ar ? 'سجل مستودعات GitHub المفتوحة' : 'Open-Source GitHub Repositories',
+        osSub: ar
+          ? '13 مستودعًا عامًا جميعها مرخّصة بترخيص MIT، مع متابعة شفافة لحالة التوثيق (README) لتسهيل المساهمة وإعادة التشغيل.'
+          : '13 public MIT-licensed repositories with transparent documentation (README) tracking to streamline community contributions.',
+        thRepo: ar ? 'المستودع' : 'Repository',
+        thType: ar ? 'النوع' : 'Type',
+        thLicense: ar ? 'الترخيص' : 'License',
+        thDocs: ar ? 'التوثيق' : 'Docs',
+        chartTitle: ar ? 'توزيع المستودعات والتوثيق (13 مستودعًا)' : 'Repository & README Breakdown (13 Repos)',
+        contribTitle: ar ? 'كيف تساهم معنا؟' : 'How to Contribute',
+        contribDesc: ar
+          ? 'افتح Issue للإبلاغ عن خطأ أو اقتراح تطوير، أو أنشئ Fork ثم Branch وافتح Pull Request يشرح التعديل. نرحّب أيضًا بمحاولات إعادة إنتاج نتائج أبحاثنا العلمية.'
+          : 'Open an issue to report bugs or propose improvements, or fork, branch, and submit a PR. We also welcome independent replication of our research.',
+        activitiesHeading: ar ? 'سجل الأنشطة والمحطات الموثّقة' : 'Documented Activities & Milestones',
+        activitiesSub: ar
+          ? '22 محطة ونشاطًا رسميًا من أغسطس 2025 حتى ديسمبر 2026: حملات Upgrade في مدارس بنها، معرض ISEF، مكتبة مصر العامة، الظهور التلفزيوني، وإطلاق مسابقة القليوبية.'
+          : '22 verified milestones from Aug 2025 through Dec 2026: Upgrade school campaigns, ISEF, Misr Public Library, TV interviews, and the Qalyubia Competition.',
+        teamHeading: ar ? 'أعضاء وقيادة الفريق' : 'Team Leadership & Members',
+        teamSub: ar
+          ? 'إشراف مؤسسي من مركز التطوير التكنولوجي بإدارة بنها التعليمية، مع 21 طالبًا وطالبة موزعين على أقسام البرمجة والروبوتكس والإعلام والعمليات.'
+          : 'Institutional supervision from Benha Technology Development Center alongside 21 student members across Programming, Robotics, Media, and Operations.',
+        aboutHeading: ar ? 'تحت مظلة إدارة بنها التعليمية' : 'Under Benha Educational Administration',
+        aboutOrigin: ar
+          ? 'بدأ فريق الأنامل الرقمية في صيف 2025 داخل مدرسة الشهيد مدحت طلعت الرسمية للغات، ثم اعتُمد رسميًا على مستوى إدارة بنها التعليمية ليضم طلابًا من مدارس مختلفة دون أن يتبع مدرسة بعينها. ومنذ يناير 2026 أصبح مقره الدائم مركز التطوير التكنولوجي بالإدارة، التابعة لمديرية التربية والتعليم بالقليوبية.'
+          : 'Founded in summer 2025 at Shahid Medhat Talaat Official Language School, DF Team was officially accredited across Benha Educational Administration to welcome students from all schools. Since January 2026, it has been headquartered at the Technology Development Center.',
+        visionLabel: ar ? 'الرؤية' : 'Vision',
+        visionText: ar ? 'جيل من الطلاب قادر على بناء التقنيات التي يحتاجها مجتمعه، بدءًا من بنها والقليوبية.' : 'A generation of students capable of building the technology their community needs, starting in Benha and Qalyubia.',
+        missionLabel: ar ? 'الرسالة' : 'Mission',
+        missionText: ar ? 'تمكين الطلاب تقنيًا وقياديًا، وتنفيذ مشاريع تعليمية وتنموية وتقنية مفتوحة، والمشاركة في المسابقات العلمية بأعمال موثّقة.' : 'Empowering students technically and in leadership, building open projects, and competing in science fairs with documented work.',
+        valuesLabel: ar ? 'القيم الأساسية للفريق' : 'Core Values',
+        contactHeading: ar ? 'تواصل معنا أو انضم للفريق' : 'Contact & Join DF Team',
+        contactSub: ar ? 'للاستفسارات، التعاون المؤسسي، الطلبات الإعلامية، أو استخدام أحد مشاريعنا المفتوحة في مدرستك أو مؤسستك.' : 'For inquiries, institutional partnerships, media requests, or adopting our open-source projects.',
+        emailLabel: ar ? 'البريد الإلكتروني' : 'Email',
+        phoneLabel: ar ? 'الهاتف' : 'Phone',
+        addressLabel: ar ? 'المقر' : 'Headquarters',
+        addressText: ar ? 'مركز التطوير التكنولوجي، إدارة بنها التعليمية، القليوبية، مصر' : 'Technology Development Center, Benha Educational Administration, Qalyubia, Egypt',
+        joinRulesTitle: ar ? 'شروط وضوابط الانضمام' : 'Membership Guidelines',
+        formTitle: ar ? 'استمارة التقديم للانضمام لفريق الأنامل الرقمية' : 'DF Team Membership Application Builder',
+        formSubtitle: ar ? 'املأ البيانات لتجهيز رسالة تقديم منظمة جاهزة للإرسال مباشرة إلى info@dfteam-eg.com أو للنسخ الفوري.' : 'Fill in your details to generate a structured application ready to copy or email to info@dfteam-eg.com.',
+        lblName: ar ? 'الاسم الكامل *' : 'Full Name *',
+        lblSchool: ar ? 'المدرسة *' : 'School *',
+        lblGrade: ar ? 'الصف الدراسي *' : 'Grade *',
+        lblTrack: ar ? 'القسم المفضّل *' : 'Preferred Unit *',
+        lblNote: ar ? 'اهتماماتك التقنية أو مشاريعك السابقة (اختياري)' : 'Tech Interests or Prior Projects (Optional)',
+        copyAppLabel: ar ? 'نسخ نص الطلب' : 'Copy Application',
+        mailtoAppLabel: ar ? 'فتح البريد للإرسال' : 'Open Email Client',
+        footerBrand: ar ? 'فريق الأنامل الرقمية · DF Team' : 'Digital Fingers Team · DF Team',
+        footerDesc: ar ? 'فريق تقني طلابي يعمل تحت مظلة إدارة بنها التعليمية بمحافظة القليوبية، يطوّر مشاريع وأبحاثًا مفتوحة المصدر تخدم التعليم والمجتمع.' : 'A student technology team under Benha Educational Administration, Qalyubia, building open-source projects and research.',
+        footerCopy: ar ? '© 2025–2026 فريق الأنامل الرقمية، إدارة بنها التعليمية — جميع الأكواد مفتوحة المصدر بترخيص MIT' : '© 2025–2026 DF Team, Benha Educational Administration — Open Source under MIT',
+        footerRepoLink: ar ? 'كود الموقع على GitHub' : 'Website Source on GitHub'
+      };
+      Object.entries(map).forEach(([id, val]) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = val;
+      });
+
+      document.getElementById('heroTitle').innerHTML = ar
+        ? 'نبني <span class="gold-text">تقنيات مفتوحة المصدر</span> لاحتياجات حقيقية في التعليم والمجتمع'
+        : 'Building <span class="gold-text">Open-Source Technology</span> for Real Needs in Education &amp; Community';
+      document.getElementById('heroCtaPrimary').querySelector('span').textContent = ar ? 'استكشف المشاريع (9)' : 'Explore Projects (9)';
+      document.getElementById('heroCtaSecondary').querySelector('span').textContent = ar ? 'الأوراق البحثية (5)' : 'Research Papers (5)';
+      document.getElementById('heroCtaJoin').querySelector('span').textContent = ar ? 'انضم للفريق' : 'Join the Team';
+      document.getElementById('submitFormBtn').querySelector('span').textContent = ar ? 'تجهيز طلب الانضمام' : 'Generate Application';
+      document.getElementById('projectSearchInput').placeholder = ar ? 'ابحث في المشاريع...' : 'Search projects...';
+      document.getElementById('globalSearchInput').placeholder = ar ? 'ابحث عن مشروع، ورقة بحثية، عضو، أو نشاط...' : 'Search projects, papers, members, or activities...';
+
+      const navLabels = {
+        projects: ar ? 'المشاريع' : 'Projects',
+        research: ar ? 'الأبحاث' : 'Research',
+        opensource: ar ? 'المصدر المفتوح' : 'Open Source',
+        newsroom: ar ? 'الأخبار والإعلام' : 'News & Media',
+        activities: ar ? 'الأنشطة' : 'Activities',
+        team: ar ? 'الفريق' : 'Team',
+        competition: ar ? 'المسابقة' : 'Competition',
+        services: ar ? 'الشهادات' : 'Certificates',
+        about: ar ? 'عن الفريق' : 'About',
+        contact: ar ? 'تواصل' : 'Contact'
+      };
+      document.querySelectorAll('[data-nav]').forEach(el => {
+        el.textContent = navLabels[el.getAttribute('data-nav')];
+      });
+
+      renderAll();
+    }
+
+    function renderProjects() {
+      const ar = state.lang === 'ar';
+      const cats = ['all', ...new Set(DATA.projects.map(p => p.catAr))];
+      const filterEl = document.getElementById('projectFilters');
+      filterEl.innerHTML = cats.map(c => {
+        const label = c === 'all'
+          ? (ar ? `الكل (${DATA.projects.length})` : `All (${DATA.projects.length})`)
+          : (() => {
+              const found = DATA.projects.find(p => p.catAr === c);
+              const count = DATA.projects.filter(p => p.catAr === c).length;
+              return `${ar ? found.catAr : found.catEn} (${count})`;
+            })();
+        return `<button type="button" data-project-cat="${c}" class="px-3.5 py-1.5 rounded-full text-xs font-semibold pill-btn ${state.projectCat === c ? 'active' : ''}">${label}</button>`;
+      }).join('');
+
+      const q = state.projectQuery.trim().toLowerCase();
+      const filtered = DATA.projects.filter(p => {
+        const matchCat = state.projectCat === 'all' || p.catAr === state.projectCat;
+        const text = `${p.name} ${p.titleAr} ${p.titleEn} ${p.descAr} ${p.descEn} ${p.catAr} ${p.catEn}`.toLowerCase();
+        return matchCat && (!q || text.includes(q));
+      });
+
+      const grid = document.getElementById('projectsGrid');
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="col-span-full surface-static rounded-2xl p-8 text-center text-sm" style="color: var(--text-muted);">${ar ? 'لا توجد مشاريع مطابقة للبحث الحالي.' : 'No projects match your current filter.'}</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(p => `
+        <article class="surface-card rounded-2xl p-5 flex flex-col justify-between gap-4">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-bold badge-gold">${ar ? p.catAr : p.catEn}</span>
+              <span class="text-[11px] font-semibold px-2.5 py-1 rounded-full ${p.hasDemo ? 'bg-emerald-500/15 text-emerald-400 border border-emerald-500/30' : 'badge-muted'}">${ar ? p.statusAr : p.statusEn} · ${p.year}</span>
+            </div>
+            <h3 class="text-lg font-extrabold tracking-tight">${p.name}</h3>
+            <div class="text-xs font-bold mt-0.5" style="color: var(--gold-bright);">${ar ? p.titleAr : p.titleEn}</div>
+            <p class="text-xs sm:text-sm mt-2.5 leading-relaxed" style="color: var(--text-secondary);">${ar ? p.descAr : p.descEn}</p>
+          </div>
+          <div class="pt-3 border-t flex items-center justify-between gap-2" style="border-color: var(--border-subtle);">
+            <button type="button" data-open-project="${p.id}" class="text-xs font-bold hover:underline" style="color: var(--gold-bright);">${ar ? 'التفاصيل ←' : 'Details →'}</button>
+            <a href="https://github.com/${p.repo}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold hover:underline" style="color: var(--text-muted);">
+              <i data-lucide="github" class="w-3.5 h-3.5"></i>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderResearch() {
+      const ar = state.lang === 'ar';
+      const types = ['all', ...new Set(DATA.research.map(r => r.typeAr))];
+      document.getElementById('researchFilters').innerHTML = types.map(t => {
+        const label = t === 'all'
+          ? (ar ? `الكل (${DATA.research.length})` : `All (${DATA.research.length})`)
+          : (() => {
+              const found = DATA.research.find(r => r.typeAr === t);
+              return ar ? found.typeAr : found.typeEn;
+            })();
+        return `<button type="button" data-research-type="${t}" class="px-3 py-1.5 rounded-full text-xs font-semibold pill-btn ${state.researchType === t ? 'active' : ''}">${label}</button>`;
+      }).join('');
+
+      const list = DATA.research.filter(r => state.researchType === 'all' || r.typeAr === state.researchType);
+      document.getElementById('researchList').innerHTML = list.map(r => `
+        <article class="surface-card rounded-2xl p-5 sm:p-6">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-bold badge-gold">${r.code}</span>
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold badge-muted">${ar ? r.typeAr : r.typeEn}</span>
+              <span class="text-xs font-semibold" style="color: var(--text-muted);">${ar ? r.domainAr : r.domainEn}</span>
+            </div>
+            <span class="text-xs font-semibold" style="color: var(--text-muted);">${ar ? r.dateAr : r.dateEn}</span>
+          </div>
+          <h3 class="text-sm sm:text-base font-bold leading-snug mt-1" dir="ltr">${r.title}</h3>
+          <p class="text-xs sm:text-sm mt-2.5 leading-relaxed" style="color: var(--text-secondary);">${ar ? r.summaryAr : r.summaryEn}</p>
+          <div class="mt-4 pt-3 border-t flex flex-wrap items-center justify-between gap-3" style="border-color: var(--border-subtle);">
+            <div class="text-xs" style="color: var(--text-muted);">
+              <strong style="color: var(--text-primary);">${ar ? 'إعداد:' : 'Authors:'}</strong> ${ar ? r.authorsAr : r.authorsEn}
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" data-open-research="${r.id}" class="px-3 py-1.5 rounded-lg text-xs font-bold outline-btn">${ar ? 'التفاصيل والاستشهاد' : 'Details & Cite'}</button>
+              ${r.repo ? `<a href="https://github.com/${r.repo}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-bold gold-btn"><i data-lucide="github" class="w-3.5 h-3.5"></i><span>Code</span></a>` : ''}
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderRepos() {
+      const ar = state.lang === 'ar';
+      const filters = [
+        { id: 'all', ar: 'الكل (13)', en: 'All (13)' },
+        { id: 'Project', ar: 'مشاريع (9)', en: 'Projects (9)' },
+        { id: 'Research', ar: 'أبحاث (3)', en: 'Research (3)' },
+        { id: 'Pending', ar: 'بانتظار README (5)', en: 'Needs README (5)' }
+      ];
+      document.getElementById('repoFilters').innerHTML = filters.map(f => `
+        <button type="button" data-repo-filter="${f.id}" class="px-3 py-1.5 rounded-full text-xs font-semibold pill-btn ${state.repoFilter === f.id ? 'active' : ''}">${ar ? f.ar : f.en}</button>
+      `).join('');
+
+      const rows = DATA.repos.filter(r => {
+        if (state.repoFilter === 'all') return true;
+        if (state.repoFilter === 'Pending') return !r.hasReadme;
+        return r.type === state.repoFilter;
+      });
+
+      const typeMap = {
+        Project: ar ? 'مشروع' : 'Project',
+        Research: ar ? 'بحث علمي' : 'Research',
+        Website: ar ? 'الموقع الرسمي' : 'Website'
+      };
+
+      document.getElementById('reposTableBody').innerHTML = rows.map(r => `
+        <tr class="hover:bg-amber-400/5 transition">
+          <td class="py-3 px-4">
+            <a href="https://github.com/${r.path}" target="_blank" rel="noopener noreferrer" class="font-bold hover:underline block">${r.label}</a>
+            <span class="text-[11px] font-mono" style="color: var(--text-muted);" dir="ltr">${r.path}</span>
+          </td>
+          <td class="py-3 px-4 text-xs font-semibold">${typeMap[r.type]}</td>
+          <td class="py-3 px-4"><span class="px-2 py-0.5 rounded-md text-[11px] font-bold badge-muted">${r.license}</span></td>
+          <td class="py-3 px-4">
+            ${r.hasReadme
+              ? `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">${ar ? 'README متاح' : 'README'}</span>`
+              : `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-500/15 text-amber-400 border border-amber-500/30">${ar ? 'يحتاج توثيقًا' : 'Pending README'}</span>`}
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    function renderChart() {
+      const ctx = document.getElementById('repoChart');
+      if (!ctx || typeof Chart === 'undefined') return;
+      const ar = state.lang === 'ar';
+      const isDark = state.theme === 'dark';
+      const textColor = isDark ? '#cbd5e1' : '#334155';
+
+      const documented = DATA.repos.filter(r => r.hasReadme).length;
+      const pending = DATA.repos.length - documented;
+
+      if (repoChartInstance) repoChartInstance.destroy();
+      repoChartInstance = new Chart(ctx, {
+        type: 'doughnut',
+        data: {
+          labels: [
+            ar ? `مستودعات موثّقة (${documented})` : `Documented (${documented})`,
+            ar ? `بانتظار README (${pending})` : `Pending README (${pending})`
+          ],
+          datasets: [{
+            data: [documented, pending],
+            backgroundColor: ['#00d4ff', '#f5b935'],
+            borderColor: isDark ? '#0f1f44' : '#ffffff',
+            borderWidth: 3
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          cutout: '64%',
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: { color: textColor, font: { family: ar ? 'Cairo' : 'Inter', size: 12 }, padding: 14 }
+            }
+          }
+        }
+      });
+    }
+
+    function renderActivities() {
+      const ar = state.lang === 'ar';
+      const years = ['all', '2026', '2025'];
+      document.getElementById('activityYearFilters').innerHTML = years.map(y => `
+        <button type="button" data-act-year="${y}" class="px-3 py-1.5 rounded-full text-xs font-bold pill-btn ${state.activityYear === y ? 'active' : ''}">${y === 'all' ? (ar ? 'كل السنوات' : 'All Years') : y}</button>
+      `).join('');
+
+      const cats = ['all', ...new Set(DATA.activities.map(a => a.catAr))];
+      document.getElementById('activityCatFilters').innerHTML = cats.map(c => {
+        const label = c === 'all'
+          ? (ar ? `كل الأنشطة (${DATA.activities.length})` : `All (${DATA.activities.length})`)
+          : (() => {
+              const f = DATA.activities.find(a => a.catAr === c);
+              return ar ? f.catAr : f.catEn;
+            })();
+        return `<button type="button" data-act-cat="${c}" class="px-3 py-1.5 rounded-full text-xs font-semibold pill-btn ${state.activityCat === c ? 'active' : ''}">${label}</button>`;
+      }).join('');
+
+      const items = DATA.activities.filter(a =>
+        (state.activityYear === 'all' || a.year === state.activityYear) &&
+        (state.activityCat === 'all' || a.catAr === state.activityCat)
+      );
+
+      document.getElementById('activitiesList').innerHTML = items.map(a => `
+        <article class="surface-card rounded-2xl p-5 flex flex-col justify-between gap-3 ${a.isNew ? 'ring-1 ring-amber-400/50' : ''}">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <div class="flex items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold badge-gold">${ar ? a.catAr : a.catEn}</span>
+                ${a.isNew ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">${ar ? 'الأحدث' : 'LATEST'}</span>` : ''}
+              </div>
+              <span class="text-xs font-semibold" style="color: var(--text-muted);">${ar ? a.dateAr : a.dateEn}</span>
+            </div>
+            <h3 class="font-extrabold text-sm sm:text-base">${ar ? a.titleAr : a.titleEn}</h3>
+            <p class="text-xs sm:text-sm mt-1.5 leading-relaxed" style="color: var(--text-secondary);">${ar ? a.descAr : a.descEn}</p>
+          </div>
+          <div class="flex items-center gap-1.5 text-xs pt-2 border-t" style="border-color: var(--border-subtle); color: var(--text-muted);">
+            <i data-lucide="map-pin" class="w-3.5 h-3.5 shrink-0" style="color: var(--gold);"></i>
+            <span>${ar ? a.locAr : a.locEn}</span>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderTeam() {
+      const ar = state.lang === 'ar';
+      const units = [
+        { id: 'all', ar: 'الكل (23)', en: 'All (23)' },
+        { id: 'supervision', ar: 'الإشراف (2)', en: 'Supervision (2)' },
+        { id: 'leadership', ar: 'القيادة (8)', en: 'Leadership (8)' },
+        { id: 'programming', ar: 'البرمجة (7)', en: 'Programming (7)' },
+        { id: 'robotics', ar: 'الروبوتكس (1)', en: 'Robotics (1)' },
+        { id: 'media', ar: 'الإعلام (2)', en: 'Media (2)' },
+        { id: 'operations', ar: 'العمليات (3)', en: 'Operations (3)' }
+      ];
+      document.getElementById('teamFilters').innerHTML = units.map(u => `
+        <button type="button" data-team-unit="${u.id}" class="px-3 py-1.5 rounded-full text-xs font-semibold pill-btn ${state.teamUnit === u.id ? 'active' : ''}">${ar ? u.ar : u.en}</button>
+      `).join('');
+
+      const list = DATA.team.filter(m => state.teamUnit === 'all' || m.unit === state.teamUnit);
+      document.getElementById('teamGrid').innerHTML = list.map(m => {
+        const displayName = ar ? m.nameAr : m.nameEn;
+        const initials = displayName.replace(/^أ\.\s*|^Mr\.\s*|^Ms\.\s*/i, '').slice(0, 2);
+        return `
+          <div class="surface-card rounded-2xl p-4 flex flex-col justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-xl flex items-center justify-center font-extrabold text-sm shrink-0 badge-gold">${initials}</div>
+              <div class="min-w-0">
+                <div class="font-bold text-sm truncate">${displayName}</div>
+                <div class="text-xs truncate" style="color: var(--text-muted);">${ar ? m.roleAr : m.roleEn}</div>
+              </div>
+            </div>
+            ${m.works.length ? `<div class="flex flex-wrap gap-1.5 pt-2 border-t" style="border-color: var(--border-subtle);">${m.works.map(w => `<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold badge-muted">${w}</span>`).join('')}</div>` : ''}
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderAbout() {
+      const ar = state.lang === 'ar';
+      document.getElementById('unitsCards').innerHTML = DATA.units.map(u => `
+        <div class="surface-card rounded-2xl p-5">
+          <div class="w-10 h-10 rounded-xl flex items-center justify-center mb-3 badge-gold">
+            <i data-lucide="${u.icon}" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-extrabold text-base">${ar ? u.titleAr : u.titleEn}</h3>
+          <p class="text-xs sm:text-sm mt-1.5 leading-relaxed" style="color: var(--text-secondary);">${ar ? u.descAr : u.descEn}</p>
+        </div>
+      `).join('');
+
+      document.getElementById('valuesGrid').innerHTML = DATA.values.map(v => `
+        <div class="rounded-xl p-3" style="background: var(--bg-secondary);">
+          <div class="text-xs font-extrabold" style="color: var(--gold-bright);">${ar ? v.titleAr : v.titleEn}</div>
+          <div class="text-[11px] mt-1" style="color: var(--text-muted);">${ar ? v.descAr : v.descEn}</div>
+        </div>
+      `).join('');
+
+      const rules = ar ? DATA.joinRulesAr : DATA.joinRulesEn;
+      document.getElementById('joinRulesList').innerHTML = rules.map(r => `<li>${r}</li>`).join('');
+    }
+
+    function openProjectModal(id) {
+      const p = DATA.projects.find(x => x.id === id);
+      if (!p) return;
+      const ar = state.lang === 'ar';
+      document.getElementById('detailModalBody').innerHTML = `
+        <div class="space-y-4">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-3 py-1 rounded-full text-xs font-bold badge-gold">${ar ? p.catAr : p.catEn}</span>
+            <span class="px-3 py-1 rounded-full text-xs font-semibold badge-muted">${ar ? p.statusAr : p.statusEn} · ${p.year}</span>
+          </div>
+          <div>
+            <h3 class="text-2xl font-black">${p.name}</h3>
+            <p class="text-sm font-bold mt-1" style="color: var(--gold-bright);">${ar ? p.titleAr : p.titleEn}</p>
+          </div>
+          <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">${ar ? p.descAr : p.descEn}</p>
+          <div class="rounded-2xl p-4 space-y-2 text-xs sm:text-sm" style="background: var(--bg-secondary);">
+            <div><strong>${ar ? 'المساهمون:' : 'Contributors:'}</strong> ${(ar ? p.contributorsAr : p.contributorsEn).join('، ')}</div>
+            <div><strong>${ar ? 'المستودع:' : 'Repository:'}</strong> <span class="font-mono" dir="ltr">${p.repo}</span> (MIT)</div>
+          </div>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="https://github.com/${p.repo}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm gold-btn">
+              <i data-lucide="github" class="w-4 h-4"></i>
+              <span>${ar ? 'فتح المستودع على GitHub' : 'Open on GitHub'}</span>
+            </a>
+            <a href="${p.siteUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold outline-btn">
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+              <span>${ar ? 'صفحة المشروع الرسمية' : 'Official Project Page'}</span>
+            </a>
+          </div>
+        </div>
+      `;
+      document.getElementById('detailModal').classList.remove('hidden');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function openResearchModal(id) {
+      const r = DATA.research.find(x => x.id === id);
+      if (!r) return;
+      const ar = state.lang === 'ar';
+      const apa = `${r.authorsEn} (${r.dateEn.split(' ')[1]}). ${r.title}. Digital Fingers Team (DF Team), Benha Educational Administration.`;
+      document.getElementById('detailModalBody').innerHTML = `
+        <div class="space-y-4">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-3 py-1 rounded-full text-xs font-bold badge-gold">${r.code}</span>
+            <span class="px-3 py-1 rounded-full text-xs font-semibold badge-muted">${ar ? r.typeAr : r.typeEn}</span>
+            <span class="text-xs" style="color: var(--text-muted);">${ar ? r.domainAr : r.domainEn} · ${ar ? r.dateAr : r.dateEn}</span>
+          </div>
+          <h3 class="text-lg sm:text-xl font-black leading-snug" dir="ltr">${r.title}</h3>
+          <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">${ar ? r.summaryAr : r.summaryEn}</p>
+          <div class="rounded-2xl p-4 space-y-2 text-xs sm:text-sm" style="background: var(--bg-secondary);">
+            <div><strong>${ar ? 'الباحثون:' : 'Authors:'}</strong> ${ar ? r.authorsAr : r.authorsEn}</div>
+            <div class="pt-2 border-t" style="border-color: var(--border-subtle);">
+              <div class="text-[11px] font-bold mb-1" style="color: var(--gold-bright);">APA Citation</div>
+              <div class="font-mono text-xs leading-relaxed" dir="ltr" id="apaCitationText">${apa}</div>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <button type="button" id="copyApaBtn" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm gold-btn">
+              <i data-lucide="copy" class="w-4 h-4"></i>
+              <span>${ar ? 'نسخ الاستشهاد (APA)' : 'Copy APA Citation'}</span>
+            </button>
+            ${r.repo ? `<a href="https://github.com/${r.repo}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold outline-btn"><i data-lucide="github" class="w-4 h-4"></i><span>GitHub</span></a>` : ''}
+            <a href="${r.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold outline-btn">
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+              <span>${ar ? 'صفحة البحث' : 'Paper Page'}</span>
+            </a>
+          </div>
+        </div>
+      `;
+      document.getElementById('detailModal').classList.remove('hidden');
+      document.getElementById('copyApaBtn').addEventListener('click', () => {
+        copyText(apa, ar ? 'تم نسخ الاستشهاد الأكاديمي بنجاح' : 'APA citation copied to clipboard');
+      });
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderGlobalSearch(query) {
+      const ar = state.lang === 'ar';
+      const q = (query || '').trim().toLowerCase();
+      const box = document.getElementById('globalSearchResults');
+      const results = [];
+
+      DATA.projects.forEach(p => {
+        if (!q || `${p.name} ${p.titleAr} ${p.titleEn} ${p.catAr}`.toLowerCase().includes(q)) {
+          results.push({ type: ar ? 'مشروع' : 'Project', title: `${p.name} — ${ar ? p.titleAr : p.titleEn}`, action: () => { closeSearch(); openProjectModal(p.id); } });
+        }
+      });
+      DATA.research.forEach(r => {
+        if (!q || `${r.code} ${r.title} ${r.authorsAr} ${r.domainAr}`.toLowerCase().includes(q)) {
+          results.push({ type: ar ? 'بحث' : 'Paper', title: `${r.code} — ${r.title}`, action: () => { closeSearch(); openResearchModal(r.id); } });
+        }
+      });
+      DATA.team.forEach(m => {
+        if (!q || `${m.nameAr} ${m.nameEn} ${m.roleAr} ${m.works.join(' ')}`.toLowerCase().includes(q)) {
+          results.push({ type: ar ? 'عضو' : 'Member', title: `${ar ? m.nameAr : m.nameEn} (${ar ? m.roleAr : m.roleEn})`, action: () => { closeSearch(); document.getElementById('team').scrollIntoView({ behavior: 'smooth' }); } });
+        }
+      });
+
+      const sliced = results.slice(0, 12);
+      if (!sliced.length) {
+        box.innerHTML = `<div class="p-6 text-center text-xs" style="color: var(--text-muted);">${ar ? 'لا توجد نتائج مطابقة.' : 'No matching results.'}</div>`;
+        return;
+      }
+      box.innerHTML = sliced.map((item, idx) => `
+        <button type="button" data-search-idx="${idx}" class="w-full text-start p-3 rounded-xl flex items-center justify-between gap-3 hover:bg-amber-400/10 transition">
+          <span class="text-xs sm:text-sm font-semibold truncate">${item.title}</span>
+          <span class="px-2 py-0.5 rounded-md text-[10px] font-bold badge-gold shrink-0">${item.type}</span>
+        </button>
+      `).join('');
+      box.querySelectorAll('[data-search-idx]').forEach(btn => {
+        btn.addEventListener('click', () => sliced[Number(btn.getAttribute('data-search-idx'))].action());
+      });
+    }
+
+    function openSearch() {
+      document.getElementById('searchModal').classList.remove('hidden');
+      const input = document.getElementById('globalSearchInput');
+      input.value = '';
+      renderGlobalSearch('');
+      setTimeout(() => input.focus(), 40);
+    }
+
+    function closeSearch() {
+      document.getElementById('searchModal').classList.add('hidden');
+    }
+
+    function renderNewsroom() {
+      const ar = state.lang === 'ar';
+      const filters = [
+        { id: 'all', ar: `الكل (${DATA.news.length})`, en: `All (${DATA.news.length})` },
+        { id: 'video', ar: 'تلفزيون ويوتيوب (3)', en: 'TV & YouTube (3)' },
+        { id: 'press', ar: 'صحافة وإعلام (1)', en: 'Press (1)' },
+        { id: 'social', ar: 'فيسبوك الرسمي (2)', en: 'Facebook (2)' }
+      ];
+      document.getElementById('newsFilters').innerHTML = filters.map(f => `
+        <button type="button" data-news-filter="${f.id}" class="px-3.5 py-1.5 rounded-full text-xs font-semibold pill-btn ${state.newsFilter === f.id ? 'active' : ''}">${ar ? f.ar : f.en}</button>
+      `).join('');
+
+      const items = DATA.news.filter(n => state.newsFilter === 'all' || n.type === state.newsFilter);
+      document.getElementById('newsGrid').innerHTML = items.map(n => {
+        const isVideo = Boolean(n.youtubeId);
+        const badgeClass = n.type === 'press' ? 'badge-gold' : 'badge-muted';
+        return `
+          <article class="surface-card rounded-2xl overflow-hidden flex flex-col justify-between">
+            ${isVideo ? `
+              <button type="button" data-play-video="${n.youtubeId}" data-video-title="${(ar ? n.titleAr : n.titleEn).replace(/"/g, '&quot;')}" class="relative w-full h-44 overflow-hidden group text-start block">
+                <img src="https://i.ytimg.com/vi/${n.youtubeId}/hqdefault.jpg" alt="${ar ? n.titleAr : n.titleEn}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent flex items-center justify-center">
+                  <span class="w-12 h-12 rounded-full flex items-center justify-center gold-btn shadow-lg group-hover:scale-110 transition">
+                    <i data-lucide="play" class="w-5 h-5"></i>
+                  </span>
+                </div>
+                <span class="absolute bottom-2.5 end-2.5 px-2 py-0.5 rounded-md text-[11px] font-bold bg-black/75 text-white">${n.duration || ''}</span>
+              </button>
+            ` : ''}
+            <div class="p-5 flex-1 flex flex-col justify-between gap-4">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2.5">
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold ${badgeClass}">${ar ? n.sourceAr : n.sourceEn}</span>
+                  <span class="text-[11px] font-semibold" style="color: var(--text-muted);">${ar ? n.dateAr : n.dateEn}</span>
+                </div>
+                <h3 class="font-extrabold text-sm sm:text-base leading-snug">${ar ? n.titleAr : n.titleEn}</h3>
+                <p class="text-xs sm:text-sm mt-2 leading-relaxed" style="color: var(--text-secondary);">${ar ? n.descAr : n.descEn}</p>
+              </div>
+              <div class="pt-3 border-t flex items-center justify-between gap-2" style="border-color: var(--border-subtle);">
+                ${isVideo
+                  ? `<button type="button" data-play-video="${n.youtubeId}" data-video-title="${(ar ? n.titleAr : n.titleEn).replace(/"/g, '&quot;')}" class="inline-flex items-center gap-1.5 text-xs font-bold hover:underline" style="color: var(--cyan);"><i data-lucide="play-circle" class="w-4 h-4"></i><span>${ar ? 'مشاهدة هنا' : 'Watch Here'}</span></button>`
+                  : `<span class="text-[11px] font-semibold" style="color: var(--gold-bright);">${ar ? 'تغطية موثّقة' : 'Verified Coverage'}</span>`}
+                <a href="${n.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold hover:underline" style="color: var(--text-muted);">
+                  <span>${ar ? 'فتح المصدر' : 'Open Source'}</span>
+                  <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openVideoModal(ytId, title) {
+      const ar = state.lang === 'ar';
+      document.getElementById('detailModalBody').innerHTML = `
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold badge-gold">
+            <i data-lucide="tv" class="w-3.5 h-3.5"></i>
+            <span>${ar ? 'قناة الحدث اليوم · برنامج نقطة ومن أول السطر' : 'Al-Hadath Al-Youm TV · YouTube'}</span>
+          </div>
+          <h3 class="text-lg sm:text-xl font-black leading-snug">${title}</h3>
+          <div class="relative w-full rounded-2xl overflow-hidden border" style="padding-top: 56.25%; border-color: var(--border-strong); background: #000;">
+            <iframe
+              src="https://www.youtube.com/embed/${ytId}?rel=0"
+              title="${title}"
+              class="absolute inset-0 w-full h-full"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="flex justify-end">
+            <a href="https://www.youtube.com/watch?v=${ytId}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold outline-btn">
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+              <span>${ar ? 'فتح على يوتيوب' : 'Watch on YouTube'}</span>
+            </a>
+          </div>
+        </div>
+      `;
+      document.getElementById('detailModal').classList.remove('hidden');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function updateSimulator() {
+      const ar = state.lang === 'ar';
+      const temp = Number(document.getElementById('simTemp').value);
+      const hum = Number(document.getElementById('simHum').value);
+      const light = Number(document.getElementById('simLight').value);
+      const noise = Number(document.getElementById('simNoise').value);
+
+      document.getElementById('simTempRead').textContent = `${temp} °C`;
+      document.getElementById('simHumRead').textContent = `${hum} %`;
+      document.getElementById('simLightRead').textContent = `${light} Lux`;
+      document.getElementById('simNoiseRead').textContent = `${noise} dB`;
+
+      let score = 100;
+      const alerts = [];
+      if (temp < 19 || temp > 27) {
+        score -= Math.min(30, Math.abs(temp - 23) * 2.5);
+        alerts.push(ar ? (temp > 27 ? 'حرارة مرتفعة: يُنصح بتشغيل التهوية' : 'برودة ملحوظة داخل الفصل') : (temp > 27 ? 'High temperature: activate ventilation' : 'Classroom temperature too low'));
+      }
+      if (hum < 35 || hum > 65) {
+        score -= Math.min(20, Math.abs(hum - 50) * 0.7);
+        alerts.push(ar ? 'مستوى الرطوبة خارج النطاق المثالي (35–65%)' : 'Humidity outside optimal 35–65% range');
+      }
+      if (light < 300 || light > 650) {
+        score -= Math.min(20, Math.abs(light - 450) * 0.06);
+        alerts.push(ar ? (light < 300 ? 'إضاءة منخفضة قد تُجهد البصر' : 'إضاءة شديدة السطوع') : (light < 300 ? 'Low illumination detected' : 'Excessive glare detected'));
+      }
+      if (noise > 58) {
+        score -= Math.min(30, (noise - 55) * 1.1);
+        alerts.push(ar ? 'تنبيه ضوضاء: تفعيل إنذار الفصل الذكي (Buzzer)' : 'High noise: smart classroom buzzer alert triggered');
+      }
+
+      score = Math.max(0, Math.round(score));
+      document.getElementById('simScoreVal').textContent = `${score}%`;
+
+      const box = document.getElementById('simAlertBox');
+      if (!alerts.length) {
+        box.style.borderColor = 'rgba(16, 185, 129, 0.45)';
+        box.style.color = '#34d399';
+        box.textContent = ar
+          ? 'بيئة الفصل مثالية للتركيز والتعلّم — جميع قراءات ESP32 ضمن النطاق الآمن.'
+          : 'Optimal classroom environment — all ESP32 sensor readings are within safe bounds.';
+      } else {
+        box.style.borderColor = score < 60 ? 'rgba(244, 63, 94, 0.55)' : 'rgba(245, 185, 53, 0.55)';
+        box.style.color = score < 60 ? '#fb7185' : '#ffd369';
+        box.textContent = (ar ? 'تنبيهات التوأم الرقمي: ' : 'Digital Twin Alerts: ') + alerts.join(' · ');
+      }
+    }
+
+    function renderAll() {
+      renderProjects();
+      renderResearch();
+      renderRepos();
+      renderChart();
+      renderNewsroom();
+      renderActivities();
+      renderTeam();
+      renderAbout();
+      renderCompetitionAndFaq();
+      updateSimulator();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderCompetitionAndFaq() {
+      const ar = state.lang === 'ar';
+      document.getElementById('compTracks').innerHTML = DATA.compTracks.map(t => `
+        <div class="rounded-2xl p-3.5 border" style="background: var(--bg-secondary); border-color: var(--border-subtle);">
+          <div class="flex items-center gap-2 font-extrabold text-xs sm:text-sm" style="color: var(--cyan);">
+            <i data-lucide="${t.icon}" class="w-4 h-4 shrink-0"></i>
+            <span>${ar ? t.ar : t.en}</span>
+          </div>
+          <div class="text-[11px] mt-1" style="color: var(--text-muted);">${ar ? t.subAr : t.subEn}</div>
+        </div>
+      `).join('');
+
+      document.getElementById('faqList').innerHTML = DATA.faqs.map((f, idx) => `
+        <div class="rounded-2xl border overflow-hidden" style="background: var(--bg-secondary); border-color: var(--border-subtle);">
+          <button type="button" data-faq-toggle="${idx}" class="w-full px-4 py-3.5 text-start flex items-center justify-between gap-3 font-bold text-xs sm:text-sm hover:bg-cyan-400/5 transition">
+            <span>${ar ? f.qAr : f.qEn}</span>
+            <i data-lucide="chevron-down" class="w-4 h-4 shrink-0 transition" style="color: var(--cyan);"></i>
+          </button>
+          <div id="faqAns_${idx}" class="hidden px-4 pb-4 text-xs sm:text-sm leading-relaxed" style="color: var(--text-secondary);">
+            ${ar ? f.aAr : f.aEn}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function runIdosDemo(raw) {
+      const ar = state.lang === 'ar';
+      const txt = (raw || '').trim();
+      const box = document.getElementById('idosResultBox');
+      if (!txt) {
+        box.classList.add('hidden');
+        return;
+      }
+      let deptAr = 'عيادة الباطنة العامة (تقييم مبدئي)';
+      let deptEn = 'General Internal Medicine (Initial Triage)';
+      let noteAr = 'تم التقاط وصف الأعراض بالعامية المصرية وتوجيه الحالة للفحص المبدئي العام.';
+      let noteEn = 'Colloquial Arabic symptoms parsed and routed to general triage.';
+      if (/صداع|زغلل|دوخ|عيني|نظر/.test(txt)) {
+        deptAr = 'الباطنة / الأعصاب أو الرمد (حسب شدة الزغللة)';
+        deptEn = 'Internal Medicine / Neurology or Ophthalmology';
+        noteAr = 'النظام يربط عبارات مثل «زغللة» و«صداع» بأسئلة متابعة حول ضغط الدم والنظر قبل حجز الموعد.';
+        noteEn = 'Maps colloquial terms like blurry vision & headache to structured follow-up questions.';
+      } else if (/سخون|كح|نفس|صدر|برد|زور/.test(txt)) {
+        deptAr = 'الصدرية / الباطنة (جهاز تنفسي)';
+        deptEn = 'Pulmonology / Respiratory Triage';
+        noteAr = 'النظام يميّز «سخونية عالية وكحة ناشفة» كأعراض تنفسية تستدعي تقييمًا سريعًا وقياس الحرارة.';
+        noteEn = 'Identifies fever and dry cough as respiratory indicators for prompt evaluation.';
+      } else if (/بطن|مغص|معد|ترجيع|غثيان|أكل/.test(txt)) {
+        deptAr = 'الجهاز الهضمي والباطنة';
+        deptEn = 'Gastroenterology / Internal Medicine';
+        noteAr = 'النظام يحوّل «مغص ووجع بطن» إلى مؤشرات جهاز هضمي ويربطها بملف المريض وحجز العيادة.';
+        noteEn = 'Maps stomach pain and cramps to GI triage and clinic scheduling.';
+      }
+      box.innerHTML = `<div class="font-bold" style="color: var(--cyan);">${ar ? 'التخصص المقترح (تجريبي): ' : 'Suggested Department (Demo): '}${ar ? deptAr : deptEn}</div><div class="mt-1" style="color: var(--text-secondary);">${ar ? noteAr : noteEn}</div>`;
+      box.classList.remove('hidden');
+    }
+
+    // Event Wiring
+    document.addEventListener('DOMContentLoaded', () => {
+      loadPrefs();
+      applyTheme();
+      applyLanguage();
+
+      document.getElementById('themeToggleBtn').addEventListener('click', () => {
+        state.theme = state.theme === 'dark' ? 'light' : 'dark';
+        savePrefs();
+        applyTheme();
+      });
+
+      document.getElementById('langToggleBtn').addEventListener('click', () => {
+        state.lang = state.lang === 'ar' ? 'en' : 'ar';
+        savePrefs();
+        applyLanguage();
+      });
+
+      document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+        document.getElementById('mobileMenu').classList.toggle('hidden');
+      });
+      document.querySelectorAll('#mobileMenu a').forEach(a => {
+        a.addEventListener('click', () => document.getElementById('mobileMenu').classList.add('hidden'));
+      });
+
+      document.getElementById('projectSearchInput').addEventListener('input', e => {
+        state.projectQuery = e.target.value;
+        renderProjects();
+        if (window.lucide) lucide.createIcons();
+      });
+
+      document.addEventListener('click', e => {
+        const pCat = e.target.closest('[data-project-cat]');
+        if (pCat) {
+          state.projectCat = pCat.getAttribute('data-project-cat');
+          renderProjects();
+          if (window.lucide) lucide.createIcons();
+          return;
+        }
+        const openP = e.target.closest('[data-open-project]');
+        if (openP) {
+          openProjectModal(openP.getAttribute('data-open-project'));
+          return;
+        }
+        const rType = e.target.closest('[data-research-type]');
+        if (rType) {
+          state.researchType = rType.getAttribute('data-research-type');
+          renderResearch();
+          if (window.lucide) lucide.createIcons();
+          return;
+        }
+        const openR = e.target.closest('[data-open-research]');
+        if (openR) {
+          openResearchModal(openR.getAttribute('data-open-research'));
+          return;
+        }
+        const repoF = e.target.closest('[data-repo-filter]');
+        if (repoF) {
+          state.repoFilter = repoF.getAttribute('data-repo-filter');
+          renderRepos();
+          return;
+        }
+        const newsF = e.target.closest('[data-news-filter]');
+        if (newsF) {
+          state.newsFilter = newsF.getAttribute('data-news-filter');
+          renderNewsroom();
+          if (window.lucide) lucide.createIcons();
+          return;
+        }
+        const playV = e.target.closest('[data-play-video]');
+        if (playV) {
+          openVideoModal(playV.getAttribute('data-play-video'), playV.getAttribute('data-video-title'));
+          return;
+        }
+        const actY = e.target.closest('[data-act-year]');
+        if (actY) {
+          state.activityYear = actY.getAttribute('data-act-year');
+          renderActivities();
+          if (window.lucide) lucide.createIcons();
+          return;
+        }
+        const actC = e.target.closest('[data-act-cat]');
+        if (actC) {
+          state.activityCat = actC.getAttribute('data-act-cat');
+          renderActivities();
+          if (window.lucide) lucide.createIcons();
+          return;
+        }
+        const tUnit = e.target.closest('[data-team-unit]');
+        if (tUnit) {
+          state.teamUnit = tUnit.getAttribute('data-team-unit');
+          renderTeam();
+          return;
+        }
+      });
+
+      function closeDetailModal() {
+        document.getElementById('detailModal').classList.add('hidden');
+        document.getElementById('detailModalBody').innerHTML = '';
+      }
+      document.getElementById('closeDetailModal').addEventListener('click', closeDetailModal);
+      document.getElementById('detailModal').addEventListener('click', e => {
+        if (e.target.id === 'detailModal') closeDetailModal();
+      });
+
+      ['simTemp', 'simHum', 'simLight', 'simNoise'].forEach(id => {
+        document.getElementById(id).addEventListener('input', updateSimulator);
+      });
+      document.getElementById('simResetBtn').addEventListener('click', () => {
+        document.getElementById('simTemp').value = 23;
+        document.getElementById('simHum').value = 48;
+        document.getElementById('simLight').value = 450;
+        document.getElementById('simNoise').value = 42;
+        updateSimulator();
+      });
+
+      document.getElementById('copyPressKitBtn').addEventListener('click', () => {
+        const ar = state.lang === 'ar';
+        const kit = ar
+          ? 'النبذة الرسمية — فريق الأنامل الرقمية (DF Team)\nفريق طلابي تقني يعمل تحت مظلة إدارة بنها التعليمية (مديرية التربية والتعليم بالقليوبية)، ومقره مركز التطوير التكنولوجي بالإدارة. يضم 21 عضوًا طلابيًا، وطوّر 9 مشاريع مفتوحة المصدر و5 أوراق بحثية علمية بترخيص MIT على GitHub.\nالموقع: https://dfteam-eg.com | البريد: info@dfteam-eg.com | الهاتف: 0155 773 2629 | فيسبوك: https://facebook.com/dfteam'
+          : 'Official Press Kit — Digital Fingers Team (DF Team)\nStudent technology & research team under Benha Educational Administration (Qalyubia, Egypt), based at the Technology Development Center. 21 student members, 9 open-source projects, and 5 research papers under MIT on GitHub.\nWeb: https://dfteam-eg.com | Email: info@dfteam-eg.com | Phone: +20 155 773 2629 | Facebook: https://facebook.com/dfteam';
+        copyText(kit, ar ? 'تم نسخ النبذة الصحفية الرسمية بنجاح' : 'Official Press Kit copied to clipboard');
+      });
+
+      document.getElementById('openSearchBtn').addEventListener('click', openSearch);
+      document.getElementById('closeSearchModal').addEventListener('click', closeSearch);
+      document.getElementById('searchModal').addEventListener('click', e => {
+        if (e.target.id === 'searchModal') closeSearch();
+      });
+      document.getElementById('globalSearchInput').addEventListener('input', e => renderGlobalSearch(e.target.value));
+
+      document.addEventListener('keydown', e => {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          openSearch();
+        } else if (e.key === 'Escape') {
+          closeSearch();
+          document.getElementById('detailModal').classList.add('hidden');
+        }
+      });
+
+      let lastGeneratedApp = '';
+      document.getElementById('joinForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const ar = state.lang === 'ar';
+        const name = document.getElementById('applicantName').value.trim();
+        const school = document.getElementById('applicantSchool').value.trim();
+        const grade = document.getElementById('applicantGrade').value.trim();
+        const track = document.getElementById('applicantTrack').value;
+        const note = document.getElementById('applicantNote').value.trim();
+
+        lastGeneratedApp = ar
+          ? `طلب انضمام إلى فريق الأنامل الرقمية (DF Team)\nالاسم: ${name}\nالمدرسة: ${school}\nالصف الدراسي: ${grade}\nالقسم المفضّل: ${track}${note ? `\nالاهتمامات والملاحظات: ${note}` : ''}`
+          : `DF Team Membership Application\nName: ${name}\nSchool: ${school}\nGrade: ${grade}\nPreferred Track: ${track}${note ? `\nNotes: ${note}` : ''}`;
+
+        const preview = document.getElementById('applicationPreview');
+        preview.textContent = lastGeneratedApp;
+        preview.classList.remove('hidden');
+
+        const copyBtn = document.getElementById('copyAppBtn');
+        const mailtoLink = document.getElementById('mailtoAppLink');
+        copyBtn.classList.remove('hidden');
+        mailtoLink.classList.remove('hidden');
+        const subj = encodeURIComponent(ar ? `طلب انضمام لفريق الأنامل الرقمية — ${name}` : `DF Team Application — ${name}`);
+        mailtoLink.href = `mailto:info@dfteam-eg.com?subject=${subj}&body=${encodeURIComponent(lastGeneratedApp)}`;
+        showToast(ar ? 'تم تجهيز طلب الانضمام! يمكنك نسخه أو إرساله عبر البريد.' : 'Application ready! Copy or open in email.');
+      });
+
+      document.getElementById('copyAppBtn').addEventListener('click', () => {
+        const ar = state.lang === 'ar';
+        if (lastGeneratedApp) copyText(lastGeneratedApp, ar ? 'تم نسخ نص طلب الانضمام بنجاح' : 'Application copied to clipboard');
+      });
+
+      document.getElementById('idosAnalyzeBtn').addEventListener('click', () => {
+        runIdosDemo(document.getElementById('idosInput').value);
+      });
+
+      document.addEventListener('click', e => {
+        const idosBtn = e.target.closest('[data-idos-sample]');
+        if (idosBtn) {
+          const val = idosBtn.getAttribute('data-idos-sample');
+          document.getElementById('idosInput').value = val;
+          runIdosDemo(val);
+          return;
+        }
+        const certSample = e.target.closest('[data-cert-sample]');
+        if (certSample) {
+          document.getElementById('certInput').value = certSample.getAttribute('data-cert-sample');
+          document.getElementById('certForm').dispatchEvent(new Event('submit'));
+          return;
+        }
+        const faqBtn = e.target.closest('[data-faq-toggle]');
+        if (faqBtn) {
+          const ans = document.getElementById('faqAns_' + faqBtn.getAttribute('data-faq-toggle'));
+          if (ans) ans.classList.toggle('hidden');
+          return;
+        }
+      });
+
+      let lastCompText = '';
+      document.getElementById('compForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const ar = state.lang === 'ar';
+        const team = document.getElementById('compTeamName').value.trim();
+        const city = document.getElementById('compCity').value.trim();
+        const school = document.getElementById('compSchool').value.trim();
+        const track = document.getElementById('compTrackSelect').value;
+        const idea = document.getElementById('compIdea').value.trim();
+        lastCompText = `تسجيل مبدئي — مسابقة الأنامل الرقمية بالقليوبية\nالفريق/المتسابق: ${team}\nالمدينة/المركز: ${city}\nالمدرسة/مركز الشباب: ${school}\nالمحور: ${track}\nملخص الفكرة: ${idea}`;
+        const prev = document.getElementById('compPreview');
+        prev.textContent = lastCompText;
+        prev.classList.remove('hidden');
+        document.getElementById('compCopyBtn').classList.remove('hidden');
+        const mail = document.getElementById('compMailto');
+        mail.href = `mailto:info@dfteam-eg.com?subject=${encodeURIComponent('تسجيل مسابقة الأنامل الرقمية — ' + team)}&body=${encodeURIComponent(lastCompText)}`;
+        mail.classList.remove('hidden');
+        showToast(ar ? 'تم تجهيز استمارة مسابقة القليوبية!' : 'Competition registration prepared!');
+      });
+      document.getElementById('compCopyBtn').addEventListener('click', () => {
+        if (lastCompText) copyText(lastCompText, state.lang === 'ar' ? 'تم نسخ استمارة المسابقة' : 'Registration copied');
+      });
+
+      document.getElementById('certForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const ar = state.lang === 'ar';
+        const code = document.getElementById('certInput').value.trim().toUpperCase();
+        const box = document.getElementById('certResult');
+        const rec = DATA.sampleCertificates[code];
+        box.classList.remove('hidden');
+        if (rec) {
+          box.style.background = 'rgba(16, 185, 129, 0.1)';
+          box.style.borderColor = 'rgba(16, 185, 129, 0.45)';
+          box.innerHTML = `<div class="font-extrabold text-emerald-400 mb-1">${ar ? '✓ شهادة موثّقة (سجل تجريبي)' : '✓ Verified Certificate (Demo Record)'} — <span class="font-mono">${code}</span></div>
+            <div><strong>${ar ? 'الحاصل على الشهادة:' : 'Recipient:'}</strong> ${ar ? rec.holderAr : rec.holderEn}</div>
+            <div><strong>${ar ? 'البرنامج:' : 'Program:'}</strong> ${ar ? rec.programAr : rec.programEn}</div>
+            <div><strong>${ar ? 'التاريخ:' : 'Date:'}</strong> ${rec.date} · ${ar ? rec.issuerAr : rec.issuerEn}</div>`;
+        } else {
+          box.style.background = 'rgba(244, 63, 94, 0.1)';
+          box.style.borderColor = 'rgba(244, 63, 94, 0.45)';
+          box.innerHTML = `<div class="font-bold text-rose-400">${ar ? 'لم يتم العثور على شهادة بهذا الرقم.' : 'No certificate found for this ID.'}</div><div class="text-xs mt-1" style="color: var(--text-muted);">${ar ? 'تأكد من كتابة الكود بدقة أو جرّب أحد الأكواد التجريبية أعلاه.' : 'Please verify the ID or try one of the demo IDs above.'}</div>`;
+        }
+      });
+
+      document.getElementById('hostForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const ar = state.lang === 'ar';
+        const org = document.getElementById('hostOrg').value.trim();
+        const person = document.getElementById('hostPerson').value.trim();
+        const phone = document.getElementById('hostPhone').value.trim();
+        const prog = document.getElementById('hostProgram').value;
+        const msg = `طلب استضافة فعالية — فريق الأنامل الرقمية\nالجهة/المدرسة: ${org}\nالمسؤول: ${person}\nالهاتف: ${phone}\nالبرنامج المطلوب: ${prog}`;
+        const prev = document.getElementById('hostPreview');
+        prev.textContent = msg;
+        prev.classList.remove('hidden');
+        const mail = document.getElementById('hostMailto');
+        mail.href = `mailto:info@dfteam-eg.com?subject=${encodeURIComponent('طلب استضافة ورشة — ' + org)}&body=${encodeURIComponent(msg)}`;
+        mail.classList.remove('hidden');
+        showToast(ar ? 'تم تجهيز طلب الاستضافة بنجاح' : 'Workshop hosting request ready');
+      });
+    });
+  </script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));}</script>
 </body>
 </html>

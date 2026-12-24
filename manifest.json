@@ -1,0 +1,11 @@
+{
+  "name": "فريق الأنامل الرقمية — DF Team",
+  "short_name": "DF Team",
+  "description": "مشاريع وأبحاث تقنية مفتوحة المصدر — إدارة بنها التعليمية، القليوبية",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050c1f",
+  "theme_color": "#050c1f",
+  "lang": "ar",
+  "dir": "rtl"
+}
