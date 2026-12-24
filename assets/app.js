@@ -32,7 +32,7 @@
   }
   function pageHref(id) {
     if (MODE === 'spa') return '#/' + (id === 'home' ? '' : id);
-    return id === 'home' ? (ROOT_PREFIX + 'index.html') : (ROOT_PREFIX + id + '/index.html');
+    const isFile = location.protocol === 'file:'; if (id === 'home') return isFile ? (ROOT_PREFIX + 'index.html') : (ROOT_PREFIX || './'); return ROOT_PREFIX + id + (isFile ? '/index.html' : '/');
   }
   function showToast(msg) {
     const el = document.getElementById('toast');
