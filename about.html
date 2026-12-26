@@ -1,1 +1,335 @@
-<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><link rel="canonical" href="https://dfteam-eg.com/about/"><meta http-equiv="refresh" content="0; url=/about/"></head><body><a href="/about/">الانتقال</a></body></html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>عن الفريق | فريق الانامل الرقمية</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="static/css/style.css">
+  <link rel="icon" type="image/x-icon" href="image/logo1.jpeg">
+</head>
+
+<body data-theme="dark">
+  <!-- الخلفية المتحركة -->
+  <div class="animated-bg">
+    <canvas id="bgCanvas"></canvas>
+  </div>
+
+  <!-- القائمة الجانبية -->
+  <aside class="side-nav" id="sideNav">
+    <div class="side-nav-header">
+      <img src="image/logo1.jpeg" alt="شعار" class="nav-logo">
+      <span class="nav-close" id="closeNav"><i class="fas fa-times"></i></span>
+    </div>
+    <nav class="side-nav-links">
+      <a href="index.html"><i class="fas fa-home"></i> الرئيسية</a>
+      <a href="about.html" class="active"><i class="fas fa-users"></i> عن الفريق</a>
+      <a href="history.html"><i class="fas fa-clock-rotate-left"></i> تاريخ الفريق</a>
+      <a href="members.html"><i class="fas fa-address-book"></i> الأعضاء</a>
+      <a href="trainings.html"><i class="fas fa-chalkboard-teacher"></i> التدريبات</a>
+      <a href="projects.html"><i class="fas fa-rocket"></i> المشاريع</a>
+      <a href="announcements.html"><i class="fas fa-bell"></i> الإعلانات</a>
+      <a href="events.html"><i class="fas fa-calendar-check"></i> الفعاليات</a>
+      <a href="resources.html"><i class="fas fa-book"></i> الموارد</a>
+      <a href="faq.html"><i class="fas fa-question"></i> الأسئلة الشائعة</a>
+    </nav>
+    <div class="side-nav-footer">
+      <div class="side-social">
+        <a href="https://www.facebook.com/share/1AZsPrUD2n/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://github.com/Digital-Fingers-Team" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.instagram.com/dfteam_eg?igsh=N2liZ3JkaWVpNXR0" target="_blank"><i
+            class="fab fa-instagram"></i></a>
+      </div>
+      <div class="side-nav-copyright">
+        &copy; 2025 فريق الانامل الرقمية | DF Team
+      </div>
+    </div>
+  </aside>
+  <div class="overlay" id="navOverlay"></div>
+
+  <!-- الترويسة -->
+  <header class="main-header">
+    <div class="header-left">
+      <img src="image/logo1.jpeg" alt="شعار" class="logo">
+      <div class="brand-text">
+        <span class="brand-name">فريق الأنامل الرقمية</span>
+        <span class="brand-sub">إدارة بنها التعليمية</span>
+      </div>
+    </div>
+    <div class="header-center">
+      <span class="welcome-message">مرحباً بكم أعضاء وقائد فريق الأنامل الرقمية</span>
+    </div>
+    <div class="header-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="تبديل الثيم">
+        <i class="fas fa-sun"></i>
+      </button>
+      <button class="lang-btn">EN</button>
+      <button class="search-btn"><i class="fas fa-search"></i> بحث</button>
+      <button class="header-menu-btn" id="menuBtn" aria-label="القائمة"><i class="fas fa-bars"></i></button>
+    </div>
+  </header>
+
+  <!-- قسم الهيرو -->
+  <section class="hero-section container">
+    <div class="hero-content" style="text-align:center; max-width:850px; margin:0 auto;">
+      <h1 class="hero-title">
+        <span class="title-gradient">عن فريق الأنامل الرقمية</span>
+        <span class="title-white">الفريق الصاعد بإدارة بنها التعليمية</span>
+      </h1>
+    </div>
+  </section>
+
+  <!-- المحتوى الرئيسي -->
+  <main class="container">
+    <section>
+      <div class="about-content">
+        <p>
+          فريق الأنامل الرقمية (DF Team) هو فريق طلابي تقني شامل، بدأ نشاطه في البداية
+          داخل مدرسة الشهيد مدحت طلعت الرسمية للغات، ثم شهد تطورًا سريعًا حتى أصبح
+          فريقًا معتمدًا يعمل حاليًا على مستوى إدارة بنها التعليمية بالكامل،
+          وليس تابعًا لأي مدرسة بعينها.
+        </p>
+
+        <p>
+          تأسس الفريق في 20 يونيو 2025، وتم اعتماده رسميًا في 12 أغسطس 2025 بإدارة بنها
+          التعليمية، ومنذ انطلاقه عُرف بلقب <strong>"الفريق الصاعد"</strong> نظرًا
+          لسرعة انتشاره، وتنوع أعضائه، وطموحهم المستمر نحو التميز والتوسع.
+        </p>
+
+        <p>
+          يضم الفريق حاليًا أعضاءً من مختلف مدارس بنها التعليمية، ويعمل تحت مظلة
+          الإدارة التعليمية، مما يجعله كيانًا طلابيًا مستقلًا يخدم العملية التعليمية
+          والمجتمع ككل، دون الارتباط بمؤسسة مدرسية واحدة.
+        </p>
+
+        <p>
+          فريق الأنامل الرقمية ليس مجرد فريق تعليمي يقتصر دوره على التدريب ونقل
+          المعرفة، بل هو فريق تقني متكامل يعمل على تنفيذ مشاريع رقمية وبرمجية،
+          والمشاركة في المسابقات العلمية والبرمجية، وتقديم حلول مبتكرة تخدم المدرسة
+          والمجتمع، وتواكب متطلبات العصر الرقمي.
+        </p>
+
+        <p>
+          <strong>رؤيتنا:</strong>
+          أن نصبح الفريق الطلابي التقني الأول داخل إدارة بنها التعليمية، ثم على مستوى
+          محافظة القليوبية، وصولًا إلى الجمهورية، من خلال مشاريع رقمية مبتكرة تسهم في
+          بناء جيل واعٍ وقادر على قيادة التحول الرقمي في مصر.
+        </p>
+
+        <p>
+          <strong>رسالتنا:</strong>
+          إعداد وتمكين الطلاب تقنيًا وقياديًا، وتنفيذ مشاريع تعليمية وتنموية وتقنية،
+          والمشاركة في المسابقات المحلية والعلمية، بما يدعم مهارات المستقبل ويعزز
+          ثقافة الإبداع والعمل الجماعي.
+        </p>
+
+        <p>
+          <strong>قيمنا:</strong>
+          <br>- الابتكار: تقديم أفكار تقنية حديثة تحدث أثرًا حقيقيًا.
+          <br>- التميّز: السعي الدائم نحو الجودة والاحترافية.
+          <br>- العمل الجماعي: التعاون بين أعضاء الفريق لتحقيق أهداف مشتركة.
+          <br>- المسؤولية المجتمعية: خدمة المجتمع التعليمي بروح إيجابية.
+          <br>- الريادة: إعداد قادة رقميين قادرين على المنافسة محليًا وعالميًا.
+        </p>
+      </div>
+    </section>
+
+    <!-- مجالاتنا الرئيسية -->
+    <section class="services-section" style="margin: 3rem 0;">
+      <h2 class="section-title">مجالاتنا الرئيسية</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <i class="fas fa-laptop-code"></i>
+          <span>تطوير المواقع</span>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-brain"></i>
+          <span>AI</span>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-video"></i>
+          <span>Media</span>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-users-cog"></i>
+          <span>Opiration</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- التذييل -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-col">
+          <img src="image/logo1.jpeg" alt="شعار" class="footer-logo">
+          <h3>فريق الانامل الرقمية</h3>
+          <p>الفريق الصاعد</p>
+        </div>
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="about.html">عن الفريق</a></li>
+            <li><a href="members.html">الأعضاء</a></li>
+            <li><a href="trainings.html">التدريبات</a></li>
+            <li><a href="projects.html">المشاريع</a></li>
+            <li><a href="events.html">الفعاليات</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>تواصل معنا</h4>
+          <ul>
+            <li><i class="fas fa-envelope"></i> info@dfteam-eg.com</li>
+            <li><i class="fas fa-phone"></i> 01557732629</li>
+            <li><i class="fas fa-map-marker-alt"></i> بنها - القليوبية - مصر</li>
+          </ul>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/share/1AZsPrUD2n/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://github.com/Digital-Fingers-Team" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.instagram.com/dfteam_eg?igsh=N2liZ3JkaWVpNXR0" target="_blank"><i
+                class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        جميع الحقوق محفوظة © 2025 فريق الأنامل الرقمية- DF Team
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const sideNav = document.getElementById('sideNav');
+      const closeNav = document.getElementById('closeNav');
+      const menuBtn = document.getElementById('menuBtn');
+      const navOverlay = document.getElementById('navOverlay');
+      const themeToggle = document.getElementById('themeToggle');
+      const themeIcon = themeToggle.querySelector('i');
+
+      const themes = ['dark', 'light', 'purple'];
+      let currentThemeIndex = 0;
+
+      function applyTheme(themeIndex) {
+        document.body.setAttribute('data-theme', themes[themeIndex]);
+        if (themes[themeIndex] === 'light') {
+          themeIcon.className = 'fas fa-moon';
+        } else if (themes[themeIndex] === 'dark') {
+          themeIcon.className = 'fas fa-sun';
+        } else {
+          themeIcon.className = 'fas fa-star';
+        }
+        localStorage.setItem('theme', themes[themeIndex]);
+      }
+
+      themeToggle.addEventListener('click', function () {
+        currentThemeIndex = (currentThemeIndex + 1) % themes.length;
+        applyTheme(currentThemeIndex);
+      });
+
+      const savedTheme = localStorage.getItem('theme');
+      if (savedTheme) {
+        currentThemeIndex = themes.indexOf(savedTheme);
+        if (currentThemeIndex === -1) currentThemeIndex = 0;
+        applyTheme(currentThemeIndex);
+      } else {
+        applyTheme(0);
+      }
+
+      function openSideNav() {
+        sideNav.classList.add('open');
+        navOverlay.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeSideNav() {
+        sideNav.classList.remove('open');
+        navOverlay.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      if (closeNav) closeNav.addEventListener('click', closeSideNav);
+      if (menuBtn) menuBtn.addEventListener('click', function (e) { e.preventDefault(); openSideNav(); });
+      if (navOverlay) navOverlay.addEventListener('click', closeSideNav);
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeSideNav();
+      });
+
+      function updateWelcomeMessage() {
+        const welcomeMessage = document.querySelector('.welcome-message');
+        if (!welcomeMessage) return;
+        let userData = null;
+        try {
+          userData = JSON.parse(localStorage.getItem('userData')) || JSON.parse(sessionStorage.getItem('userData'));
+        } catch (error) { }
+        if (userData && userData.loggedIn) {
+          if (userData.role === 'قائد الفريق') {
+            welcomeMessage.textContent = `مرحباً بك قائد فريق الأنامل الرقمية (${userData.name})`;
+          } else {
+            welcomeMessage.textContent = `مرحباً بك عضو فريق الأنامل الرقمية ${userData.name}`;
+          }
+        } else {
+          welcomeMessage.textContent = 'مرحباً بكم أعضاء وقائد فريق الأنامل الرقمية';
+        }
+      }
+      window.updateWelcomeMessage = updateWelcomeMessage;
+      updateWelcomeMessage();
+
+      const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+      const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) entry.target.classList.add('animate-in');
+        });
+      }, observerOptions);
+
+      document.querySelectorAll('.service-card, .about-content').forEach(function (card) {
+        observer.observe(card);
+      });
+
+      // خلفية Canvas المتحركة
+      const canvas = document.getElementById('bgCanvas');
+      if (canvas) {
+        const ctx = canvas.getContext('2d');
+        let w, h, particles = [];
+        const PARTICLE_COUNT = 85;
+        const MAX_DIST = 160;
+        function resize() { w = canvas.width = window.innerWidth; h = canvas.height = window.innerHeight; }
+        resize(); window.addEventListener('resize', resize);
+        for (let i = 0; i < PARTICLE_COUNT; i++) {
+          particles.push({ x: Math.random() * w, y: Math.random() * h, vx: (Math.random() - 0.5) * 0.35, vy: (Math.random() - 0.5) * 0.35, r: Math.random() * 1.8 + 0.6 });
+        }
+        function draw() {
+          ctx.clearRect(0, 0, w, h);
+          for (let i = 0; i < particles.length; i++) {
+            for (let j = i + 1; j < particles.length; j++) {
+              const dx = particles[i].x - particles[j].x;
+              const dy = particles[i].y - particles[j].y;
+              const dist = Math.sqrt(dx * dx + dy * dy);
+              if (dist < MAX_DIST) {
+                ctx.strokeStyle = `rgba(34,211,238,${(1 - dist / MAX_DIST) * 0.35})`;
+                ctx.lineWidth = 0.6;
+                ctx.beginPath(); ctx.moveTo(particles[i].x, particles[i].y); ctx.lineTo(particles[j].x, particles[j].y); ctx.stroke();
+              }
+            }
+          }
+          for (let i = 0; i < particles.length; i++) {
+            const p = particles[i];
+            p.x += p.vx; p.y += p.vy;
+            if (p.x < 0 || p.x > w) p.vx *= -1;
+            if (p.y < 0 || p.y > h) p.vy *= -1;
+            ctx.fillStyle = 'rgba(34,211,238,0.8)';
+            ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
+          }
+          requestAnimationFrame(draw);
+        }
+        draw();
+      }
+    });
+  </script>
+</body>
+
+</html>

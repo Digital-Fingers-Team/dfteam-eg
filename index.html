@@ -1,54 +1,909 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" data-theme="dark">
+<html lang="ar" dir="rtl">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>فريق الأنامل الرقمية — DF Team | إدارة بنها التعليمية</title>
-  <meta name="description" content="الموقع الرسمي لفريق الأنامل الرقمية (DF Team) بإدارة بنها التعليمية، القليوبية — 9 مشاريع تقنية محمية للمسابقات، 5 أوراق بحثية، مسابقة القليوبية، والشهادات الرقمية." />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
-  <meta name="theme-color" content="#050c1f" />
-  <link rel="canonical" href="https://dfteam-eg.com/" />
-  <link rel="manifest" href="manifest.json" />
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="ar_EG" />
-  <meta property="og:site_name" content="فريق الأنامل الرقمية — DF Team" />
-  <meta property="og:title" content="فريق الأنامل الرقمية — DF Team | إدارة بنها التعليمية" />
-  <meta property="og:description" content="الموقع الرسمي لفريق الأنامل الرقمية (DF Team) بإدارة بنها التعليمية، القليوبية — 9 مشاريع تقنية محمية للمسابقات، 5 أوراق بحثية، مسابقة القليوبية، والشهادات الرقمية." />
-  <meta property="og:url" content="https://dfteam-eg.com/" />
-  <meta property="og:image" content="https://dfteam-eg.com/assets/hero-lab.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "EducationalOrganization", "name": "فريق الأنامل الرقمية — DF Team | إدارة بنها التعليمية", "url": "https://dfteam-eg.com/", "description": "الموقع الرسمي لفريق الأنامل الرقمية (DF Team) بإدارة بنها التعليمية، القليوبية — 9 مشاريع تقنية محمية للمسابقات، 5 أوراق بحثية، مسابقة القليوبية، والشهادات الرقمية.", "email": "mailto:info@dfteam-eg.com", "telephone": "+201557732629", "sameAs": ["https://facebook.com/dfteam", "https://huggingface.co/DF-Team"]}</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
-  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
-  <link rel="stylesheet" href="assets/theme.css" />
-</head>
-<body class="antialiased min-h-screen flex flex-col">
-  <div id="newsRibbon" class="w-full border-b" style="background: var(--bg-secondary); border-color: var(--border-subtle);"></div>
-  <header id="siteHeader" class="sticky top-0 z-40 glass-nav"></header>
-  <main id="pageContent" class="flex-1"></main>
-  <footer id="siteFooter" class="border-t" style="background: var(--bg-secondary); border-color: var(--border-subtle);"></footer>
+  <title>فريق الأنامل الرقمية | DF Team</title>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  <link rel="icon" type="image/x-icon" href="image/logo1.jpeg" />
+  <link rel="stylesheet" href="static/css/style.css" />
+  <meta name="description"
+    content="فريق الأنامل الرقمية (DF Team) كيان شبابي تقني يعمل على دعم الابتكار وتنمية المهارات الرقمية وتحويل الأفكار إلى مشروعات ذات أثر." />
+  <meta name="theme-color" content="#081426" />
+  <link rel="canonical" href="https://dfteam.org/" />
+  <style>
 
-  <div id="detailModal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-4">
-    <div class="surface-static rounded-3xl max-w-2xl w-full max-h-[88vh] overflow-y-auto p-6 sm:p-8 relative">
-      <button id="closeDetailModal" type="button" class="absolute top-4 end-4 p-2 rounded-xl outline-btn" aria-label="Close"><i data-lucide="x" class="w-4 h-4"></i></button>
-      <div id="detailModalBody"></div>
-    </div>
+    /* هوية الفريق: صندوق موحد وبطاقات متوازنة */
+    .df-identity-section {
+      padding-top: 34px;
+      padding-bottom: 34px;
+    }
+
+    .df-identity-box {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      padding: 42px 34px;
+      background: linear-gradient(145deg, rgba(14, 31, 59, .96), rgba(8, 20, 38, .94));
+      border: 1px solid var(--border-soft);
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .df-identity-box::before,
+    .df-identity-box::after {
+      position: absolute;
+      z-index: -1;
+      content: "";
+      pointer-events: none;
+      border-radius: 50%;
+      filter: blur(2px);
+    }
+
+    .df-identity-box::before {
+      top: -115px;
+      right: -75px;
+      width: 250px;
+      height: 250px;
+      background: radial-gradient(circle, rgba(34, 211, 238, .13), transparent 70%);
+    }
+
+    .df-identity-box::after {
+      bottom: -150px;
+      left: -80px;
+      width: 290px;
+      height: 290px;
+      background: radial-gradient(circle, rgba(99, 102, 241, .12), transparent 70%);
+    }
+
+    .df-identity-heading {
+      max-width: 720px;
+      margin: 0 auto 30px;
+      text-align: center;
+    }
+
+    .df-identity-label {
+      display: inline-block;
+      margin-bottom: 10px;
+      color: var(--cyan);
+      font-size: .75rem;
+      font-weight: 800;
+      letter-spacing: 3px;
+    }
+
+    .df-identity-heading h2 {
+      margin: 0 0 12px;
+      color: var(--text-primary);
+      font-size: clamp(1.45rem, 3vw, 2rem);
+      font-weight: 800;
+      line-height: 1.45;
+    }
+
+    .df-identity-heading p {
+      max-width: 650px;
+      margin: 0 auto;
+      color: var(--text-secondary);
+      font-size: .96rem;
+      line-height: 1.9;
+    }
+
+    .df-identity-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .df-identity-card {
+      min-width: 0;
+      padding: 27px 22px;
+      text-align: center;
+      background: rgba(255, 255, 255, .045);
+      border: 1px solid var(--border-soft);
+      border-radius: 17px;
+      transition: transform .25s ease, background .25s ease, border-color .25s ease;
+    }
+
+    .df-identity-card:hover {
+      transform: translateY(-5px);
+      background: rgba(34, 211, 238, .07);
+      border-color: var(--cyan);
+    }
+
+    .df-identity-icon {
+      display: grid;
+      place-items: center;
+      width: 58px;
+      height: 58px;
+      margin: 0 auto 15px;
+      color: var(--cyan);
+      font-size: 1.45rem;
+      background: rgba(34, 211, 238, .10);
+      border: 1px solid rgba(34, 211, 238, .22);
+      border-radius: 16px;
+    }
+
+    .df-identity-card h3 {
+      margin: 0 0 9px;
+      color: var(--text-primary);
+      font-size: 1.2rem;
+      font-weight: 800;
+    }
+
+    .df-identity-card p {
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: .9rem;
+      line-height: 1.85;
+    }
+
+    @media (max-width: 760px) {
+      .df-identity-box {
+        padding: 32px 20px;
+      }
+
+      .df-identity-grid {
+        grid-template-columns: 1fr;
+        gap: 13px;
+      }
+
+      .df-identity-card {
+        padding: 23px 18px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .df-identity-card {
+        transition: none;
+      }
+
+      .df-identity-card:hover {
+        transform: none;
+      }
+    }
+\n    /* تنسيق القيادات: ثلاثة أعمدة متوازنة على الشاشات الكبيرة */
+    .leaders-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+      margin: 0 auto 34px;
+      align-items: stretch;
+    }
+
+    .leader-card {
+      width: 100%;
+      min-width: 0;
+      min-height: 300px;
+      padding: 25px 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      text-align: center;
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(14px);
+      transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+    }
+
+    .leader-card:hover,
+    .senior-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--cyan);
+      box-shadow: 0 12px 30px rgba(34, 211, 238, .14);
+    }
+
+    .leader-img {
+      width: 104px;
+      height: 104px;
+      flex: 0 0 auto;
+      margin: 0 auto 4px;
+      padding: 3px;
+      object-fit: cover;
+      border: 2px solid var(--cyan);
+      border-radius: 50%;
+      box-shadow: 0 0 18px var(--cyan-glow);
+    }
+
+    .leader-info {
+      text-align: center;
+    }
+
+    .leader-info h3 {
+      margin: 0 0 9px;
+      color: var(--text-primary);
+      font-size: 1.05rem;
+      line-height: 1.5;
+    }
+
+    .leader-role,
+    .senior-role {
+      display: inline-block;
+      max-width: 100%;
+      padding: 6px 13px;
+      color: var(--cyan);
+      background: rgba(34, 211, 238, .10);
+      border: 1px solid rgba(34, 211, 238, .28);
+      border-radius: 999px;
+      font-size: .82rem;
+      font-weight: 700;
+      line-height: 1.5;
+    }
+
+    .leader-desc {
+      margin: 9px 0 0;
+      color: var(--text-secondary);
+      font-size: .84rem;
+      line-height: 1.7;
+    }
+
+    .senior-leaders {
+      margin-bottom: 38px;
+      padding: 30px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 20px;
+      backdrop-filter: blur(14px);
+    }
+
+    .senior-title {
+      position: relative;
+      margin: 0 0 28px;
+      padding-bottom: 17px;
+      color: var(--text-primary);
+      font-size: 1.65rem;
+      font-weight: 800;
+      text-align: center;
+    }
+
+    .senior-title::after {
+      position: absolute;
+      right: 50%;
+      bottom: 0;
+      width: 82px;
+      height: 3px;
+      content: '';
+      transform: translateX(50%);
+      border-radius: 3px;
+      background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+      box-shadow: 0 0 12px var(--cyan-glow);
+    }
+
+    .senior-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .senior-card {
+      width: 100%;
+      min-width: 0;
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      text-align: center;
+      background: rgba(13, 27, 54, .55);
+      border: 1px solid var(--border-soft);
+      border-radius: 17px;
+      backdrop-filter: blur(10px);
+      transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+    }
+
+    .senior-img {
+      width: 108px;
+      height: 108px;
+      margin: 0 auto;
+      padding: 3px;
+      object-fit: cover;
+      border: 2px solid var(--cyan);
+      border-radius: 50%;
+      box-shadow: 0 0 20px var(--cyan-glow);
+    }
+
+    .senior-info {
+      text-align: center;
+    }
+
+    .senior-info h3 {
+      margin: 0 0 9px;
+      color: var(--text-primary);
+      font-size: 1.08rem;
+      line-height: 1.5;
+    }
+
+    .senior-desc {
+      margin: 10px 0 0;
+      color: var(--text-secondary);
+      font-size: .86rem;
+      line-height: 1.7;
+    }
+
+    .flag-counter {
+      margin-top: 20px;
+      padding: 15px;
+      direction: ltr;
+      text-align: center;
+      background: rgba(13, 27, 54, .45);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+    }
+
+    .flag-counter img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .hero-title .title-gradient,
+    .hero-title .title-white {
+      display: block;
+    }
+
+    @media (max-width: 900px) {
+      .leaders-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+
+      .leaders-grid,
+      .senior-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .senior-leaders {
+        padding: 22px 16px;
+      }
+
+      .senior-title {
+        font-size: 1.4rem;
+      }
+
+      .leader-card {
+        min-height: 0;
+      }
+    }
+  </style>
+</head>
+
+<body data-theme="dark">
+  <!-- الخلفية المتحركة -->
+  <div class="animated-bg">
+    <canvas id="bgCanvas"></canvas>
   </div>
-  <div id="searchModal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-start justify-center p-4 pt-16 sm:pt-24">
-    <div class="surface-static rounded-3xl max-w-xl w-full overflow-hidden">
-      <div class="p-4 border-b flex items-center gap-3" style="border-color: var(--border-subtle);">
-        <i data-lucide="search" class="w-5 h-5 shrink-0" style="color: var(--cyan);"></i>
-        <input id="globalSearchInput" type="text" class="w-full bg-transparent text-sm focus:outline-none" placeholder="ابحث عن مشروع، بحث علمي، أو خبر..." />
-        <button id="closeSearchModal" type="button" class="p-1.5 rounded-lg outline-btn text-xs">ESC</button>
+
+  <!-- القائمة الجانبية -->
+  <aside class="side-nav" id="sideNav">
+    <div class="side-nav-header">
+      <img src="image/logo1.jpeg" alt="شعار" class="nav-logo" />
+      <span class="nav-close" id="closeNav"><i class="fas fa-times"></i></span>
+    </div>
+    <nav class="side-nav-links">
+      <a href="index.html" class="active"><i class="fas fa-home"></i> الرئيسية</a>
+      <a href="about.html"><i class="fas fa-users"></i> عن الفريق</a>
+      <a href="history.html"><i class="fas fa-clock-rotate-left"></i> تاريخ الفريق</a>
+      <a href="members.html"><i class="fas fa-address-book"></i> الأعضاء</a>
+      <a href="trainings.html"><i class="fas fa-chalkboard-teacher"></i> التدريبات</a>
+      <a href="projects.html"><i class="fas fa-rocket"></i> المشاريع</a>
+      <a href="announcements.html"><i class="fas fa-bell"></i> الإعلانات</a>
+      <a href="events.html"><i class="fas fa-calendar-check"></i> الفعاليات</a>
+      <a href="resources.html"><i class="fas fa-book"></i> الموارد</a>
+      <a href="faq.html"><i class="fas fa-question"></i> الأسئلة الشائعة</a>
+    </nav>
+    <div class="side-nav-footer">
+      <div class="side-social">
+        <a href="https://www.facebook.com/share/1CDuJyAeHV/" target="_blank" rel="noopener noreferrer"><i
+            class="fab fa-facebook-f"></i></a>
+        <a href="https://github.com/Digital-Fingers-Team" target="_blank" rel="noopener noreferrer"><i
+            class="fab fa-github"></i></a>
+        <a href="https://www.instagram.com/dfteam_eg?igsh=N2liZ3JkaWVpNXR0" target="_blank" rel="noopener noreferrer"><i
+            class="fab fa-instagram"></i></a>
       </div>
-      <div id="globalSearchResults" class="max-h-96 overflow-y-auto p-3 space-y-2"></div>
+      <div class="side-nav-copyright">
+        &copy; 2026 فريق الأنامل الرقمية | DF Team
+      </div>
     </div>
-  </div>
-  <div id="toast" class="hidden fixed bottom-5 start-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-2xl text-xs sm:text-sm font-bold shadow-xl border" style="background: var(--bg-card); border-color: var(--cyan); color: var(--cyan);"></div>
-  <script>window.DF_MODE="multipage";window.DF_PAGE="home";window.DF_ROOT="";window.DF_ASSETS={"hero": "assets/hero-lab.jpg", "proj": "assets/projects-esp32.jpg", "res": "assets/research-quantum.jpg"};</script><script src="assets/data.js"></script><script src="assets/app.js"></script>
-  <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));}</script>
+  </aside>
+  <div class="overlay" id="navOverlay"></div>
+
+  <!-- الترويسة -->
+  <header class="main-header">
+    <div class="header-left">
+      <img src="image/logo1.jpeg" alt="شعار" class="logo" />
+      <div class="brand-text">
+        <span class="brand-name">فريق الأنامل الرقمية</span>
+        <span class="brand-sub">إدارة بنها التعليمية</span>
+      </div>
+    </div>
+
+    <div class="header-center">
+      <span class="welcome-message">مرحباً بكم في فريق الأنامل الرقمية</span>
+    </div>
+
+    <div class="header-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="تبديل الثيم">
+        <i class="fas fa-sun"></i>
+      </button>
+      <button class="lang-btn">EN</button>
+      <button class="search-btn"><i class="fas fa-search"></i> بحث</button>
+      <button class="header-menu-btn" id="menuBtn" aria-label="القائمة">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- الرئيسية / الهيرو -->
+  <section class="hero-section container">
+    <div class="hero-grid">
+      <!-- الجانب النصي -->
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fas fa-shield-halved"></i>
+          إدارة بنها التعليمية · مركز التطوير التكنولوجي · القليوبية
+        </div>
+
+        <h1 class="hero-title">
+          <span class="title-gradient">الفريق الصاعد | فريق الأنامل الرقمية</span>
+          <span class="title-white">نبتكر، نمكّن، نصنع الأثر.</span>
+        </h1>
+
+
+        <div class="hero-btns">
+          <a href="members.html" class="btn btn-primary">
+            <i class="fas fa-layer-group"></i>
+            تعرّف على أعضاء الفريق
+          </a>
+          <a href="events.html" class="btn btn-outline">
+            <i class="fas fa-trophy"></i>
+            فعالياتنا
+          </a>
+          <a href="announcements.html" class="btn btn-link">
+            الأخبار ←
+          </a>
+        </div>
+
+        <div class="mini-stats">
+          <div class="mini-stat">
+            <span class="mini-num">21</span>
+            <span class="mini-label">عضو بالفريق</span>
+          </div>
+          <div class="mini-stat">
+            <span class="mini-num">12</span>
+            <span class="mini-label">مشروع تقني</span>
+          </div>
+          <div class="mini-stat">
+            <span class="mini-num">43</span>
+            <span class="mini-label">ورشة تدريبية</span>
+          </div>
+          <div class="mini-stat">
+            <span class="mini-num">3</span>
+            <span class="mini-label">جوائز تقنية</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- الجانب البصري -->
+      <div class="hero-visual">
+        <div class="hero-image-frame">
+          <img src="image/الفريق في الجمهوري.jpeg" alt="فريق الأنامل الرقمية" />
+          <div class="image-overlay-gradient"></div>
+
+          <div class="image-badge-top">IDEAS · CODE · IMPACT</div>
+
+          <div class="image-caption">
+            <h4>من مدارس بنها.. إلى آفاق محافظة القليوبية</h4>
+            <div class="caption-tags">
+              <span class="tag tag-green">رؤية تصنع المستقبل</span>
+              <span class="tag tag-blue">ابتكار يقود التغيير</span>
+              <span class="tag tag-purple">أثر يمتد للمجتمع</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- هوية الفريق -->
+  <section class="df-identity-section container" aria-labelledby="df-identity-title">
+    <div class="df-identity-box">
+      <div class="df-identity-heading">
+        <span class="df-identity-label">WHO WE ARE</span>
+        <h2 id="df-identity-title">ماذا نصنع في الأنامل الرقمية؟</h2>
+        <p>
+          نؤمن أن التكنولوجيا وسيلة لتحويل الأفكار إلى حلول عملية،
+          وتنمية المهارات، وصناعة أثر إيجابي في المجتمع.
+        </p>
+      </div>
+
+      <div class="df-identity-grid">
+        <article class="df-identity-card">
+          <div class="df-identity-icon" aria-hidden="true">
+            <i class="fas fa-lightbulb"></i>
+          </div>
+          <h3>نبتكر</h3>
+          <p>نحوّل الأفكار والمشكلات إلى حلول تقنية قابلة للتجربة والتطوير.</p>
+        </article>
+
+        <article class="df-identity-card">
+          <div class="df-identity-icon" aria-hidden="true">
+            <i class="fas fa-laptop-code"></i>
+          </div>
+          <h3>نُمكّن</h3>
+          <p>ننمي المهارات الرقمية من خلال التعلم العملي والعمل الجماعي.</p>
+        </article>
+
+        <article class="df-identity-card">
+          <div class="df-identity-icon" aria-hidden="true">
+            <i class="fas fa-people-group"></i>
+          </div>
+          <h3>نصنع الأثر</h3>
+          <p>نربط المعرفة بالتطبيق، ونوجّه مشروعاتنا لخدمة المدرسة والمجتمع.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- القيادات -->
+  <section class="leaders-section container">
+    <div class="senior-leaders">
+      <h2 class="senior-title">القيادات العليا</h2>
+      <div class="senior-grid">
+        <div class="senior-card">
+          <img src="image/mr-yaser.jpeg" alt="وكيل وزارة التربية والتعليم" class="senior-img" />
+          <div class="senior-info">
+            <h3>دكتور / ياسر محمود محمد </h3>
+            <span class="senior-role">وكيل وزارة التربية والتعليم</span>
+            <p class="senior-desc">مدير مديرية التربية و التعليم بالقليوبية</p>
+          </div>
+        </div>
+
+        <div class="senior-card">
+          <img src="image/mr-saad.jpeg" alt="مدير إدارة بنها التعليمية" class="senior-img" />
+          <div class="senior-info">
+            <h3>الأستاذ / سعد محمود عسل</h3>
+            <span class="senior-role">مدير إدارة بنها التعليمية</span>
+            <p class="senior-desc">اعلى سلطة بالإدارة ويشرف على الفريق اثناء العمل</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title">القادة والمشرفون</h2>
+
+    <div class="leaders-grid">
+      <article class="leader-card">
+        <img src="image/ahmed.jpg" alt="القائد العام لفريق الأنامل الرقمية" class="leader-img" loading="lazy" />
+        <div class="leader-info">
+          <h3>Ahmed Abdelraouf</h3>
+          <span class="leader-role">القائد العام للفريق</span>
+        </div>
+        <a href="member-details.html?id=0" class="btn btn-primary btn-sm">عرض الصفحة الشخصية</a>
+      </article>
+
+      <article class="leader-card">
+        <img src="image/mr.emad.jpeg" alt="الأستاذ عماد الدين صالح" class="leader-img" loading="lazy" />
+        <div class="leader-info">
+          <h3>أ. عماد الدين صالح</h3>
+          <span class="leader-role">المشرف العام والإداري</span>
+          <p class="leader-desc">مدير مركز التطوير التكنولوجي بالإدارة</p>
+        </div>
+      </article>
+
+      <article class="leader-card">
+        <img src="image/ms khadra.jpeg" alt="الأستاذة خضرة عبد الباسط السيد" class="leader-img" loading="lazy" />
+        <div class="leader-info">
+          <h3>أ. خضرة عبد الباسط السيد</h3>
+          <span class="leader-role">المشرف التنفيذي</span>
+          <p class="leader-desc">الإشراف التنفيذي على أنشطة الفريق</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- أحدث التدريبات -->
+  <section class="trainings-section container">
+    <h2 class="section-title">أحدث التدريبات</h2>
+    <div class="trainings-grid">
+      <div class="training-card">
+        <img src="image/WhatsApp Image 2025-08-17 at 01.42.55_b5f8e373.jpg" alt="تدريب" class="training-img" />
+        <div class="training-info">
+          <h3>مهارات التواصل الفعال</h3>
+          <span class="training-date"><i class="far fa-calendar-alt"></i> 13 أغسطس 2025</span>
+          <p>
+            لتطوير مهارات التواصل مع المتدربين و مهارات الإلقاء امام
+            الجمهور و غيرها من المهارات المهمة في المجال
+          </p>
+          <a href="trainings.html" class="btn btn-primary btn-xs">التفاصيل</a>
+        </div>
+      </div>
+      <div class="training-card">
+        <img src="image/IMG-20250820-WA0210.jpg" alt="تدريب" class="training-img" />
+        <div class="training-info">
+          <h3>منحة إعداد مهارات القادة</h3>
+          <span class="training-date"><i class="far fa-calendar-alt"></i> 20 أغسطس 2025</span>
+          <p>تم تدريب مهارات تدريب المدربين لمعرفة كيف تصبح مدرب ناجح</p>
+          <a href="trainings.html" class="btn btn-primary btn-xs">التفاصيل</a>
+        </div>
+      </div>
+      <div class="training-card">
+        <img src="image/IMG-20250820-WA0213.jpg" alt="تدريب" class="training-img" />
+        <div class="training-info">
+          <h3>كورس scratch</h3>
+          <span class="training-date"><i class="far fa-calendar-alt"></i> 25 أغسطس 2025</span>
+          <p>
+            ورشة تدريبية تفاعلية تعرّف المشاركين بأساسيات البرمجة باستخدام
+            بيئة Scratch، حيث تعلّموا كيفية إنشاء ألعاب وقصص ورسوم متحركة
+            بطريقة ممتعة ومبسطة، مع تنمية مهارات التفكير الإبداعي وحل
+            المشكلات.
+          </p>
+          <a href="trainings.html" class="btn btn-primary btn-xs">التفاصيل</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- آراء المتدربين -->
+  <section class="testimonials-section container">
+    <h2 class="section-title">آراء المتدربين</h2>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="testimonial-content">
+          تجربة رائعة مع فريق الانامل الرقمية | DF Team، تعلمت الكثير من
+          المهارات التي ساعدتني في بداية مسيرتي.
+        </div>
+        <div class="testimonial-author">
+          <img src="image/loka.png" alt="متدرب" />
+          <span>ملك ممدوح<br /><small>متدربة سابقة</small></span>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-content">
+          الورش التدريبية كانت عملية ومفيدة والمدربين متعاونين ويمتلكون خبرة
+          كبيرة.
+        </div>
+        <div class="testimonial-author">
+          <img src="image/profile.jpg" alt="متدربة" />
+          <span>سارة أحمد<br /><small>متدربة سابقة</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- التذييل -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-col">
+          <img src="image/logo1.jpeg" alt="شعار" class="footer-logo" />
+          <h3>فريق الانامل الرقمية</h3>
+          <p>الفريق الصاعد</p>
+        </div>
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="about.html">عن الفريق</a></li>
+            <li><a href="members.html">الأعضاء</a></li>
+            <li><a href="trainings.html">التدريبات</a></li>
+            <li><a href="projects.html">المشاريع</a></li>
+            <li><a href="events.html">الفعاليات</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>تواصل معنا</h4>
+          <ul>
+            <li><i class="fas fa-envelope"></i> info@dfteam-eg.com</li>
+            <li><i class="fas fa-phone"></i> 01557732629</li>
+            <li>
+              <i class="fas fa-map-marker-alt"></i> بنها - القليوبية - مصر
+            </li>
+          </ul>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/share/1CDuJyAeHV/" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-facebook-f"></i></a>
+            <a href="https://github.com/Digital-Fingers-Team" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-github"></i></a>
+            <a href="https://www.instagram.com/dfteam_eg?igsh=N2liZ3JkaWVpNXR0" target="_blank"
+              rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="flag-counter">
+        <a href="https://info.flagcounter.com/E81I">
+          <img
+            src="https://s01.flagcounter.com/count2/E81I/bg_FFFFFF/txt_000000/border_CCCCCC/columns_2/maxflags_10/viewers_0/labels_1/pageviews_1/flags_0/percent_0/"
+            alt="Flag Counter" border="0">
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        جميع الحقوق محفوظة © 2026 فريق الأنامل الرقمية | DF Team
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const sideNav = document.getElementById("sideNav");
+      const closeNav = document.getElementById("closeNav");
+      const menuBtn = document.getElementById("menuBtn");
+      const navOverlay = document.getElementById("navOverlay");
+      const themeToggle = document.getElementById("themeToggle");
+      const themeIcon = themeToggle ? themeToggle.querySelector("i") : null;
+
+      const themes = ["dark", "light"];
+      let currentThemeIndex = 0;
+
+      function applyTheme(themeIndex) {
+        document.body.setAttribute("data-theme", themes[themeIndex]);
+        if (themeIcon) themeIcon.className = themes[themeIndex] === "dark" ? "fas fa-sun" : "fas fa-moon";
+        try { localStorage.setItem("theme", themes[themeIndex]); } catch (error) { }
+      }
+
+      if (themeToggle) {
+        themeToggle.addEventListener("click", function () {
+          currentThemeIndex = (currentThemeIndex + 1) % themes.length;
+          applyTheme(currentThemeIndex);
+        });
+      }
+
+      let savedTheme = null;
+      try { savedTheme = localStorage.getItem("theme"); } catch (error) { }
+      if (savedTheme && themes.indexOf(savedTheme) !== -1) {
+        currentThemeIndex = themes.indexOf(savedTheme);
+      }
+      applyTheme(currentThemeIndex);
+
+      function openSideNav() {
+        if (sideNav) sideNav.classList.add("open");
+        if (navOverlay) navOverlay.classList.add("open");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeSideNav() {
+        if (sideNav) sideNav.classList.remove("open");
+        if (navOverlay) navOverlay.classList.remove("open");
+        document.body.style.overflow = "";
+      }
+
+      if (closeNav) closeNav.addEventListener("click", closeSideNav);
+      if (menuBtn) {
+        menuBtn.addEventListener("click", function (e) {
+          e.preventDefault();
+          openSideNav();
+        });
+      }
+      if (navOverlay) navOverlay.addEventListener("click", closeSideNav);
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") closeSideNav();
+      });
+
+      function updateWelcomeMessage() {
+        const welcomeMessage = document.querySelector(".welcome-message");
+        if (!welcomeMessage) return;
+        let userData = null;
+        try {
+          userData =
+            JSON.parse(localStorage.getItem("userData")) ||
+            JSON.parse(sessionStorage.getItem("userData"));
+        } catch (error) {
+          console.log("لا توجد بيانات مستخدم مسجل");
+        }
+        if (userData && userData.loggedIn) {
+          if (userData.role === "قائد الفريق") {
+            welcomeMessage.textContent = `مرحباً بك قائد فريق الأنامل الرقمية (${userData.name})`;
+          } else {
+            welcomeMessage.textContent = `مرحباً بك عضو فريق الأنامل الرقمية ${userData.name}`;
+          }
+        } else {
+          welcomeMessage.textContent = "مرحباً بكم في فريق الأنامل الرقمية";
+        }
+      }
+      window.updateWelcomeMessage = updateWelcomeMessage;
+      updateWelcomeMessage();
+
+      const observerOptions = { threshold: 0.1, rootMargin: "0px 0px -50px 0px" };
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("animate-in");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, observerOptions);
+
+        document
+          .querySelectorAll(".stat-card, .training-card, .testimonial-card, .leader-card, .senior-card, .df-identity-card")
+          .forEach(function (card) {
+            observer.observe(card);
+          });
+      } else {
+        document
+          .querySelectorAll(".stat-card, .training-card, .testimonial-card, .leader-card, .senior-card, .df-identity-card")
+          .forEach(function (card) {
+            card.classList.add("animate-in");
+          });
+      }
+
+      // خلفية Canvas المتحركة
+      const canvas = document.getElementById("bgCanvas");
+      if (canvas && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        const ctx = canvas.getContext("2d");
+        if (!ctx) return;
+        let w, h, particles = [];
+        const PARTICLE_COUNT = 85;
+        const MAX_DIST = 160;
+
+        function resize() {
+          w = canvas.width = window.innerWidth;
+          h = canvas.height = window.innerHeight;
+        }
+        resize();
+        window.addEventListener("resize", resize);
+
+        for (let i = 0; i < PARTICLE_COUNT; i++) {
+          particles.push({
+            x: Math.random() * w,
+            y: Math.random() * h,
+            vx: (Math.random() - 0.5) * 0.35,
+            vy: (Math.random() - 0.5) * 0.35,
+            r: Math.random() * 1.8 + 0.6,
+          });
+        }
+
+        function draw() {
+          ctx.clearRect(0, 0, w, h);
+
+          for (let i = 0; i < particles.length; i++) {
+            for (let j = i + 1; j < particles.length; j++) {
+              const dx = particles[i].x - particles[j].x;
+              const dy = particles[i].y - particles[j].y;
+              const dist = Math.sqrt(dx * dx + dy * dy);
+              if (dist < MAX_DIST) {
+                const alpha = (1 - dist / MAX_DIST) * 0.35;
+                ctx.strokeStyle = `rgba(34, 211, 238, ${alpha})`;
+                ctx.lineWidth = 0.6;
+                ctx.beginPath();
+                ctx.moveTo(particles[i].x, particles[i].y);
+                ctx.lineTo(particles[j].x, particles[j].y);
+                ctx.stroke();
+              }
+            }
+          }
+
+          for (let i = 0; i < particles.length; i++) {
+            const p = particles[i];
+            p.x += p.vx;
+            p.y += p.vy;
+            if (p.x < 0 || p.x > w) p.vx *= -1;
+            if (p.y < 0 || p.y > h) p.vy *= -1;
+
+            ctx.fillStyle = "rgba(34, 211, 238, 0.8)";
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          requestAnimationFrame(draw);
+        }
+        draw();
+      }
+    });
+    console.log(`DF developers are saying hi`);
+  </script>
 </body>
+
 </html>

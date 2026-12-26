@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تدريبات الفريق | فريق الأنامل الرقمية</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap">
+  <link rel="icon" type="image/x-icon" href="image/logo1.jpeg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="static/css/style.css">
+  <style>
+    .trainings-section {
+      margin: 3rem 0;
+    }
+
+    .trainings-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      max-width: 1150px;
+      margin: 0 auto;
+      justify-items: center;
+      justify-content: center;
+    }
+
+    .training-card {
+      background: var(--bg-card);
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--border-soft);
+      transition: var(--transition);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      width: 100%;
+      max-width: 380px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .training-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 40px rgba(34, 211, 238, 0.2);
+      border-color: var(--cyan);
+    }
+
+    .training-img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      transition: var(--transition);
+      filter: saturate(1.1);
+      display: block;
+    }
+
+    .training-card:hover .training-img {
+      transform: scale(1.06);
+    }
+
+    .training-info {
+      padding: 22px 20px 26px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      text-align: center;
+      gap: 12px;
+      flex: 1;
+    }
+
+    .training-info h3 {
+      font-size: 1.15rem;
+      color: var(--text-primary);
+      margin: 0;
+      text-align: center;
+      line-height: 1.5;
+      font-weight: 800;
+    }
+
+    .training-date {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: rgba(34, 211, 238, 0.12);
+      color: var(--cyan);
+      padding: 6px 14px;
+      border-radius: 50px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      border: 1px solid rgba(34, 211, 238, 0.35);
+      margin: 0 auto;
+    }
+
+    .training-info p {
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+      line-height: 1.8;
+      text-align: center;
+      margin: 0;
+      width: 100%;
+    }
+
+    .training-instructor {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: var(--cyan);
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 6px 14px;
+      background: rgba(34, 211, 238, 0.08);
+      border-radius: 50px;
+      border: 1px solid rgba(34, 211, 238, 0.25);
+      margin-top: 6px;
+      text-align: center;
+    }
+
+    .training-instructor::before {
+      content: "▹";
+      color: var(--cyan);
+    }
+
+    @media (max-width: 768px) {
+      .trainings-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .training-card {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body data-theme="dark">
+  <div class="animated-bg"><canvas id="bgCanvas"></canvas></div>
+
+  <aside class="side-nav" id="sideNav">
+    <div class="side-nav-header">
+      <img src="image/logo1.jpeg" alt="شعار" class="nav-logo">
+      <span class="nav-close" id="closeNav"><i class="fas fa-times"></i></span>
+    </div>
+    <nav class="side-nav-links">
+      <a href="index.html"><i class="fas fa-home"></i> الرئيسية</a>
+      <a href="about.html"><i class="fas fa-users"></i> عن الفريق</a>
+      <a href="history.html"><i class="fas fa-clock-rotate-left"></i> تاريخ الفريق</a>
+      <a href="members.html"><i class="fas fa-address-book"></i> الأعضاء</a>
+      <a href="trainings.html" class="active"><i class="fas fa-chalkboard-teacher"></i> التدريبات</a>
+      <a href="projects.html"><i class="fas fa-rocket"></i> المشاريع</a>
+      <a href="announcements.html"><i class="fas fa-bell"></i> الإعلانات</a>
+      <a href="events.html"><i class="fas fa-calendar-check"></i> الفعاليات</a>
+      <a href="resources.html"><i class="fas fa-book"></i> الموارد</a>
+      <a href="faq.html"><i class="fas fa-question"></i> الأسئلة الشائعة</a>
+    </nav>
+    <div class="side-nav-footer">
+      <div class="side-social">
+        <a href="https://www.facebook.com/share/1AZsPrUD2n/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://github.com/Digital-Fingers-Team" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.instagram.com/dfteam_eg?igsh=N2liZ3JkaWVpNXR0" target="_blank"><i
+            class="fab fa-instagram"></i></a>
+      </div>
+      <div class="side-nav-copyright">&copy; 2025 فريق الأنامل الرقمية | DF Team</div>
+    </div>
+  </aside>
+  <div class="overlay" id="navOverlay"></div>
+
+  <header class="main-header">
+    <div class="header-left">
+      <img src="image/logo1.jpeg" alt="شعار" class="logo">
+      <div class="brand-text">
+        <span class="brand-name">فريق الأنامل الرقمية</span>
+        <span class="brand-sub">إدارة بنها التعليمية</span>
+      </div>
+    </div>
+    <div class="header-center">
+      <span class="welcome-message">مرحباً بكم أعضاء وقائد فريق الأنامل الرقمية</span>
+    </div>
+    <div class="header-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="تبديل الثيم"><i class="fas fa-sun"></i></button>
+      <button class="lang-btn">EN</button>
+      <button class="search-btn"><i class="fas fa-search"></i> بحث</button>
+      <button class="header-menu-btn" id="menuBtn" aria-label="القائمة"><i class="fas fa-bars"></i></button>
+    </div>
+  </header>
+
+  <section class="hero-section container">
+    <div class="hero-content" style="text-align:center; max-width:850px; margin:0 auto;">
+      <h1 class="hero-title">
+        <span class="title-gradient">ورش العمل والتدريبات</span>
+        <span class="title-white">أحدث الورش والمحاضرات التقنية</span>
+      </h1>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="trainings-section">
+      <p class="hero-desc" style="text-align: center; margin: 0 auto 40px; max-width: 700px;">اكتشف أحدث الورش التدريبية
+        والمحاضرات التقنية التي ينظمها الفريق</p>
+
+      <div class="trainings-grid">
+        <div class="training-card">
+          <img src="image/WhatsApp Image 2025-08-17 at 01.42.55_b5f8e373.jpg" alt="تدريب" class="training-img">
+          <div class="training-info">
+            <h3>مهارات التواصل الفعال</h3>
+            <span class="training-date"><i class="far fa-calendar-alt"></i> 13 اغسطس 2025</span>
+            <p>لتطوير المهارات كثل التواصل مع المتدربين و مهارات الإلقاء امام الجمهور و غيرها من المهارات المهمة في
+              المجال</p>
+            <span class="training-instructor">المدرب: Asmaa Saber</span>
+          </div>
+        </div>
+
+        <div class="training-card">
+          <img src="image/IMG-20250820-WA0210.jpg" alt="تدريب" class="training-img">
+          <div class="training-info">
+            <h3>منحة اعداد مهارات القادة</h3>
+            <span class="training-date"><i class="far fa-calendar-alt"></i> 20 أغسطس 2025</span>
+            <p>تم تدريب مهارات تدريب المدربين لمعرفة كيف تصبح مدرب ناجح</p>
+            <span class="training-instructor">المدرب القائد: Ahmed AbdelRaouf</span>
+          </div>
+        </div>
+
+        <div class="training-card">
+          <img src="image/IMG-20250820-WA0213.jpg" alt="تدريب" class="training-img">
+          <div class="training-info">
+            <h3>كورس scratch</h3>
+            <span class="training-date"><i class="far fa-calendar-alt"></i> 25 أغسطس 2025</span>
+            <p>ورشة تدريبية تفاعلية تعرّف المشاركين بأساسيات البرمجة باستخدام بيئة Scratch، حيث تعلّموا كيفية إنشاء
+              ألعاب وقصص ورسوم متحركة بطريقة ممتعة ومبسطة، مع تنمية مهارات التفكير الإبداعي وحل المشكلات.</p>
+            <span class="training-instructor">Instructor: Eyad Abdelraouf</span>
+          </div>
+        </div>
+
+        <div class="training-card">
+          <img src="image/TOT.jpg" alt="تدريب" class="training-img">
+          <div class="training-info">
+            <h3>كورس TOT</h3>
+            <span class="training-date"><i class="far fa-calendar-alt"></i> 12 أغسطس 2025</span>
+            <p>تم تدريب مهارات تدريب المدربين لمعرفة كيف تصبح مدرب ناجح</p>
+            <span class="training-instructor">المدرب: Ahmed AbdelRaouf</span>
+          </div>
+        </div>
+
+        <div class="training-card">
+          <img src="image/blog-visuals-12.webp" alt="تدريب" class="training-img">
+          <div class="training-info">
+            <h3>ورشة تطوير المواقع (Web Development)</h3>
+            <span class="training-date"><i class="far fa-calendar-alt"></i> 2 أكتوبر 2025</span>
+            <p>تعلم اساسيات انشاء مواقع الويب</p>
+            <span class="training-instructor">Instructor: Baraa Saad</span>
+          </div>
+        </div>
+
+        <div class="training-card">
+          <img src="image/image.png" alt="تدريب" class="training-img">
+          <div class="training-info">
+            <h3>مقدمه اساسيات بايثون (Python)</h3>
+            <span class="training-date"><i class="far fa-calendar-alt"></i> 1 أغسطس 2025</span>
+            <p>تعلم مهفوم اساسيات لغه بايثون</p>
+            <span class="training-instructor">المدرب القائد: Ahmed AbdelRaouf</span>
+          </div>
+        </div>
+
+        <div class="training-card">
+          <img src="image/01b4GWdIDy2hlLfEmihhSbv-1..v1678307759.jpg" alt="تدريب" class="training-img">
+          <div class="training-info">
+            <h3>تعلم المونتاج (Video Editing)</h3>
+            <span class="training-date"><i class="far fa-calendar-alt"></i> 2 مايو 2025</span>
+            <p>تعلم اساسيات تعديل الفيديوهات علي تطبيق CapCut</p>
+            <span class="training-instructor">Instructor: Anas Mohamed</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-col">
+          <img src="image/logo1.jpeg" alt="شعار" class="footer-logo">
+          <h3>فريق الانامل الرقمية</h3>
+          <p>الفريق الصاعد</p>
+        </div>
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="about.html">عن الفريق</a></li>
+            <li><a href="members.html">الأعضاء</a></li>
+            <li><a href="trainings.html">التدريبات</a></li>
+            <li><a href="projects.html">المشاريع</a></li>
+            <li><a href="events.html">الفعاليات</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>تواصل معنا</h4>
+          <ul>
+            <li><i class="fas fa-envelope"></i> info@dfteam-eg.com</li>
+            <li><i class="fas fa-phone"></i> 01557732629</li>
+            <li><i class="fas fa-map-marker-alt"></i> بنها - القليوبية - مصر</li>
+          </ul>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/share/1AZsPrUD2n/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://github.com/Digital-Fingers-Team" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.instagram.com/dfteam_eg?igsh=N2liZ3JkaWVpNXR0" target="_blank"><i
+                class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">جميع الحقوق محفوظة © 2025 فريق الأنامل الرقمية- DF Team</div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const sideNav = document.getElementById('sideNav'), closeNav = document.getElementById('closeNav'), menuBtn = document.getElementById('menuBtn'), navOverlay = document.getElementById('navOverlay');
+      const themeToggle = document.getElementById('themeToggle'), themeIcon = themeToggle.querySelector('i');
+      const themes = ['dark', 'light', 'purple']; let currentThemeIndex = 0;
+      function applyTheme(idx) { document.body.setAttribute('data-theme', themes[idx]); if (themes[idx] === 'light') themeIcon.className = 'fas fa-moon'; else if (themes[idx] === 'dark') themeIcon.className = 'fas fa-sun'; else themeIcon.className = 'fas fa-star'; localStorage.setItem('theme', themes[idx]); }
+      themeToggle.addEventListener('click', () => { currentThemeIndex = (currentThemeIndex + 1) % themes.length; applyTheme(currentThemeIndex); });
+      const saved = localStorage.getItem('theme'); if (saved) { let idx = themes.indexOf(saved); if (idx !== -1) currentThemeIndex = idx; } applyTheme(currentThemeIndex);
+      function openNav() { sideNav.classList.add('open'); navOverlay.classList.add('open'); document.body.style.overflow = 'hidden'; }
+      function closeNavFn() { sideNav.classList.remove('open'); navOverlay.classList.remove('open'); document.body.style.overflow = ''; }
+      if (closeNav) closeNav.addEventListener('click', closeNavFn);
+      if (menuBtn) menuBtn.addEventListener('click', e => { e.preventDefault(); openNav(); });
+      if (navOverlay) navOverlay.addEventListener('click', closeNavFn);
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') closeNavFn(); });
+      function updateWelcome() { let msg = document.querySelector('.welcome-message'); if (!msg) return; let ud = null; try { ud = JSON.parse(localStorage.getItem('userData')) || JSON.parse(sessionStorage.getItem('userData')); } catch (e) { } if (ud && ud.loggedIn) { msg.textContent = ud.role === 'قائد الفريق' ? `مرحباً بك قائد فريق الأنامل الرقمية (${ud.name})` : `مرحباً بك عضو فريق الأنامل الرقمية ${ud.name}`; } else { msg.textContent = 'مرحباً بكم أعضاء وقائد فريق الأنامل الرقمية'; } }
+      updateWelcome();
+      const observer = new IntersectionObserver(entries => { entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('animate-in'); }); }, { threshold: 0.1 });
+      document.querySelectorAll('.training-card').forEach(card => observer.observe(card));
+      const canvas = document.getElementById('bgCanvas');
+      if (canvas) { const ctx = canvas.getContext('2d'); let w, h, particles = []; const PC = 85, MD = 160; function resize() { w = canvas.width = innerWidth; h = canvas.height = innerHeight; } resize(); addEventListener('resize', resize); for (let i = 0; i < PC; i++) particles.push({ x: Math.random() * w, y: Math.random() * h, vx: (Math.random() - 0.5) * 0.35, vy: (Math.random() - 0.5) * 0.35, r: Math.random() * 1.8 + 0.6 }); function draw() { ctx.clearRect(0, 0, w, h); for (let i = 0; i < particles.length; i++) for (let j = i + 1; j < particles.length; j++) { const dx = particles[i].x - particles[j].x, dy = particles[i].y - particles[j].y, d = Math.sqrt(dx * dx + dy * dy); if (d < MD) { ctx.strokeStyle = `rgba(34,211,238,${(1 - d / MD) * 0.35})`; ctx.lineWidth = 0.6; ctx.beginPath(); ctx.moveTo(particles[i].x, particles[i].y); ctx.lineTo(particles[j].x, particles[j].y); ctx.stroke(); } } for (let i = 0; i < particles.length; i++) { const p = particles[i]; p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > w) p.vx *= -1; if (p.y < 0 || p.y > h) p.vy *= -1; ctx.fillStyle = 'rgba(34,211,238,0.8)'; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill(); } requestAnimationFrame(draw); } draw(); }
+    });
+  </script>
+</body>
+
+</html>

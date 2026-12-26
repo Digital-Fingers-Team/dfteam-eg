@@ -1,1 +1,905 @@
-<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><link rel="canonical" href="https://dfteam-eg.com/team/"><meta http-equiv="refresh" content="0; url=/team/"></head><body><a href="/team/">الانتقال</a></body></html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أعضاء الفريق | فريق الأنامل الرقمية</title>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  <link rel="icon" type="image/x-icon" href="image/logo1.jpeg" />
+  <link rel="stylesheet" href="static/css/style.css" />
+
+  <style>
+    .members-container {
+      width: 100%;
+      padding: 2rem 0;
+      text-align: center;
+      position: relative;
+      margin-top: 40px;
+    }
+
+    .members-title {
+      color: var(--text-primary);
+      margin-bottom: 3rem;
+      font-size: clamp(1.8rem, 4vw, 2.4rem);
+      font-weight: 800;
+    }
+
+    .members-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+      padding: 20px 0;
+      max-width: 1200px;
+      margin: 0 auto;
+      justify-items: center;
+      justify-content: center;
+    }
+
+    .member-card {
+      background: var(--bg-card);
+      border-radius: 18px;
+      overflow: hidden;
+      transition: var(--transition);
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      max-width: 320px;
+      margin: 0 auto;
+      border: 1px solid var(--border-soft);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      text-align: center;
+    }
+
+    .member-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--cyan);
+      box-shadow: 0 12px 35px rgba(34, 211, 238, 0.2);
+    }
+
+    .member-img {
+      width: 100%;
+      height: 260px;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: block;
+    }
+
+    .member-info {
+      padding: 1.2rem 1rem 1.4rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .member-name {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin: 0;
+      line-height: 1.3;
+    }
+
+    .member-name-arabic {
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--text-secondary);
+      margin-bottom: 0.3rem;
+    }
+
+    .member-role {
+      font-size: 0.82rem;
+      color: var(--cyan);
+      font-weight: 600;
+    }
+
+    .leader-badge {
+      background: linear-gradient(45deg, #ff6b6b, #ff8e8e);
+      color: white;
+      padding: 0.3rem 0.8rem;
+      border-radius: 20px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      margin-top: 0.3rem;
+      display: inline-block;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    .supervisor-badge {
+      background: linear-gradient(45deg, #6b9fff, #8eb8ff);
+      color: white;
+      padding: 0.2rem 0.6rem;
+      border-radius: 20px;
+      font-size: 0.65rem;
+      font-weight: 600;
+      margin-top: 0.2rem;
+      display: inline-block;
+    }
+
+    @keyframes glow {
+      from {
+        box-shadow: 0 0 5px #ff6b6b;
+      }
+
+      to {
+        box-shadow: 0 0 15px #ff6b6b, 0 0 20px #ff8e8e;
+      }
+    }
+
+    .join-card {
+      background: linear-gradient(135deg, rgba(34, 211, 238, 0.15), rgba(59, 130, 246, 0.08));
+      border: 2px dashed rgba(34, 211, 238, 0.7);
+      cursor: pointer;
+    }
+
+    .join-card:hover {
+      border: 2px solid var(--cyan);
+      transform: translateY(-8px);
+      box-shadow: 0 12px 35px rgba(34, 211, 238, 0.3);
+    }
+
+    .join-icon {
+      font-size: 3.5rem;
+      color: var(--cyan);
+      margin-bottom: 1rem;
+    }
+
+    .join-title {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 0.7rem;
+    }
+
+    .join-sub {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.8rem;
+      line-height: 1.5;
+    }
+
+    .roles-needed {
+      background: rgba(34, 211, 238, 0.12);
+      border-radius: 40px;
+      padding: 0.5rem 0.8rem;
+      margin: 0.8rem auto;
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+      max-width: 90%;
+    }
+
+    .role-tag {
+      background: linear-gradient(135deg, var(--cyan-bright), var(--blue-electric));
+      color: white;
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 0.25rem 0.75rem;
+      border-radius: 30px;
+    }
+
+    .join-cta {
+      background: linear-gradient(135deg, var(--cyan-bright), var(--blue-electric));
+      color: white;
+      border: none;
+      padding: 0.6rem 1.2rem;
+      border-radius: 40px;
+      font-weight: 700;
+      font-size: 0.82rem;
+      margin-top: 0.8rem;
+      display: inline-block;
+      transition: 0.2s;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(34, 211, 238, 0.35);
+    }
+
+    .join-cta:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 28px rgba(34, 211, 238, 0.5);
+    }
+
+    @media (max-width: 768px) {
+      .members-container {
+        margin-top: 20px;
+        padding: 1rem 0;
+      }
+
+      .members-grid {
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 18px;
+      }
+
+      .member-img {
+        height: 230px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .members-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .member-img {
+        height: 250px;
+      }
+    }
+  </style>
+</head>
+
+<body data-theme="dark">
+  <!-- الخلفية المتحركة -->
+  <div class="animated-bg">
+    <canvas id="bgCanvas"></canvas>
+  </div>
+
+  <!-- القائمة الجانبية -->
+  <aside class="side-nav" id="sideNav">
+    <div class="side-nav-header">
+      <img src="image/logo1.jpeg" alt="شعار" class="nav-logo" />
+      <span class="nav-close" id="closeNav"><i class="fas fa-times"></i></span>
+    </div>
+    <nav class="side-nav-links">
+      <a href="index.html"><i class="fas fa-home"></i> الرئيسية</a>
+      <a href="about.html"><i class="fas fa-users"></i> عن الفريق</a>
+      <a href="history.html"><i class="fas fa-clock-rotate-left"></i> تاريخ الفريق</a>
+      <a href="members.html" class="active"><i class="fas fa-address-book"></i> الأعضاء</a>
+      <a href="trainings.html"><i class="fas fa-chalkboard-teacher"></i> التدريبات</a>
+      <a href="projects.html"><i class="fas fa-rocket"></i> المشاريع</a>
+      <a href="announcements.html"><i class="fas fa-bell"></i> الإعلانات</a>
+      <a href="events.html"><i class="fas fa-calendar-check"></i> الفعاليات</a>
+      <a href="resources.html"><i class="fas fa-book"></i> الموارد</a>
+      <a href="faq.html"><i class="fas fa-question"></i> الأسئلة الشائعة</a>
+    </nav>
+    <div class="side-nav-footer">
+      <div class="side-social">
+        <a href="https://www.facebook.com/share/1AZsPrUD2n/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://github.com/Digital-Fingers-Team" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.instagram.com/dfteam_eg?igsh=N2liZ3JkaWVpNXR0" target="_blank"><i
+            class="fab fa-instagram"></i></a>
+      </div>
+      <div class="side-nav-copyright">
+        &copy; 2025 فريق الأنامل الرقمية | DF Team
+      </div>
+    </div>
+  </aside>
+  <div class="overlay" id="navOverlay"></div>
+
+  <!-- الترويسة -->
+  <header class="main-header">
+    <div class="header-left">
+      <img src="image/logo1.jpeg" alt="شعار" class="logo" />
+      <div class="brand-text">
+        <span class="brand-name">فريق الأنامل الرقمية</span>
+        <span class="brand-sub">إدارة بنها التعليمية</span>
+      </div>
+    </div>
+    <div class="header-center">
+      <span class="welcome-message">مرحباً بكم أعضاء وقائد فريق الأنامل الرقمية</span>
+    </div>
+    <div class="header-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="تبديل الثيم">
+        <i class="fas fa-sun"></i>
+      </button>
+      <button class="lang-btn">EN</button>
+      <button class="search-btn"><i class="fas fa-search"></i> بحث</button>
+      <button class="header-menu-btn" id="menuBtn" aria-label="القائمة"><i class="fas fa-bars"></i></button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="members-container">
+      <h1 class="members-title">أعضاء فريق الأنامل الرقمية</h1>
+      <div class="members-grid" id="membersGrid">
+        <!-- Cards will be generated by JavaScript -->
+      </div>
+    </section>
+  </main>
+
+  <!-- التذييل -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-col">
+          <img src="image/logo1.jpeg" alt="شعار" class="footer-logo" />
+          <h3>فريق الانامل الرقمية</h3>
+          <p>الفريق الصاعد</p>
+        </div>
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="about.html">عن الفريق</a></li>
+            <li><a href="members.html">الأعضاء</a></li>
+            <li><a href="trainings.html">التدريبات</a></li>
+            <li><a href="projects.html">المشاريع</a></li>
+            <li><a href="events.html">الفعاليات</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>تواصل معنا</h4>
+          <ul>
+            <li><i class="fas fa-envelope"></i> info@dfteam-eg.com</li>
+            <li><i class="fas fa-phone"></i> 01557732629</li>
+            <li><i class="fas fa-map-marker-alt"></i> بنها - القليوبية - مصر</li>
+          </ul>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/share/1AZsPrUD2n/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://github.com/Digital-Fingers-Team" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.instagram.com/dfteam_eg?igsh=N2liZ3JkaWVpNXR0" target="_blank"><i
+                class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        جميع الحقوق محفوظة © 2025 فريق الأنامل الرقمية- DF Team
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // بيانات الفريق محدثة حسب الطلب
+    const members = [
+      {
+        id: 0,
+        name: "Ahmed AbdelRaouf Elegaly",
+        nameAr: "أحمد عيد الرؤوف العجيلي",
+        age: "18 years old",
+        education: "Secondary 3",
+        role: "General Leader",
+        roleAr: "القائد العام",
+        img: "image/nimo.jpeg",
+        experiences: [
+          "Certified Python Instructor (TOT certified)",
+          "Worked with Microsoft Qalyubia as a student coach",
+          "Completed a Data Analysis training program",
+          "Developed multiple projects using Python and JavaScript",
+          "Experienced in leading teams and organizing events"
+        ],
+        skills: ["Python", "Html", "Css", "js", "training", "Youngest researcher",
+          "Organization", "Effective communication", "Led"
+        ],
+      },
+      {
+        id: 1,
+        name: "Salma Sameh Badr",
+        nameAr: "سلمى سامح بدر",
+        age: "16 Years old",
+        education: "Sec 3",
+        role: "Executive Leader",
+        roleAr: "القائد التنفيذي",
+        img: "image/salma sameh.jpg",
+        experiences: [
+          "Managed project operations and workflow using FileMaker",
+          "Designed web interfaces using HTML and CSS",
+          "Developed Python scripts for data handling and automation",
+          "Coordinated team tasks and ensured smooth project execution"
+        ],
+        skills: ["Python", "Html", "Css", "file maker", "Operating"],
+      },
+      {
+        id: 2,
+        name: "Eyad Abdelraouf",
+        nameAr: "إياد عبد الرؤوف",
+        age: "15 Years old",
+        education: "prep 3",
+        role: "Deputy General Leader",
+        roleAr: "نائب القائد العام",
+        img: "image/alpha.jpeg",
+        experiences: [
+          "Built interactive web pages using HTML, CSS, and JavaScript",
+          "Developed console-based applications and games in Python",
+          "Participated in team coding sessions and project development"
+        ],
+        skills: ["Python", "Html", "Css", "js"],
+      },
+      {
+        id: 3,
+        name: "Salma Alaa",
+        nameAr: "سلمى علاء",
+        age: "14 Years old",
+        education: "prep 2",
+        role: "Deputy Executive Leader",
+        roleAr: "نائب القائد التنفيذي",
+        img: "image/salma alaa.jpeg",
+        experiences: [
+          "Led a small programming team to develop web projects",
+          "Managed code versions and collaboration using Git and GitHub",
+          "Built responsive web pages using HTML, CSS, and JavaScript",
+          "Implemented logic and algorithms using Python"
+        ],
+        skills: ["Python", "Html", "Css", "js", "githup"],
+      },
+      {
+        id: 4,
+        name: "Baraa Saad Elsayed",
+        nameAr: "براء سعد السيد",
+        age: "15 Years old",
+        education: "Prep 3",
+        role: "Programming Leader",
+        roleAr: "قائد البرمجة",
+        img: "image/Baraa.jpeg",
+        experiences: [
+          "Built and deployed web applications using modern hosting platforms",
+          "Developed front-end interfaces with HTML, CSS, and JavaScript",
+          "Created backend logic and scripts using Python",
+          "Assisted in managing and operating team projects"
+        ],
+        skills: ["Hosting", "Html", "Css", "JavaScript", "Operating", "Python", "vibe Coding", "github"],
+      },
+      {
+        id: 5,
+        name: "Hla Sarhan",
+        nameAr: "حلا سرحان",
+        age: "14 Years old",
+        education: "prep 2",
+        role: "Media Team Leader & Supervisor",
+        roleAr: "قائدة الفريق الإعلامي",
+        img: "image/hla.jpeg",
+        experiences: [
+          "Designed promotional graphics and social media content using Photoshop",
+          "Created simple web pages using HTML",
+          "Wrote basic Python scripts for task automation",
+          "Led the media team in creating visual content for the group"
+        ],
+        skills: ["Python", "Html", "Photoshop", "Designer"],
+      },
+      {
+        id: 6,
+        name: "Hla Mohamed Rashad",
+        nameAr: "حلا محمد رشاد",
+        age: "14 Years old",
+        education: "Prep 2",
+        role: "Operation Leader",
+        roleAr: "قائد قسم الأوبريشن",
+        img: "image/hlas.jpeg",
+        experiences: [
+          "Supervised operational workflows and task distribution",
+          "Optimized team processes and coordination",
+          "Managed project timelines and resource allocation"
+        ],
+        skills: ["Html", "Css", "Operation Management", "Leadership"],
+      },
+      {
+        id: 7,
+        name: "Anas Mohamed",
+        nameAr: "أنس محمد",
+        age: "15 Years old",
+        education: "sec 1",
+        role: "Robotics Leader",
+        roleAr: "قائد الروبوتكس",
+        img: "image/file_2025-08-19_11.53.40.png",
+        experiences: [
+          "Led robotics projects and competitions",
+          "Programmed microcontrollers and robotic systems",
+          "Developed automation solutions using embedded systems",
+          "Mentored team members in robotics and programming"
+        ],
+        skills: ["Python", "Html", "Css", "js", "Robotics", "Arduino", "Embedded Systems"],
+      },
+      {
+        id: 8,
+        name: "Soha Sameh",
+        nameAr: "سهى سامح",
+        age: "15 Years old",
+        education: "Sec 2",
+        role: "Programming Member",
+        roleAr: "عضو برمجة",
+        img: "image/soha sameh.jpg",
+        experiences: [
+          "Contributed to team projects using Git and GitHub",
+          "Developed web pages with HTML, CSS, and JavaScript",
+          "Built Python programs to solve basic programming challenges"
+        ],
+        skills: ["Python", "Html", "Css", "js", "githup"],
+      },
+      {
+        id: 9,
+        name: "Habiba Talal",
+        nameAr: "حبيبة طلال",
+        age: "15 Years old",
+        education: "Sec 1",
+        role: "Programming & Robotics Member",
+        roleAr: "عضو برمجة وروبوتكس",
+        img: "image/habiba.png",
+        experiences: [
+          "Developed robotics projects using microcontrollers",
+          "Worked on both hardware and software for robotic systems",
+          "Collaborated on team programming projects"
+        ],
+        skills: ["Python", "Html", "Css", "Robotics", "Arduino"],
+      },
+      {
+        id: 10,
+        name: "Mohannad Ahmed",
+        nameAr: "مهند احمد",
+        age: "16 Years old",
+        education: "Sec 1",
+        role: "Programming Member",
+        roleAr: "عضو برمجة",
+        img: "image/mohaned.jpeg",
+        experiences: [
+          "Rapidly prototyped web projects using vibe-coding and AI tools",
+          "Styled and structured web pages using HTML and CSS",
+          "Explored innovative ways to speed up front-end development"],
+        skills: ["Html", "Css", "vibe-coding"],
+      },
+      {
+        id: 11,
+        name: "Abdullah Qadry",
+        nameAr: "عبد الله قدري",
+        age: "17 Years old",
+        education: "Sec 2",
+        role: "Programming Member",
+        roleAr: "عضو برمجة",
+        img: "image/abdallah.jpeg",
+        experiences: [
+          "Built interactive web pages using HTML, CSS, and JavaScript",
+          "Developed console-based applications and games in Python",
+          "Participated in team coding sessions and project development"
+        ],
+        skills: ["Python", "Html", "Css", "js"],
+      },
+      {
+        id: 12,
+        name: "Jana Sameh",
+        nameAr: "جنى سامح",
+        age: "16 Years old",
+        education: "Sec 1",
+        role: "Programming Member",
+        roleAr: "عضو برمجة",
+        img: "image/profile.jpg",
+        experiences: [
+          "Built interactive web pages using HTML, CSS, and JavaScript",
+          "Developed console-based applications and games in Python",
+          "Participated in team coding sessions and project development"
+        ],
+        skills: ["Python", "Html", "Css", "js"],
+      },
+      {
+        id: 13,
+        name: "Abdullah Eslam",
+        nameAr: "عبد الله إسلام",
+        age: "14 Years old",
+        education: "prep 2",
+        role: "Programming Member",
+        roleAr: "عضو برمجة",
+        img: "image/abdullah.jpg",
+        experiences: [
+          "Built interactive web pages using HTML, CSS, and JavaScript",
+          "Developed console-based applications and games in Python",
+          "Participated in team coding sessions and project development"
+        ],
+        skills: ["Python", "Html", "Css", "js"],
+      },
+      {
+        id: 14,
+        name: "Saif Mohamed Mahmoud",
+        nameAr: "سيف محمد محمود",
+        age: "15 Years old",
+        education: "sec 1",
+        role: "programing Member",
+        roleAr: "عضو برمجة",
+        img: "image/saif.jpeg",
+        experiences: [
+          "Built interactive web pages using HTML, CSS, and JavaScript",
+          "Developed console-based applications and games in Python",
+          "Participated in team coding sessions and project development"
+        ],
+        skills: ["Python", "Html", "Css", "js"],
+      },
+      {
+        id: 15,
+        name: "Sandy Adham",
+        nameAr: "ساندي ادهم",
+        age: "14 Years old",
+        education: "prep 2",
+        role: "Media Member",
+        roleAr: "عضو ميديا",
+        img: "image/sandy.jpg",
+        experiences: [
+          "Edited high-retention and visually engaging videos using Premiere Pro, After Effects, and Photoshop",
+          "Developed custom motion graphics, text animations, and visual effects for diverse video formats",
+          "Participated in team creative sessions and collaborative post-production project development"
+        ],
+        skills: ["montage", "Content Creator", "Python", "Html"],
+      },
+      {
+        id: 16,
+        name: "Lamar Mahmoud",
+        nameAr: "لمار محمود",
+        age: "15 Years old",
+        education: "prep 3",
+        role: "Media Member",
+        roleAr: "عضو ميديا",
+        img: "image/lamar.jpg",
+        experiences: [
+          "Edited high-retention and visually engaging videos using Premiere Pro, After Effects, and Photoshop",
+          "Developed custom motion graphics, text animations, and visual effects for diverse video formats",
+          "Participated in team creative sessions and collaborative post-production project development"
+        ],
+        skills: ["photoshop", "Graphic Design", "Python", "Html"],
+      },
+      {
+        id: 17,
+        name: "Toka Mostafa Abdelghafar",
+        nameAr: "تقى مصطفى عبد الغفار",
+        age: "15 Years old",
+        education: "sec 1",
+        role: "Operation Member",
+        roleAr: "عضو أوبريشن",
+        img: "image/profile.jpg",
+        experiences: [
+          "Supervised operational workflows and task distribution",
+          "Optimized team processes and coordination",
+          "Managed project timelines and resource allocation"
+        ],
+        skills: ["Html", "Operation Management", "Leadership"],
+      },
+      {
+        id: 18,
+        name: "Sama Gamal Abdelaziz",
+        nameAr: "سما جمال عبد العزيز",
+        age: "15 Years old",
+        education: "sec 1",
+        role: "Operation Member",
+        roleAr: "عضو أوبريشن",
+        img: "image/profile.jpg",
+        experiences: [
+          "Supervised operational workflows and task distribution",
+          "Optimized team processes and coordination",
+          "Managed project timelines and resource allocation"
+        ],
+        skills: ["Html", "Css", "Operation Management", "Leadership"],
+      },
+      {
+        id: 19,
+        name: "Ahmed Mohamed Esam",
+        nameAr: "احمد محمد عصام",
+        age: "15 Years old",
+        education: "sec 1",
+        role: "Operation Member",
+        roleAr: "عضو أوبريشن",
+        img: "image/profile.jpg",
+        experiences: [
+          "Supervised operational workflows and task distribution",
+          "Optimized team processes and coordination",
+          "Managed project timelines and resource allocation"
+        ],
+        skills: ["Html", "Css", "Operation Management", "Leadership"],
+      },
+      {
+        id: 20,
+        name: "Asser Hatem",
+        nameAr: "اسر حاتم",
+        age: "15 Years old",
+        education: "sec 1",
+        role: "Operation Member",
+        roleAr: "عضو أوبريشن",
+        img: "image/asser.jpeg",
+        experiences: [
+          "Supervised operational workflows and task distribution",
+          "Optimized team processes and coordination",
+          "Managed project timelines and resource allocation"
+        ],
+        skills: ["Html", "Css", "Operation Management", "Leadership"],
+      },
+    ];
+
+    const membersGrid = document.getElementById("membersGrid");
+
+    members.forEach((member) => {
+      const card = document.createElement("a");
+      card.href = `member-details.html?id=${member.id}`;
+      card.className = "member-card";
+      const imgSrc = member.img || "image/profile.jpg";
+
+      let badgeHtml = '';
+      if (["General Leader", "Co-Leader", "Executive Leader", "Programming Leader"].includes(member.role)) {
+        badgeHtml = `<div class="leader-badge">${member.roleAr}</div>`;
+      } else if (member.role === "Media Team Leader & Supervisor") {
+        badgeHtml = `<div class="leader-badge">${member.roleAr}</div><div class="supervisor-badge" style="margin-top:5px;">مشرف عام على الإعلام</div>`;
+      }
+
+      card.innerHTML = `
+        <div class="member-img" style="background-image: url('${imgSrc}');"></div>
+        <div class="member-info">
+          <h3 class="member-name">${member.name}</h3>
+          <div class="member-name-arabic">${member.nameAr}</div>
+          <span class="member-role">${member.role}</span>
+          ${badgeHtml}
+        </div>
+      `;
+
+      membersGrid.appendChild(card);
+    });
+
+    // ----- كارت الانضمام -----
+    const joinCard = document.createElement("div");
+    joinCard.className = "member-card join-card";
+
+    const requiredRoles = [
+      "⚙️ 2 هارد وير",
+      "🎬 4 ميديا ",
+      "📋 4 اوبريشن",
+      "📱 1 مبرمج تطبيقات",
+      "💻 1 مطور مواقع"
+    ];
+
+    const roleTagsHtml = requiredRoles.map(role => `<span class="role-tag">${role}</span>`).join('');
+
+    joinCard.innerHTML = `
+      <div class="member-info" style="padding: 1.8rem 1rem;">
+        <div class="join-icon">
+          <i class="fas fa-hand-peace"></i>
+        </div>
+        <div class="join-title">مكانك معانا!</div>
+        <div class="join-sub">نحن نبحث عن أعضاء جدد لاستكمال المسيرة</div>
+        <div class="roles-needed">
+          ${roleTagsHtml}
+        </div>
+        <div class="join-sub" style="font-size:0.85rem;">🔹 انضم إلى فريق الأنامل الرقمية وكن جزءاً من النجاح 🔹</div>
+        <div class="join-cta" id="openJoinModalBtn">
+          <i class="fas fa-arrow-left"></i> قدّم طلب انضمام الآن
+        </div>
+        <div style="margin-top: 0.8rem; font-size: 0.72rem; color: var(--text-secondary);">
+          ننتظرك لتكون العضو رقم 11 أو 12 أو أكثر 💫
+        </div>
+      </div>
+    `;
+
+    joinCard.addEventListener("click", (e) => {
+      if (e.target.closest('#openJoinModalBtn')) return;
+      e.preventDefault();
+      alert("📢 شكراً لاهتمامك! اضغط على زر 'قدّم طلب انضمام الآن' للتقديم على المجالات المطلوبة. فريق الأنامل الرقمية يرحب بمواهبك!");
+    });
+
+    const joinButtonHandler = () => {
+      let joinMsg = "✨ مرحباً بك في فريق الأنامل الرقمية ✨\n\n"
+      joinMsg += "نحن بحاجة للأعضاء في المجالات التالية:\n";
+      joinMsg += "• 2 هارد وير\n";
+      joinMsg += "• 4 ميديا (بنات و ولاد بالنص)\n";
+      joinMsg += "• 4 اوبريشن\n";
+      joinMsg += "• 1 مبرمج تطبيقات\n";
+      joinMsg += "• 1 مطور مواقع\n\n";
+      joinMsg += "للانضمام: يُرجى التواصل مع إدارة الفريق عبر البريد الإلكتروني: info@dfteam-eg.com أو عبر صفحات التواصل الاجتماعي. \n\nنتمنى انضمامك قريباً! 🚀";
+      alert(joinMsg);
+    };
+
+    membersGrid.appendChild(joinCard);
+
+    setTimeout(() => {
+      const openBtn = document.getElementById("openJoinModalBtn");
+      if (openBtn) {
+        openBtn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          joinButtonHandler();
+        });
+      }
+    }, 0);
+
+    // JavaScript لإدارة القائمة الجانبية وتبديل الثيمات
+    document.addEventListener("DOMContentLoaded", function () {
+      const sideNav = document.getElementById("sideNav");
+      const closeNav = document.getElementById("closeNav");
+      const menuBtn = document.getElementById("menuBtn");
+      const navOverlay = document.getElementById("navOverlay");
+      const themeToggle = document.getElementById("themeToggle");
+      const themeIcon = themeToggle.querySelector("i");
+
+      const themes = ["dark", "light", "purple"];
+      let currentThemeIndex = 0;
+
+      function applyTheme(themeIndex) {
+        document.body.setAttribute("data-theme", themes[themeIndex]);
+        if (themes[themeIndex] === "light") themeIcon.className = "fas fa-moon";
+        else if (themes[themeIndex] === "dark") themeIcon.className = "fas fa-sun";
+        else themeIcon.className = "fas fa-star";
+        localStorage.setItem("theme", themes[themeIndex]);
+      }
+
+      themeToggle.addEventListener("click", function () {
+        currentThemeIndex = (currentThemeIndex + 1) % themes.length;
+        applyTheme(currentThemeIndex);
+      });
+
+      const savedTheme = localStorage.getItem("theme");
+      if (savedTheme) {
+        currentThemeIndex = themes.indexOf(savedTheme);
+        if (currentThemeIndex === -1) currentThemeIndex = 0;
+        applyTheme(currentThemeIndex);
+      } else {
+        applyTheme(0);
+      }
+
+      function openSideNav() {
+        sideNav.classList.add("open");
+        navOverlay.classList.add("open");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeSideNav() {
+        sideNav.classList.remove("open");
+        navOverlay.classList.remove("open");
+        document.body.style.overflow = "";
+      }
+
+      if (closeNav) closeNav.addEventListener("click", closeSideNav);
+      if (menuBtn) menuBtn.addEventListener("click", function (e) { e.preventDefault(); openSideNav(); });
+      if (navOverlay) navOverlay.addEventListener("click", closeSideNav);
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") closeSideNav();
+      });
+
+      function updateWelcomeMessage() {
+        const welcomeMessage = document.querySelector(".welcome-message");
+        if (!welcomeMessage) return;
+        let userData = null;
+        try {
+          userData = JSON.parse(localStorage.getItem("userData")) || JSON.parse(sessionStorage.getItem("userData"));
+        } catch (error) { }
+        if (userData && userData.loggedIn) {
+          if (userData.role === "قائد الفريق") {
+            welcomeMessage.textContent = `مرحباً بك قائد فريق الأنامل الرقمية (${userData.name})`;
+          } else {
+            welcomeMessage.textContent = `مرحباً بك عضو فريق الأنامل الرقمية ${userData.name}`;
+          }
+        } else {
+          welcomeMessage.textContent = "مرحباً بكم في فريق الأنامل الرقمية";
+        }
+      }
+      window.updateWelcomeMessage = updateWelcomeMessage;
+      updateWelcomeMessage();
+
+      // خلفية Canvas المتحركة
+      const canvas = document.getElementById("bgCanvas");
+      if (canvas) {
+        const ctx = canvas.getContext("2d");
+        let w, h, particles = [];
+        const PARTICLE_COUNT = 85;
+        const MAX_DIST = 160;
+        function resize() { w = canvas.width = window.innerWidth; h = canvas.height = window.innerHeight; }
+        resize(); window.addEventListener("resize", resize);
+        for (let i = 0; i < PARTICLE_COUNT; i++) {
+          particles.push({ x: Math.random() * w, y: Math.random() * h, vx: (Math.random() - 0.5) * 0.35, vy: (Math.random() - 0.5) * 0.35, r: Math.random() * 1.8 + 0.6 });
+        }
+        function draw() {
+          ctx.clearRect(0, 0, w, h);
+          for (let i = 0; i < particles.length; i++) {
+            for (let j = i + 1; j < particles.length; j++) {
+              const dx = particles[i].x - particles[j].x;
+              const dy = particles[i].y - particles[j].y;
+              const dist = Math.sqrt(dx * dx + dy * dy);
+              if (dist < MAX_DIST) {
+                ctx.strokeStyle = `rgba(34,211,238,${(1 - dist / MAX_DIST) * 0.35})`;
+                ctx.lineWidth = 0.6;
+                ctx.beginPath(); ctx.moveTo(particles[i].x, particles[i].y); ctx.lineTo(particles[j].x, particles[j].y); ctx.stroke();
+              }
+            }
+          }
+          for (let i = 0; i < particles.length; i++) {
+            const p = particles[i];
+            p.x += p.vx; p.y += p.vy;
+            if (p.x < 0 || p.x > w) p.vx *= -1;
+            if (p.y < 0 || p.y > h) p.vy *= -1;
+            ctx.fillStyle = "rgba(34,211,238,0.8)";
+            ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
+          }
+          requestAnimationFrame(draw);
+        }
+        draw();
+      }
+    });
+  </script>
+</body>
+
+</html>

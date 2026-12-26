@@ -1,5 +1,262 @@
-<!doctype html>
-<html lang="ar-EG" dir="rtl"><head><meta charset="utf-8"><title>فريق الأنامل الرقمية</title>
-<meta name="robots" content="noindex"><link rel="canonical" href="https://dfteam-eg.com/open-source/">
-<meta http-equiv="refresh" content="0; url=/open-source/"></head>
-<body><p><a href="/open-source/">https://dfteam-eg.com/open-source/</a></p></body></html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موارد الفريق | فريق الأنامل الرقمية</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="icon" type="image/x-icon" href="image/logo1.jpeg">
+  <link rel="stylesheet" href="static/css/style.css">
+  <style>
+    .resources-section {
+      margin: 3rem 0;
+    }
+
+    .resources-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      max-width: 1100px;
+      margin: 2rem auto;
+      justify-items: center;
+      justify-content: center;
+    }
+
+    .resource-card {
+      background: var(--bg-card);
+      border-radius: 18px;
+      padding: 26px 20px;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      width: 100%;
+      max-width: 360px;
+      margin: 0 auto;
+      text-align: center;
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .resource-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--cyan);
+      box-shadow: 0 12px 40px rgba(34, 211, 238, 0.2);
+    }
+
+    .resource-card i {
+      font-size: 2.4rem;
+      color: var(--cyan);
+      filter: drop-shadow(0 0 12px var(--cyan-glow));
+    }
+
+    .resource-card h3 {
+      color: var(--text-primary);
+      font-size: 1.1rem;
+      margin: 0;
+      font-weight: 800;
+      line-height: 1.4;
+    }
+
+    .resource-card p {
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .resource-card .btn {
+      margin-top: 6px;
+    }
+
+    @media (max-width: 768px) {
+      .resources-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .resource-card {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body data-theme="dark">
+  <div class="animated-bg"><canvas id="bgCanvas"></canvas></div>
+
+  <aside class="side-nav" id="sideNav">
+    <div class="side-nav-header">
+      <img src="image/logo1.jpeg" alt="شعار" class="nav-logo">
+      <span class="nav-close" id="closeNav"><i class="fas fa-times"></i></span>
+    </div>
+    <nav class="side-nav-links">
+      <a href="index.html"><i class="fas fa-home"></i> الرئيسية</a>
+      <a href="about.html"><i class="fas fa-users"></i> عن الفريق</a>
+      <a href="history.html"><i class="fas fa-clock-rotate-left"></i> تاريخ الفريق</a>
+      <a href="members.html"><i class="fas fa-address-book"></i> الأعضاء</a>
+      <a href="trainings.html"><i class="fas fa-chalkboard-teacher"></i> التدريبات</a>
+      <a href="projects.html"><i class="fas fa-rocket"></i> المشاريع</a>
+      <a href="announcements.html"><i class="fas fa-bell"></i> الإعلانات</a>
+      <a href="events.html"><i class="fas fa-calendar-check"></i> الفعاليات</a>
+      <a href="resources.html" class="active"><i class="fas fa-book"></i> الموارد</a>
+      <a href="faq.html"><i class="fas fa-question"></i> الأسئلة الشائعة</a>
+    </nav>
+    <div class="side-nav-footer">
+      <div class="side-social">
+        <a href="https://www.facebook.com/share/1AZsPrUD2n/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://github.com/Digital-Fingers-Team" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.instagram.com/dfteam_eg?igsh=N2liZ3JkaWVpNXR0" target="_blank"><i
+            class="fab fa-instagram"></i></a>
+      </div>
+      <div class="side-nav-copyright">&copy; 2025 فريق الأنامل الرقمية | DF Team</div>
+    </div>
+  </aside>
+  <div class="overlay" id="navOverlay"></div>
+
+  <header class="main-header">
+    <div class="header-left">
+      <img src="image/logo1.jpeg" alt="شعار" class="logo">
+      <div class="brand-text">
+        <span class="brand-name">فريق الأنامل الرقمية</span>
+        <span class="brand-sub">إدارة بنها التعليمية</span>
+      </div>
+    </div>
+    <div class="header-center">
+      <span class="welcome-message">مرحباً بكم أعضاء وقائد فريق الأنامل الرقمية</span>
+    </div>
+    <div class="header-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="تبديل الثيم"><i class="fas fa-sun"></i></button>
+      <button class="lang-btn">EN</button>
+      <button class="search-btn"><i class="fas fa-search"></i> بحث</button>
+      <button class="header-menu-btn" id="menuBtn" aria-label="القائمة"><i class="fas fa-bars"></i></button>
+    </div>
+  </header>
+
+  <section class="hero-section container">
+    <div class="hero-content" style="text-align:center; max-width:850px; margin:0 auto;">
+      <h1 class="hero-title">
+        <span class="title-gradient">الموارد التقنية</span>
+        <span class="title-white">روابط وأدوات وكتب ودروس</span>
+      </h1>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="resources-section">
+      <p class="hero-desc" style="text-align: center; margin: 0 auto 40px; max-width: 700px;">روابط وأدوات وكتب ودروس
+        لتطوير مهاراتك في البرمجة والتقنية.</p>
+
+      <div class="resources-grid">
+        <div class="resource-card">
+          <i class="fas fa-graduation-cap"></i>
+          <h3>W3Schools</h3>
+          <p>دروس لتعلم HTML, CSS, JS وغيرها من التقنيات</p>
+          <a href="https://www.w3schools.com/" target="_blank" class="btn btn-primary btn-xs">زيارة الموقع</a>
+        </div>
+
+        <div class="resource-card">
+          <i class="fas fa-laptop-code"></i>
+          <h3>FreeCodeCamp</h3>
+          <p>مسارات مجانية في البرمجة مع شهادات معتمدة</p>
+          <a href="https://www.freecodecamp.org/" target="_blank" class="btn btn-primary btn-xs">زيارة الموقع</a>
+        </div>
+
+        <div class="resource-card">
+          <i class="fas fa-chalkboard-teacher"></i>
+          <h3>Coursera</h3>
+          <p>كورسات تقنية متنوعة من أفضل الجامعات العالمية</p>
+          <a href="https://www.coursera.org/" target="_blank" class="btn btn-primary btn-xs">زيارة الموقع</a>
+        </div>
+
+        <div class="resource-card">
+          <i class="fas fa-chart-bar"></i>
+          <h3>Kaggle</h3>
+          <p>تدريبات ومسابقات علم البيانات والذكاء الاصطناعي</p>
+          <a href="https://www.kaggle.com/" target="_blank" class="btn btn-primary btn-xs">زيارة الموقع</a>
+        </div>
+
+        <div class="resource-card">
+          <i class="fas fa-shield-alt"></i>
+          <h3>أكاديمية الأمن السيبراني</h3>
+          <p>أكاديمية الأمن السيبراني المصرية للتدريب على الحماية الرقمية</p>
+          <a href="https://cyberacademy.eg/" target="_blank" class="btn btn-primary btn-xs">زيارة الموقع</a>
+        </div>
+
+        <div class="resource-card">
+          <i class="fas fa-book-open"></i>
+          <h3>مصادر إضافية</h3>
+          <p>مجموعة من الكتب والدورات التدريبية المتقدمة في البرمجة</p>
+          <a href="#" class="btn btn-primary btn-xs">استكشاف المزيد</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-col">
+          <img src="image/logo1.jpeg" alt="شعار" class="footer-logo">
+          <h3>فريق الانامل الرقمية</h3>
+          <p>الفريق الصاعد</p>
+        </div>
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="about.html">عن الفريق</a></li>
+            <li><a href="members.html">الأعضاء</a></li>
+            <li><a href="trainings.html">التدريبات</a></li>
+            <li><a href="projects.html">المشاريع</a></li>
+            <li><a href="events.html">الفعاليات</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>تواصل معنا</h4>
+          <ul>
+            <li><i class="fas fa-envelope"></i> info@dfteam-eg.com</li>
+            <li><i class="fas fa-phone"></i> 01557732629</li>
+            <li><i class="fas fa-map-marker-alt"></i> بنها - القليوبية - مصر</li>
+          </ul>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/share/1AZsPrUD2n/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://github.com/Digital-Fingers-Team" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.instagram.com/dfteam_eg?igsh=N2liZ3JkaWVpNXR0" target="_blank"><i
+                class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">جميع الحقوق محفوظة © 2025 فريق الأنامل الرقمية- DF Team</div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const sideNav = document.getElementById('sideNav'), closeNav = document.getElementById('closeNav'), menuBtn = document.getElementById('menuBtn'), navOverlay = document.getElementById('navOverlay');
+      const themeToggle = document.getElementById('themeToggle'), themeIcon = themeToggle.querySelector('i');
+      const themes = ['dark', 'light', 'purple']; let currentThemeIndex = 0;
+      function applyTheme(idx) { document.body.setAttribute('data-theme', themes[idx]); if (themes[idx] === 'light') themeIcon.className = 'fas fa-moon'; else if (themes[idx] === 'dark') themeIcon.className = 'fas fa-sun'; else themeIcon.className = 'fas fa-star'; localStorage.setItem('theme', themes[idx]); }
+      themeToggle.addEventListener('click', () => { currentThemeIndex = (currentThemeIndex + 1) % themes.length; applyTheme(currentThemeIndex); });
+      const saved = localStorage.getItem('theme'); if (saved) { let idx = themes.indexOf(saved); if (idx !== -1) currentThemeIndex = idx; } applyTheme(currentThemeIndex);
+      function openNav() { sideNav.classList.add('open'); navOverlay.classList.add('open'); document.body.style.overflow = 'hidden'; }
+      function closeNavFn() { sideNav.classList.remove('open'); navOverlay.classList.remove('open'); document.body.style.overflow = ''; }
+      if (closeNav) closeNav.addEventListener('click', closeNavFn);
+      if (menuBtn) menuBtn.addEventListener('click', e => { e.preventDefault(); openNav(); });
+      if (navOverlay) navOverlay.addEventListener('click', closeNavFn);
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') closeNavFn(); });
+      function updateWelcome() { let msg = document.querySelector('.welcome-message'); if (!msg) return; let ud = null; try { ud = JSON.parse(localStorage.getItem('userData')) || JSON.parse(sessionStorage.getItem('userData')); } catch (e) { } if (ud && ud.loggedIn) { msg.textContent = ud.role === 'قائد الفريق' ? `مرحباً بك قائد فريق الأنامل الرقمية (${ud.name})` : `مرحباً بك عضو فريق الأنامل الرقمية ${ud.name}`; } else { msg.textContent = 'مرحباً بكم أعضاء وقائد فريق الأنامل الرقمية'; } }
+      updateWelcome();
+      const observer = new IntersectionObserver(entries => { entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('animate-in'); }); }, { threshold: 0.1 });
+      document.querySelectorAll('.resource-card').forEach(card => observer.observe(card));
+      const canvas = document.getElementById('bgCanvas');
+      if (canvas) { const ctx = canvas.getContext('2d'); let w, h, particles = []; const PC = 85, MD = 160; function resize() { w = canvas.width = innerWidth; h = canvas.height = innerHeight; } resize(); addEventListener('resize', resize); for (let i = 0; i < PC; i++) particles.push({ x: Math.random() * w, y: Math.random() * h, vx: (Math.random() - 0.5) * 0.35, vy: (Math.random() - 0.5) * 0.35, r: Math.random() * 1.8 + 0.6 }); function draw() { ctx.clearRect(0, 0, w, h); for (let i = 0; i < particles.length; i++) for (let j = i + 1; j < particles.length; j++) { const dx = particles[i].x - particles[j].x, dy = particles[i].y - particles[j].y, d = Math.sqrt(dx * dx + dy * dy); if (d < MD) { ctx.strokeStyle = `rgba(34,211,238,${(1 - d / MD) * 0.35})`; ctx.lineWidth = 0.6; ctx.beginPath(); ctx.moveTo(particles[i].x, particles[i].y); ctx.lineTo(particles[j].x, particles[j].y); ctx.stroke(); } } for (let i = 0; i < particles.length; i++) { const p = particles[i]; p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > w) p.vx *= -1; if (p.y < 0 || p.y > h) p.vy *= -1; ctx.fillStyle = 'rgba(34,211,238,0.8)'; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill(); } requestAnimationFrame(draw); } draw(); }
+    });
+  </script>
+</body>
+
+</html>
