@@ -1,14 +1,21 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
   <title>فعاليات الفريق | فريق الأنامل الرقمية</title>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-  <link rel="icon" type="image/x-icon" href="image/logo1.jpeg">
-  <link rel="stylesheet" href="static/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet" />
+  <link href="image/logo1.jpeg" rel="icon" type="image/x-icon" />
+  <link href="static/css/style.css" rel="stylesheet" />
   <style>
     .events-section {
       margin: 3rem 0;
@@ -183,6 +190,140 @@
         max-width: 100%;
       }
     }
+
+    .events-group-title {
+      max-width: 1100px;
+      margin: 34px auto 18px;
+      color: var(--text-primary);
+      font-size: 1.35rem;
+      font-weight: 800;
+      text-align: right;
+      display: flex;
+      align-items: center;
+      gap: 10px
+    }
+
+    .events-group-title i {
+      color: var(--cyan)
+    }
+
+    .featured-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      max-width: 1100px;
+      margin: 0 auto 34px;
+      align-items: stretch
+    }
+
+    .featured-card {
+      position: relative;
+      border: 1.5px solid rgba(34, 211, 238, .55);
+      box-shadow: 0 0 28px rgba(34, 211, 238, .10)
+    }
+
+    .featured-card.pinned-gold {
+      border-color: rgba(251, 191, 36, .65);
+      box-shadow: 0 0 28px rgba(251, 191, 36, .10)
+    }
+
+    .pin-label {
+      position: absolute;
+      z-index: 2;
+      top: 12px;
+      right: 12px;
+      background: linear-gradient(90deg, #f5c451, #e8a928);
+      color: #172033;
+      padding: 6px 12px;
+      border-radius: 30px;
+      font-size: .72rem;
+      font-weight: 800;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, .2)
+    }
+
+    .event-kind {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      border-radius: 30px;
+      background: rgba(34, 211, 238, .09);
+      border: 1px solid rgba(34, 211, 238, .22);
+      color: var(--cyan);
+      font-size: .75rem;
+      font-weight: 700
+    }
+
+    .event-card .event-info {
+      gap: 10px
+    }
+
+    .event-card .event-info p {
+      text-align: right
+    }
+
+    .event-card .event-info h3 {
+      text-align: center
+    }
+
+    .event-card .event-date {
+      margin-inline: auto
+    }
+
+    .event-source-note {
+      font-size: .74rem !important;
+      color: var(--text-secondary) !important;
+      opacity: .8
+    }
+
+    @media(max-width:900px) {
+      .featured-grid {
+        grid-template-columns: 1fr 1fr
+      }
+    }
+
+    @media(max-width:600px) {
+      .featured-grid {
+        grid-template-columns: 1fr
+      }
+
+      .events-group-title {
+        font-size: 1.15rem
+      }
+    }
+
+    .event-card {
+      min-width: 0;
+    }
+
+    .event-img {
+      display: block;
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      object-position: center;
+      background: #102b49;
+    }
+
+    .event-card {
+      overflow: hidden;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .event-card,
+      .event-img {
+        transition: none !important;
+      }
+
+      .event-card:hover {
+        transform: none;
+      }
+
+      .event-card:hover .event-img {
+        transform: none;
+      }
+    }
   </style>
 </head>
 
@@ -191,11 +332,10 @@
   <div class="animated-bg">
     <canvas id="bgCanvas"></canvas>
   </div>
-
   <!-- القائمة الجانبية -->
   <aside class="side-nav" id="sideNav">
     <div class="side-nav-header">
-      <img src="image/logo1.jpeg" alt="شعار" class="nav-logo">
+      <img alt="شعار" class="nav-logo" src="image/logo1.jpeg" />
       <span class="nav-close" id="closeNav"><i class="fas fa-times"></i></span>
     </div>
     <nav class="side-nav-links">
@@ -206,7 +346,7 @@
       <a href="trainings.html"><i class="fas fa-chalkboard-teacher"></i> التدريبات</a>
       <a href="projects.html"><i class="fas fa-rocket"></i> المشاريع</a>
       <a href="announcements.html"><i class="fas fa-bell"></i> الإعلانات</a>
-      <a href="events.html" class="active"><i class="fas fa-calendar-check"></i> الفعاليات</a>
+      <a class="active" href="events.html"><i class="fas fa-calendar-check"></i> الفعاليات</a>
       <a href="resources.html"><i class="fas fa-book"></i> الموارد</a>
       <a href="faq.html"><i class="fas fa-question"></i> الأسئلة الشائعة</a>
     </nav>
@@ -218,16 +358,15 @@
             class="fab fa-instagram"></i></a>
       </div>
       <div class="side-nav-copyright">
-        &copy; 2025 فريق الانامل الرقمية | DF Team
+        © 2025–2026 فريق الأنامل الرقمية | DF Team
       </div>
     </div>
   </aside>
   <div class="overlay" id="navOverlay"></div>
-
   <!-- الترويسة -->
   <header class="main-header">
     <div class="header-left">
-      <img src="image/logo1.jpeg" alt="شعار" class="logo">
+      <img alt="شعار" class="logo" src="image/logo1.jpeg" />
       <div class="brand-text">
         <span class="brand-name">فريق الأنامل الرقمية</span>
         <span class="brand-sub">إدارة بنها التعليمية</span>
@@ -237,15 +376,14 @@
       <span class="welcome-message">مرحباً بكم أعضاء وقائد فريق الأنامل الرقمية</span>
     </div>
     <div class="header-right">
-      <button class="theme-toggle" id="themeToggle" aria-label="تبديل الثيم">
+      <button aria-label="تبديل الثيم" class="theme-toggle" id="themeToggle">
         <i class="fas fa-sun"></i>
       </button>
       <button class="lang-btn">EN</button>
       <button class="search-btn"><i class="fas fa-search"></i> بحث</button>
-      <button class="header-menu-btn" id="menuBtn" aria-label="القائمة"><i class="fas fa-bars"></i></button>
+      <button aria-label="القائمة" class="header-menu-btn" id="menuBtn"><i class="fas fa-bars"></i></button>
     </div>
   </header>
-
   <!-- قسم الهيرو -->
   <section class="hero-section container">
     <div class="hero-content" style="text-align:center; max-width:850px; margin:0 auto;">
@@ -255,256 +393,382 @@
       </h1>
     </div>
   </section>
-
   <!-- المحتوى الرئيسي -->
   <main class="container">
     <section class="events-section">
       <div class="intro-card">
-        <p>هنا تجد أهم الفعاليات والمعسكرات والأنشطة التي شاركنا فيها.</p>
+        <p>سجل موثّق لمحطات فريق الأنامل الرقمية: الظهور الإعلامي، الفعاليات المجتمعية، المسابقات العلمية، المبادرات
+          والتدريبات.</p>
       </div>
-
-      <div class="events-grid">
-
-        <!-- الحدث الأول: الظهور على التلفاز -->
-        <div class="event-card highlight-event">
-          <img src="image/ontv.jpeg" alt="تكريم القائد العام على التلفاز" class="event-img">
+      <h2 class="events-group-title"><i class="fas fa-thumbtack"></i> محطات بارزة — مثبتة</h2>
+      <div class="featured-grid">
+        <article class="event-card featured-card">
+          <span class="pin-label"><i class="fas fa-thumbtack"></i> ظهور إعلامي أول</span>
+          <img alt="الظهور التلفزيوني الأول لفريق الأنامل الرقمية" class="event-img" src="image/ontv.jpeg" />
           <div class="event-info">
-            <h3>🎬 أول ظهور رسمي لفريق الأنامل الرقمية على شاشة التلفاز <span class="event-badge">حدث تاريخي</span></h3>
+            <span class="event-kind"><i class="fas fa-tv"></i> لقاء تلفزيوني</span>
+            <h3>الظهور التلفزيوني الأول لفريق الأنامل الرقمية</h3>
             <span class="event-date"><i class="far fa-calendar-alt"></i> 13 سبتمبر 2025</span>
-            <p>تم تكريم القائد العام للفريق <strong>المدرب الدولي المعتمد / أحمد عبد الرؤوف سمير</strong> على شاشة
-              التلفاز، لكونه <strong>أصغر مدرب دولي معتمد في جمهورية مصر العربية</strong> والقائد المعتمد. هذا التكريم
-              يعكس مدى التميز والاحترافية التي وصل إليها الفريق تحت قيادته.</p>
-            <div class="event-trainer">
-              <i class="fas fa-trophy"></i>
-              <span>إنجاز: أصغر مدرب دولي معتمد في مصر</span>
-            </div>
+            <p>محطة إعلامية مبكرة في مسيرة الفريق، شهدت ظهور القائد العام على شاشة التلفاز والتعريف بإنجازاته ومسيرته
+              التدريبية، في خطوة ساهمت في إبراز اسم الأنامل الرقمية خارج نطاق أنشطته المباشرة.</p>
           </div>
-        </div>
-
-        <!-- الحدث الثاني: إيفنت عرض الإنجازات -->
-        <div class="event-card">
-          <img src="image/our evvent.jpeg" alt="إيفنت عرض إنجازات DF Team" class="event-img">
+        </article>
+        <article class="event-card featured-card">
+          <span class="pin-label"><i class="fas fa-thumbtack"></i> ظهور إعلامي ثانٍ</span>
+          <img alt="الظهور التلفزيوني الثاني لفريق الأنامل الرقمية" class="event-img" src="image/الحدث.jpeg" />
           <div class="event-info">
+            <span class="event-kind"><i class="fas fa-microphone-alt"></i> لقاء تلفزيوني</span>
+            <h3>استضافة فريق الأنامل الرقمية على قناة الحدث اليوم</h3>
+            <span class="event-date"><i class="far fa-calendar-alt"></i> 30 يوليو 2026</span>
+            <p>استضافة إعلامية للفريق في برنامج «نقطة ومن أول السطر» مع الإعلامية الدكتورة رحاب فارس، للحديث عن رحلة
+              الفريق ومشروعاته وأنشطته خلال عامه الأول، وإبراز تجربته في العمل التقني الطلابي.</p>
+            <div class="event-location"><i class="fas fa-tv"></i> قناة الحدث اليوم</div>
+          </div>
+        </article>
+        <article class="event-card featured-card pinned-gold">
+          <span class="pin-label"><i class="fas fa-thumbtack"></i> محطة تأسيسية</span>
+          <img alt="إيفنت عرض إنجازات فريق الأنامل الرقمية" class="event-img" src="image/our evvent.jpeg" />
+          <div class="event-info">
+            <span class="event-kind"><i class="fas fa-trophy"></i> عرض إنجازات</span>
             <h3>إيفنت عرض إنجازات DF Team</h3>
             <span class="event-date"><i class="far fa-calendar-alt"></i> 17 سبتمبر 2025</span>
-            <p>إقامة إيفنت لعرض إنجازات فريق الأنامل الرقمية بعد مرور شهر و13 يوم من انطلاق النشاط الصيفي وتحولهم من
-              متدربين إلى فريق له حضور ومنافسين. شهد الإيفنت حضور قيادات الإدارة وعدد من الضيوف المميزين.</p>
-            <div class="event-trainer">
-              <i class="fas fa-user-tie"></i>
-              <span>القائد: أحمد عبد الرؤوف</span>
+            <p>فعالية لاستعراض حصاد المرحلة الأولى من نشاط الفريق بعد شهر و13 يومًا من انطلاق النشاط الصيفي، وتقديم ما
+              أنجزه الأعضاء أمام قيادات الإدارة وعدد من الضيوف، في محطة نقلت الفريق من مرحلة التدريب إلى عرض العمل
+              والنتائج.</p>
+          </div>
+        </article>
+      </div>
+      <h2 class="events-group-title"><i class="fas fa-calendar-alt"></i> سجل الفعاليات والإنجازات</h2>
+      <div class="events-grid">
+        <article class="event-card highlight-event">
+          <img alt="لقاء مؤسسي · تعاون مجتمعي" class="event-img" decoding="async" loading="lazy"
+            src="image/الشباب.jfif" />
+          <div class="event-info">
+            <span class="event-kind">لقاء مؤسسي · تعاون مجتمعي</span>
+            <h3>لقاء مديرية الشباب والرياضة لبحث إطلاق مسابقة الأنامل الرقمية</h3>
+            <span class="event-date"><i class="far fa-calendar-alt"></i> 22 ديسمبر 2026</span>
+            <p>استقبلت الدكتورة إيمان رمضان، مدير مديرية الشباب والرياضة بالقليوبية، وفد الفريق بقيادة أحمد العجيلي
+              وبحضور الأستاذة دعاء نبيه، وكيل المديرية للشباب. تناول اللقاء بحث التعاون في البرمجة والروبوتات والذكاء
+              الاصطناعي، ومقترح تنظيم «مسابقة الأنامل الرقمية» على مستوى المحافظة بالتعاون المقترح مع المديرية وكيان
+              شباب الدلتا. <strong>المسابقة طُرحت كمقترح تعاون، ولا تُعرض هنا باعتبارها نُفذت بالفعل.</strong></p>
+            <div class="event-location"><i class="fas fa-map-marker-alt"></i> مديرية الشباب والرياضة بالقليوبية</div>
+          </div>
+        </article>
+        <article class="event-card highlight-event">
+          <img alt="مشاركة فريق الأنامل الرقمية في المعرض المحلي الصعود للجمهوري في لـ ISEF" class="event-img"
+            decoding="async" loading="lazy" src="image/الفريق في الجمهوري.jpeg" />
+          <div class="event-info">
+            <span class="event-kind">مسابقة علمية · المستوى الجمهوري</span>
+            <h3>تأهل مشروعات من الفريق إلى معرض ISEF على المستوى الجمهوري</h3>
+            <span class="event-date"><i class="far fa-calendar-alt"></i> 2026 · الموسم العلمي</span>
+            <p>تأهل مشروع DTES ومشروع θ-Aware إلى المستوى الجمهوري من المعرض المصري للعلوم والهندسة. مثّل ذلك انتقالًا
+              من المشاركة المحلية إلى المنافسة على مستوى الجمهورية، مع استمرار تطوير المشروعات وتجهيز ملفاتها العلمية.
+            </p>
+            <div class="event-trainer"><i class="fas fa-award"></i><span>DTES · θ-Aware</span></div>
+          </div>
+        </article>
+        <article class="event-card highlight-event">
+          <img alt="مشاركة فريق الأنامل الرقمية في المعرض التمهيدي لـ ISEF" class="event-img" decoding="async"
+            loading="lazy" src="image/التمهيدي 2.jfif" />
+          <div class="event-info">
+            <span class="event-kind">معرض علوم وهندسة · ISEF</span>
+            <h3>مشاركة فريق الأنامل الرقمية في المعرض التمهيدي لـ ISEF</h3>
+            <span class="event-date"><i class="far fa-calendar-alt"></i> 15 نوفمبر 2026</span>
+            <p>شارك أعضاء الفريق في المعرض التمهيدي لمسابقة العلوم والهندسة ISEF، لعرض المشروعات ومناقشة الأفكار والحلول
+              التقنية، والاستعداد لمراحل التقييم التالية. وتُعد المشاركة محطة مهمة في مسار البحث العلمي وتطوير المشروعات
+              داخل الفريق.</p>
+            <div class="event-trainer"><i class="fas fa-microscope"></i><span>مسار البحث العلمي والابتكار</span></div>
+          </div>
+        </article>
+        <article class="event-card highlight-event">
+          <img alt="تنفيذ حملة Upgrade – المستوى الرابع في مدرسة العالمية" class="event-img" decoding="async"
+            loading="lazy" src="image/العالمية.jfif" />
+          <div class="event-info">
+            <span class="event-kind">حملة Upgrade · المستوى الرابع في مدرسة العالمية</span>
+            <h3>تنفيذ حملة Upgrade – المستوى الرابع في مدرسة العالمية الدولية</h3>
+            <span class="event-date"><i class="far fa-calendar-alt"></i> 27 أكتوبر 2026</span>
+            <p>واصل فريق الأنامل الرقمية تنفيذ حملة Upgrade من خلال المستوى الرابع، عبر تقديم محتوى تكنولوجي وتوعوي
+              للطلاب، وتنمية مهارات العرض والتواصل والعمل الجماعي لدى أعضاء الفريق، مع التعريف برسالة الفريق وأنشطته.
+            </p>
+            <div class="event-location"><i class="fas fa-map-marker-alt"></i> المدرسة العالمية الحديثة الدولية – بنها
             </div>
           </div>
-        </div>
-
-        <!-- 9 ابريل 2026 - اجتماع الفريق في مكتبة مصر العامة -->
-        <div class="event-card">
-          <img src="image/meet.jpeg" alt="اجتماع مكتبة مصر العامة" class="event-img">
+        </article>
+        <article class="event-card highlight-event">
+          <img alt="زيارة مدير إدارة بنها التعليمية للفريق" class="event-img" decoding="async" loading="lazy"
+            src="image/زيارة.jpeg" />
           <div class="event-info">
-            <h3>📖 اجتماع الفريق في مكتبة مصر العامة</h3>
-            <span class="event-date"><i class="far fa-calendar-alt"></i> 9 ابريل 2026</span>
-            <p>بعد انتقال الفريق من مقر الإدارة إلى <strong>مكتبة مصر العامة</strong>، قام القائد العام بعقد اجتماع موسع
-              بعد اجتياز امتحانات الشهر فوراً. تم خلال الاجتماع مناقشة خط سير العمل في الفترة القادمة، ووضع الخطط
-              والاستراتيجيات الجديدة لتطوير أداء الفريق.</p>
-            <div class="event-location">
-              <i class="fas fa-map-marker-alt"></i> مكتبة مصر العامة - بنها
-            </div>
+            <span class="event-kind">زيارة ومتابعة</span>
+            <h3>زيارة مدير إدارة بنها التعليمية خلال حملة Upgrade</h3>
+            <span class="event-date"><i class="far fa-calendar-alt"></i> 28 يوليو 2026</span>
+            <p>زار الدكتور سعد عسل، مدير إدارة بنها التعليمية، والأستاذ أحمد زهران، مدير الشؤون التنفيذية، فعاليات
+              الفريق لمتابعة سير العمل والاطلاع على أنشطة الحملة.</p>
+            <div class="event-location"><i class="fas fa-map-marker-alt"></i> مدرسة بنها الثانوية بنات</div>
           </div>
-        </div>
-
-        <!-- 13 مارس 2026 - حملة Upgrade المستوى الثاني -->
-        <div class="event-card highlight-event">
-          <img src="image/المؤمنين.jpeg" alt="حملة Upgrade المستوى الثاني" class="event-img">
+        </article>
+        <article class="event-card highlight-event">
+          <img alt="زيارة كرياتيفا بنها لبحث فرص التعاون والشراكة" class="event-img" decoding="async" loading="lazy"
+            src="image/كرايتيفا.jfif" />
           <div class="event-info">
-            <h3>⭐ حملة Upgrade - المستوى الثاني (Level 2)</h3>
+            <span class="event-kind">زيارة استكشافية · بحث عن شراكات</span>
+            <h3>زيارة كرياتيفا بنها لبحث فرص التعاون والشراكة</h3>
+            <span class="event-date"><i class="far fa-calendar-alt"></i> 22 يوليو 2026</span>
+            <p>أجرى فريق الأنامل الرقمية زيارة إلى كرياتيفا بنها للتعرّف على الإمكانات والخدمات المتاحة، واستكشاف فرص
+              التعاون وبناء شراكة جديدة تدعم الابتكار وريادة الأعمال وتوسّع مسارات الدعم التقني أمام أعضاء الفريق.</p>
+            <div class="event-location"><i class="fas fa-map-marker-alt"></i> كرياتيفا بنها</div>
+          </div>
+        </article>
+        <article class="event-card">
+          <img alt="استكمال فعاليات حملة Upgrade – Level 3" class="event-img" decoding="async" loading="lazy"
+            src="image/ليفل 3.jfif" />
+          <div class="event-info">
+            <span class="event-kind">حملة توعية · مستوى ثالث</span>
+            <h3>استكمال فعاليات حملة Upgrade – Level 3</h3>
+            <span class="event-date"><i class="far fa-calendar-alt"></i> 21 يوليو 2026</span>
+            <p>استكمل الفريق فعاليات المستوى الثالث بمدارس الشبان الخاصة ببنها، وسط مشاركة طلابية وحضور أولياء أمور، مع
+              استمرار تقديم المحتوى التكنولوجي والتعريف برسالة الفريق وفرص الانضمام لموسم 2027.</p>
+            <div class="event-location"><i class="fas fa-map-marker-alt"></i> مدارس الشبان الخاصة – بنها</div>
+          </div>
+        </article>
+        <article class="event-card highlight-event">
+          <img alt="احتفالية الفريق وتكريم الأعضاء وتجديد العهد" class="event-img" decoding="async" loading="lazy"
+            src="image/عيد الفريق.jfif" />
+          <div class="event-info">
+            <span class="event-kind">تكريم الفريق · تجديد العهد · ذكرى التأسيس</span>
+            <h3>احتفالية الفريق وتكريم الأعضاء وتجديد العهد</h3>
+            <span class="event-date"><i class="far fa-calendar-alt"></i> 20 يوليو 2026</span>
+            <p>نظم الفريق احتفالية للاحتفاء بمسيرته، وتكريم أعضائه تقديرًا لما قدموه من جهد ومشاركة، وتجديد العهد على
+              مواصلة العمل والابتكار. وشهدت المناسبة الاحتفاء بالذكرى السنوية الأولى لتأسيس الفريق واستحضار محطات رحلته
+              وطموحاته للمرحلة المقبلة.</p>
+            <div class="event-trainer"><i class="fas fa-star"></i><span>تقدير الجهود وتعزيز روح الفريق</span></div>
+          </div>
+        </article>
+        <article class="event-card">
+          <img alt="فعاليات Upgrade Level 3" class="event-img" decoding="async" loading="lazy"
+            src="image/الشبان.jpeg" />
+          <div class="event-info">
+            <span class="event-kind">حملة توعية · مستوى ثالث</span>
+            <h3>انطلاق فعاليات Upgrade – Level 3</h3>
+            <span class="event-date"><i class="far fa-calendar-alt"></i> 15 يوليو 2026</span>
+            <p>انطلقت فعاليات المستوى الثالث من حملة Upgrade بمدرسة الشبان المسلمين، بهدف نشر الوعي التكنولوجي وتنمية
+              المهارات الرقمية، مع التعريف بالفريق وفتح باب الاهتمام بالانضمام إلى موسم 2027.</p>
+            <div class="event-location"><i class="fas fa-map-marker-alt"></i> مدرسة الشبان المسلمين – بنها</div>
+          </div>
+        </article>
+        <article class="event-card">
+          <img alt="زيارة المركز الاستكشافي للعلوم والتكنولوجيا" class="event-img" decoding="async" loading="lazy"
+            src="image/الاستكشافي.jfif" />
+          <div class="event-info">
+            <span class="event-kind">زيارة تعليمية · استكشاف علمي</span>
+            <h3>زيارة المركز الاستكشافي للعلوم والتكنولوجيا</h3>
+            <span class="event-date"><i class="far fa-calendar-alt"></i> 13 يوليو 2026</span>
+            <p>زار أعضاء الفريق المركز الاستكشافي للتعرّف على التجارب والأنشطة العلمية والتكنولوجية، واستكشاف فرص
+              الاستفادة من بيئته التعليمية في دعم أفكار الأعضاء وتوسيع مداركهم في مجالات العلوم والابتكار.</p>
+            <div class="event-location"><i class="fas fa-map-marker-alt"></i> المركز الاستكشافي – فرع الملك الصالح</div>
+          </div>
+        </article>
+        <article class="event-card highlight-event">
+          <img alt="مشاركة فريق الأنامل الرقمية في المؤتمر للمشاروعات الخضراء" class="event-img" decoding="async"
+            loading="lazy" src="image/المشروعات الخضراء.jfif" />
+          <div class="event-info">
+            <span class="event-kind">مشاركة مجتمعية · ابتكار</span>
+            <h3>المشاركة في الجلسة التعريفية للمبادرة الوطنية للمشروعات الخضراء الذكية</h3>
+            <span class="event-date"><i class="far fa-calendar-alt"></i> 2026 · الموسم العلمي</span>
+            <span class="event-date"><i class="far fa-calendar-alt"></i> 2026 · التاريخ التفصيلي غير مثبت</span>
+            <p>شارك ممثلون عن فريق الأنامل الرقمية في الجلسة التعريفية والتدريبية للدورة الرابعة من المبادرة، بدعوة من
+              مديرية الشباب والرياضة، للتعرف على آليات التقديم ومعايير تقييم المشروعات ودور الحلول الذكية في مواجهة
+              التحديات البيئية. لم يُدرج يوم محدد لعدم توفر تاريخ موثّق في المصدر المتاح.</p>
+            <div class="event-location"><i class="fas fa-map-marker-alt"></i> محافظة القليوبية</div>
+          </div>
+        </article>
+        <article class="event-card">
+          <img alt="اجتماع الفريق في مكتبة مصر العامة" class="event-img" decoding="async" loading="lazy"
+            src="image/meet.jpeg" />
+          <div class="event-info">
+            <span class="event-kind">اجتماع وتخطيط</span>
+            <h3>اجتماع الفريق في مكتبة مصر العامة</h3>
+            <span class="event-date"><i class="far fa-calendar-alt"></i> 9 أبريل 2026</span>
+            <p>عقد القائد العام اجتماعًا موسعًا لمناقشة مسار العمل في الفترة التالية، ومراجعة الخطط والاستراتيجيات
+              وتطوير أداء الأقسام بعد انتقال الاجتماعات إلى مكتبة مصر العامة.</p>
+            <div class="event-location"><i class="fas fa-map-marker-alt"></i> مكتبة مصر العامة – بنها</div>
+          </div>
+        </article>
+        <article class="event-card highlight-event">
+          <img alt="حملة Upgrade المستوى الثاني" class="event-img" decoding="async" loading="lazy"
+            src="image/المؤمنين.jpeg" />
+          <div class="event-info">
+            <span class="event-kind">حملة توعية · مستوى ثانٍ</span>
+            <h3>حملة Upgrade – المستوى الثاني</h3>
             <span class="event-date"><i class="far fa-calendar-alt"></i> 13 مارس 2026</span>
-            <p>تم تنفيذ المستوى الثاني من حملة Upgrade في <strong>مدرسة الثانوية بنات ومدرسة أم المؤمنين الثانوية
-                بنات</strong>. أظهر الفريق اكتمال مهاراته في التقديم والعرض، وكان يوماً مميزاً في جميع المجاميع. أثار
-              الفريق الجدل في <strong>مدينة بنها</strong> بالكامل منذ هذا اليوم، وحطم هذا اليوم الأرقام القياسية على
-              مواقع التواصل الاجتماعي.</p>
-            <div class="event-trainer">
-              <i class="fas fa-chart-line"></i>
-              <span>إنجاز: تحطيم الأرقام القياسية على مواقع التواصل</span>
-            </div>
+            <p>نفّذ الفريق المستوى الثاني من الحملة في مدرسة بنها الثانوية بنات ومدرسة أم المؤمنين الثانوية بنات، مع
+              تقديم محتوى توعوي وتفاعلي للطلاب وتطوير مهارات العرض والتواصل لدى الأعضاء.</p>
+            <div class="event-location"><i class="fas fa-map-marker-alt"></i> بنها</div>
           </div>
-        </div>
-
-        <!-- 15 فبراير 2026 - حملة Upgrade - مدرسة الشبان المسلمين -->
-        <div class="event-card">
-          <img src="image/الشبان.jpeg" alt="حملة Upgrade مدرسة الشبان المسلمين" class="event-img">
+        </article>
+        <article class="event-card">
+          <img alt="حملة Upgrade في مدرسة الشبان المسلمين" class="event-img" decoding="async" loading="lazy"
+            src="image/الشبان.jpeg" />
           <div class="event-info">
-            <h3>🏫 رحلة حملة Upgrade - مدرسة الشبان المسلمين ببنها</h3>
+            <span class="event-kind">حملة توعية</span>
+            <h3>حملة Upgrade في مدرسة الشبان المسلمين</h3>
             <span class="event-date"><i class="far fa-calendar-alt"></i> 15 فبراير 2026</span>
-            <p>أثار فريق الأنامل الرقمية إعجاب جميع الحضور في <strong>مدرسة الشبان المسلمين ببنها</strong>، حيث أشاد كل
-              من <strong>مدير مجمع مدارس الشباب الأستاذ عبدالله</strong> و<strong>مدير التطوير بالمديرية الأستاذ
-                مصطفى</strong> بمستوى التنظيم والأداء المتميز لأعضاء الفريق.</p>
-            <div class="event-location">
-              <i class="fas fa-map-marker-alt"></i> مدرسة الشبان المسلمين - بنها
-            </div>
+            <p>قدّم أعضاء الفريق أنشطة توعوية وتكنولوجية في مدرسة الشبان المسلمين ببنها، ولاقت الفعالية إشادة من مسؤولي
+              المدرسة والتطوير التكنولوجي بمستوى التنظيم والأداء.</p>
+            <div class="event-location"><i class="fas fa-map-marker-alt"></i> مدرسة الشبان المسلمين – بنها</div>
           </div>
-        </div>
-
-        <!-- 12 فبراير 2026 - حملة Upgrade - مدرسة مصطفى كامل -->
-        <div class="event-card">
-          <img src="image/kamel.s.jpeg" alt="حملة Upgrade مدرسة مصطفى كامل" class="event-img">
+        </article>
+        <article class="event-card">
+          <img alt="حملة Upgrade في مدرسة مصطفى كامل" class="event-img" decoding="async" loading="lazy"
+            src="image/kamel.s.jpeg" />
           <div class="event-info">
-            <h3>📚 رحلة حملة Upgrade - مدرسة مصطفى كامل الرسمية للغات</h3>
+            <span class="event-kind">حملة توعية · انطلاق</span>
+            <h3>انطلاق المرحلة الأولى من حملة Upgrade</h3>
             <span class="event-date"><i class="far fa-calendar-alt"></i> 12 فبراير 2026</span>
-            <p>شهدت <strong>مدرسة مصطفى كامل الرسمية للغات</strong> انطلاق المرحلة الأولى من حملة Upgrade، حيث أبرز
-              أعضاء الفريق تفوقهم الكبير في تقديم المحتوى والتفاعل مع الطلاب. تميز الأداء باحترافية عالية جذبت انتباه
-              الحضور.</p>
-            <div class="event-location">
-              <i class="fas fa-map-marker-alt"></i> مدرسة مصطفى كامل الرسمية للغات - بنها
+            <p>شهدت مدرسة مصطفى كامل الرسمية للغات انطلاق المرحلة الأولى من الحملة، وقدم أعضاء الفريق محتوى تكنولوجيًا
+              وتوعويًا للطلاب مع التركيز على التفاعل والتطبيق.</p>
+            <div class="event-location"><i class="fas fa-map-marker-alt"></i> مدرسة مصطفى كامل الرسمية للغات – بنها
             </div>
           </div>
-        </div>
-
-        <!-- 10 فبراير 2026 - حملة Upgrade المعتمدة -->
-        <div class="event-card highlight-event">
-          <img src="image/up.jpeg" alt="حملة Upgrade" class="event-img">
+        </article>
+        <article class="event-card highlight-event">
+          <img alt="اعتماد حملة Upgrade" class="event-img" decoding="async" loading="lazy" src="image/up.jpeg" />
           <div class="event-info">
-            <h3>🚀 حملة Upgrade - المعتمدة رسمياً <span class="event-badge">اعتماد رسمي</span></h3>
+            <span class="event-kind">اعتماد مؤسسي</span>
+            <h3>اعتماد حملة Upgrade رسميًا</h3>
             <span class="event-date"><i class="far fa-calendar-alt"></i> 10 فبراير 2026</span>
-            <p><strong>حملة Upgrade</strong> هي حملة رائدة <strong>معتمدة من وزارة التربية والتعليم ووزارة الشباب
-                والرياضة</strong>، ممثلة في <strong>الدكتور ياسر محمود (مدير مديرية التربية والتعليم
-                بالقليوبية)</strong> و<strong>الدكتور وليد الفرماوي (وكيل وزارة الشباب والرياضة بالقليوبية)</strong>.
-              تهدف الحملة إلى تطوير مهارات الشباب وتمكينهم في مختلف المجالات.</p>
-            <div class="event-trainer">
-              <i class="fas fa-certificate"></i>
-              <span>اعتماد رسمي من وزارة التربية والتعليم ووزارة الشباب والرياضة</span>
-            </div>
+            <p>حصلت الحملة على اعتماد من مديرية التربية والتعليم بالقليوبية ومديرية الشباب والرياضة بالقليوبية، لتقديم
+              برامج تستهدف تنمية المهارات الرقمية وتمكين الشباب.</p>
+            <div class="event-trainer"><i class="fas fa-certificate"></i><span>اعتماد من الجهتين المذكورتين</span></div>
           </div>
-        </div>
-
-        <!-- 25 يناير 2026 - حدث توعية الشباب في مدرسة EIS -->
-        <div class="event-card">
-          <img src="image/eis.jpeg" alt="مدرسة EIS" class="event-img">
+        </article>
+        <article class="event-card">
+          <img alt="الفعالية التوعوية في المدرسة المصرية الدولية" class="event-img" decoding="async" loading="lazy"
+            src="image/eis.jpeg" />
           <div class="event-info">
-            <h3>🌍 حدث توعية الشباب - المدرسة المصرية الدولية EIS بالشيخ زايد</h3>
+            <span class="event-kind">فعالية توعوية</span>
+            <h3>فعالية توعوية في المدرسة المصرية الدولية (EIS)</h3>
             <span class="event-date"><i class="far fa-calendar-alt"></i> 25 يناير 2026</span>
-            <p>نظم الفريق حدثاً توعوياً مميزاً في <strong>المدرسة المصرية الدولية EIS بالشيخ زايد</strong>، حيث كان في
-              الاستقبال <strong>الأستاذة إيمان رجب (مديرة مرحلة BYB)</strong>. وضع الفريق بصمة قوية في المدرسة تشهد لها
-              المدرسة بأكملها حتى اليوم، وسط تفاعل كبير من الطلاب والمعلمين.</p>
-            <div class="event-location">
-              <i class="fas fa-map-marker-alt"></i> المدرسة المصرية الدولية EIS - الشيخ زايد
-            </div>
+            <p>نظّم الفريق فعالية توعوية للطلاب في المدرسة المصرية الدولية بالشيخ زايد، واستقبلت الفريق الأستاذة إيمان
+              رجب، مديرة مرحلة BYB، وشهدت الفعالية تفاعلًا من الطلاب والمعلمين.</p>
+            <div class="event-location"><i class="fas fa-map-marker-alt"></i> الشيخ زايد</div>
           </div>
-        </div>
-
-        <!-- 19 يناير 2026 - انتقال الفريق إلى مركز التطوير -->
-        <div class="event-card">
-          <img src="image/زيارة المدير.jpeg" alt="انتقال الفريق إلى مركز التطوير" class="event-img">
+        </article>
+        <article class="event-card">
+          <img alt="انتقال الفريق إلى مركز التطوير التكنولوجي" class="event-img" decoding="async" loading="lazy"
+            src="image/tech-development-center-transition-2026.jpg" />
           <div class="event-info">
-            <h3>🏢 انتقال الفريق إلى مركز التطوير بإدارة بنها التعليمية</h3>
+            <span class="event-kind">محطة تنظيمية</span>
+            <h3>انتقال الفريق إلى مركز التطوير التكنولوجي</h3>
             <span class="event-date"><i class="far fa-calendar-alt"></i> 19 يناير 2026</span>
-            <p>تم انتقال فريق الأنامل الرقمية رسمياً إلى <strong>مركز التطوير التكنولوجي بإدارة بنها التعليمية</strong>،
-              ليكون مقراً دائماً للفريق. وقام <strong>الأستاذ / أحمد ذكي (مدير إدارة بنها التعليمية)</strong> بزيارة
-              المركز للاطلاع على جودة خط سير عمل الفريق والإنجازات التي تم تحقيقها.</p>
-            <div class="event-location">
-              <i class="fas fa-map-marker-alt"></i> مركز التطوير التكنولوجي - إدارة بنها التعليمية
-            </div>
+            <p>انتقل الفريق إلى مركز التطوير التكنولوجي بإدارة بنها التعليمية ليكون مقرًا دائمًا للعمل، وزار الأستاذ
+              أحمد ذكي، مدير الإدارة، المركز للاطلاع على سير العمل والإنجازات.</p>
+            <div class="event-location"><i class="fas fa-map-marker-alt"></i> مركز التطوير التكنولوجي – بنها</div>
           </div>
-        </div>
-
-        <!-- 10 ديسمبر 2025 - معرض مسابقة ISEF المستوى المحلي -->
-        <div class="event-card">
-          <img src="image/ISEF QAL.jpeg" alt="معرض مسابقة ISEF المستوى المحلي" class="event-img">
+        </article>
+        <article class="event-card highlight-event">
+          <img alt="معرض ISEF المستوى المحلي" class="event-img" decoding="async" loading="lazy"
+            src="image/ISEF QAL.jpeg" />
           <div class="event-info">
-            <h3>معرض مسابقة ISEF المستوى المحلي</h3>
+            <span class="event-kind">مسابقة علمية · إنجاز</span>
+            <h3>المركز الأول في معرض ISEF – المستوى المحلي</h3>
             <span class="event-date"><i class="far fa-calendar-alt"></i> 10 ديسمبر 2025</span>
-            <p>تعبنا لكن حققنا إنجاز عظيم ووضعنا لمسة فريق الأنامل في المسابقة وحصل مشروع البراء سعد السيد وأحمد
-              عبدالرؤوف سمير على المركز الأول بإدارة بنها لفئة تحت السن.</p>
+            <p>حصل مشروع البراء سعد السيد وأحمد عبد الرؤوف سمير على المركز الأول على مستوى إدارة بنها في فئة تحت السن،
+              في محطة مهمة ضمن مشاركة الفريق في مسابقات العلوم والهندسة.</p>
           </div>
-        </div>
-
-        <!-- 18 نوفمبر 2025 - معرض مسابقة ISEF المستوى الإداري -->
-        <div class="event-card">
-          <img src="image/isef ed.jpeg" alt="معرض مسابقة ISEF المستوى الإداري" class="event-img">
+        </article>
+        <article class="event-card">
+          <img alt="معرض ISEF المستوى الإداري" class="event-img" decoding="async" loading="lazy"
+            src="image/isef ed.jpeg" />
           <div class="event-info">
-            <h3>معرض مسابقة ISEF المستوى الإداري</h3>
+            <span class="event-kind">مسابقة علمية</span>
+            <h3>المشاركة في معرض ISEF – المستوى الإداري</h3>
             <span class="event-date"><i class="far fa-calendar-alt"></i> 18 نوفمبر 2025</span>
-            <p>حيث قدم الأعضاء مشاريع أبهَرت كل لجنة الحكام ودخلنا بحوالي 4 مشاريع و 8 أعضاء وتأهل منهم مشروعان وأربعة
-              أعضاء إلى المستوى المحلي.</p>
+            <p>شارك الفريق بأربعة مشروعات وثمانية أعضاء، وتأهل مشروعان وأربعة أعضاء إلى المستوى المحلي، بما أتاح للأعضاء
+              تجربة التحكيم العلمي وعرض مشروعاتهم.</p>
           </div>
-        </div>
-
-        <!-- سبتمبر 2025 - أحدث ندوة ثقافية -->
-        <div class="event-card">
-          <img src="image/WhatsApp Image 2025-09-09 at 1.53.42 AM.jpeg" alt="أحدث ندوة ثقافية" class="event-img">
+        </article>
+        <article class="event-card">
+          <img alt="ورشة تطوير المواقع الإلكترونية" class="event-img" decoding="async" loading="lazy"
+            src="image/website-development-workshop-2025.jfif" />
           <div class="event-info">
-            <h3>أحدث ندوة ثقافية</h3>
-            <span class="event-date"><i class="far fa-calendar-alt"></i> سبتمبر 2025</span>
-            <p>انعقدت الندوة الثقافية الثالثة بمدرسة الشهيد مدحت طلعت بعنوان مهارات الاتصال والتواصل الفعّال. شهدت
-              حضوراً وتفاعلاً مميزاً من أولياء الأمور والطلاب. هدفت إلى إبراز الفرق بين الاتصال والتواصل وأثرهما في بناء
-              علاقات فعّالة.</p>
+            <span class="event-kind">تدريب تقني</span>
+            <h3>ورشة تطوير المواقع الإلكترونية</h3>
+            <span class="event-date"><i class="far fa-calendar-alt"></i> 2 أكتوبر 2025</span>
+            <p>ورشة تدريبية تناولت أساسيات بناء مواقع الويب، وقدّمها البراء سعد ضمن مسار تنمية المهارات البرمجية لأعضاء
+              الفريق.</p>
+            <div class="event-trainer"><i class="fas fa-chalkboard-teacher"></i><span>البراء سعد - قائد البرمجيات</span></div>
           </div>
-        </div>
-
-        <!-- 30 أغسطس 2025 - ندوة مهارات الاتصال -->
-        <div class="event-card">
-          <img src="image/WhatsApp Image 2025-09-09 at 1.53.42 AM.jpeg" alt="ندوة مهارات الاتصال والتواصل الفعّال"
-            class="event-img">
+        </article>
+        <article class="event-card">
+          <img alt="ندوة مهارات الاتصال" class="event-img" decoding="async" loading="lazy"
+            src="image/WhatsApp Image 2025-09-09 at 1.53.42 AM.jpeg" />
           <div class="event-info">
+            <span class="event-kind">تنمية مهارات</span>
             <h3>ندوة مهارات الاتصال والتواصل الفعّال</h3>
             <span class="event-date"><i class="far fa-calendar-alt"></i> 30 أغسطس 2025</span>
-            <p>ندوة لتطوير مهارات الاتصال الفعّال وبناء علاقات عمل ناجحة، شملت تدريبات عملية وتمارين تفاعلية لرفع مستوى
-              التفاعل والتواصل بين أعضاء الفريق والطلاب.</p>
-            <div class="event-trainer">
-              <i class="fas fa-user-tie"></i>
-              <span>منسق الندوة: فريق الأنامل الرقمية</span>
-            </div>
+            <p>ندوة تضمنت تدريبات عملية وتمارين تفاعلية لتطوير التواصل والعمل الجماعي وبناء علاقات عمل ناجحة بين أعضاء
+              الفريق والطلاب.</p>
           </div>
-        </div>
-
-        <!-- 25 أغسطس 2025 - ورشة برمجة Scratch -->
-        <div class="event-card">
-          <img src="image/logo1.jpeg" alt="ورشة Scratch" class="event-img">
+        </article>
+        <article class="event-card">
+          <img alt="ورشة برمجة Scratch" class="event-img" decoding="async" loading="lazy"
+            src="image/IMG-20250820-WA0213.jpg" />
           <div class="event-info">
+            <span class="event-kind">تدريب برمجي</span>
             <h3>ورشة برمجة Scratch</h3>
             <span class="event-date"><i class="far fa-calendar-alt"></i> 25 أغسطس 2025</span>
-            <p>ورشة تدريبية تفاعلية تعرّف المشاركين بأساسيات البرمجة باستخدام بيئة Scratch، حيث تعلّموا كيفية إنشاء
-              ألعاب وقصص ورسوم متحركة بطريقة ممتعة ومبسطة.</p>
-            <div class="event-trainer">
-              <i class="fas fa-user-tie"></i>
-              <span>مدربو فريق الأنامل الرقمية</span>
+            <p>ورشة تفاعلية للتعريف بأساسيات البرمجة باستخدام Scratch، من خلال إنشاء ألعاب وقصص ورسوم متحركة بصورة
+              مبسطة.</p>
+            <div class="event-trainer"><i class="fas fa-chalkboard-teacher"></i><span>مدربو فريق الأنامل الرقمية</span>
             </div>
           </div>
-        </div>
-
-        <!-- 20 أغسطس 2025 - منحة إعداد مهارات القادة -->
-        <div class="event-card">
-          <img src="image/IMG-20250820-WA0210.jpg" alt="منحة إعداد مهارات القادة" class="event-img">
+        </article>
+        <article class="event-card">
+          <img alt="منحة إعداد مهارات القادة" class="event-img" decoding="async" loading="lazy"
+            src="image/IMG-20250820-WA0210.jpg" />
           <div class="event-info">
+            <span class="event-kind">تأهيل قيادي</span>
             <h3>منحة إعداد مهارات القادة</h3>
             <span class="event-date"><i class="far fa-calendar-alt"></i> 20 أغسطس 2025</span>
-            <p>تم تدريب مهارات تدريب المدربين لمعرفة كيف تصبح مدرب ناجح</p>
-            <div class="event-trainer">
-              <i class="fas fa-user-tie"></i>
-              <span>المدرب القائد: Ahmed AbdelRaouf</span>
+            <p>تدريب لتنمية مهارات القيادة وإعداد الأعضاء لنقل المعرفة وتقديم التدريب بصورة منظمة وفعّالة.</p>
+            <div class="event-trainer"><i class="fas fa-user-tie"></i><span>المدرب: أحمد عبد الرؤوف</span></div>
+          </div>
+        </article>
+        <article class="event-card">
+          <img alt="تدريب مهارات التواصل الفعّال" class="event-img" decoding="async" loading="lazy"
+            src="image/تدريب.jpg" />
+          <div class="event-info">
+            <span class="event-kind">تدريب مهاري · ITI</span>
+            <h3>تدريب مهارات التواصل الفعّال</h3>
+            <span class="event-date"><i class="far fa-calendar-alt"></i> 13 أغسطس 2025</span>
+            <p>تدريب ركّز على مهارات التواصل مع المتدربين والإلقاء أمام الجمهور، وقدّمته الأستاذة أسماء صابر من معهد
+              تكنولوجيا المعلومات (ITI) ضمن إعداد أعضاء الفريق للتقديم ونقل المعرفة.</p>
+            <div class="event-trainer"><i class="fas fa-chalkboard-teacher"></i><span>التدريب: أسماء صابر – ITI</span>
             </div>
           </div>
-        </div>
-
-        <!-- أغسطس 2025 - ندوة ثقافية -->
-        <div class="event-card">
-          <img src="image/تدريب.jpg" alt="ندوة ثقافية" class="event-img">
+        </article>
+        <article class="event-card">
+          <img alt="برنامج تدريب المدربين (TOT)" class="event-img" decoding="async" loading="lazy"
+            src="image/TOT.jpg" />
           <div class="event-info">
-            <h3>ندوة ثقافية</h3>
-            <span class="event-date"><i class="far fa-calendar-alt"></i> أغسطس 2025</span>
-            <p>ندوة مميزة عن مهارات العرض والتقديم (Presentation Skills) بهدف تنمية قدرات المشاركين على التواصل الفعّال
-              وتقديم أفكارهم بثقة واحترافية.</p>
+            <span class="event-kind">تأهيل وتدريب</span>
+            <h3>برنامج تدريب المدربين (TOT)</h3>
+            <span class="event-date"><i class="far fa-calendar-alt"></i> 12 أغسطس 2025</span>
+            <p>برنامج تمهيدي لأعضاء الفريق حول أساسيات إعداد وتقديم التدريب، وكيفية تنظيم المحتوى والتعامل مع المتدربين.
+            </p>
+            <div class="event-trainer"><i class="fas fa-chalkboard-teacher"></i><span>التدريب: أحمد عبد الرؤوف</span>
+            </div>
           </div>
-        </div>
-
+        </article>
       </div>
     </section>
   </main>
-
   <!-- التذييل -->
   <footer class="main-footer">
     <div class="container">
       <div class="footer-content">
         <div class="footer-col">
-          <img src="image/logo1.jpeg" alt="شعار" class="footer-logo">
+          <img alt="شعار" class="footer-logo" src="image/logo1.jpeg" />
           <h3>فريق الانامل الرقمية</h3>
           <p>الفريق الصاعد</p>
         </div>
@@ -535,11 +799,10 @@
         </div>
       </div>
       <div class="footer-bottom">
-        جميع الحقوق محفوظة © 2025 فريق الأنامل الرقمية- DF Team
+        جميع الحقوق محفوظة © 2025–2026 فريق الأنامل الرقمية - DF Team
       </div>
     </div>
   </footer>
-
   <script>
     document.addEventListener('DOMContentLoaded', function () {
       const sideNav = document.getElementById('sideNav');
@@ -547,7 +810,7 @@
       const menuBtn = document.getElementById('menuBtn');
       const navOverlay = document.getElementById('navOverlay');
       const themeToggle = document.getElementById('themeToggle');
-      const themeIcon = themeToggle.querySelector('i');
+      const themeIcon = themeToggle ? themeToggle.querySelector('i') : null;
 
       const themes = ['dark', 'light', 'purple'];
       let currentThemeIndex = 0;
@@ -564,7 +827,7 @@
         localStorage.setItem('theme', themes[themeIndex]);
       }
 
-      themeToggle.addEventListener('click', function () {
+      if (themeToggle && themeIcon) themeToggle.addEventListener('click', function () {
         currentThemeIndex = (currentThemeIndex + 1) % themes.length;
         applyTheme(currentThemeIndex);
       });
